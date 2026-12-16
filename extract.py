@@ -241,6 +241,7 @@ def number_guard(st: dict, page_text: str | None) -> dict:
 
 _client = None
 _lock = threading.Lock()
+STOP = threading.Event()   # set on a billing/auth error so queued pages are not sent
 
 
 def client():
@@ -284,6 +285,9 @@ def call_gemini(image: bytes, prompt: str, hi_res: bool, seed: int) -> tuple[dic
                      "out": (u.candidates_token_count or 0) + (u.thoughts_token_count or 0)}
             return parsed.model_dump(), usage
         except errors.APIError as e:
+            if e.code in (401, 402, 403):          # bad key or no credits: stop everything
+                STOP.set()
+                raise
             if e.code not in (429, 500, 502, 503, 504) or attempt == 6:
                 raise
         except ValidationError:
@@ -329,6 +333,8 @@ def extract_pass(doc, page_no, image, text, mode, pass_no, hi_res) -> tuple[dict
 
 
 def process_page(doc: dict, page: dict, pdf_path: Path) -> dict:
+    if STOP.is_set():
+        raise RuntimeError("skipped: run stopped after a billing/auth error")
     with pymupdf.open(pdf_path) as pdf:
         img_path, image = render(pdf, doc, page["page"])
         raw_text = pdf[page["page"] - 1].get_text()
@@ -432,6 +438,9 @@ def main() -> None:
     (OUT / f"{name}_errors.json").write_text(json.dumps(errors_, indent=1))
     print(f"wrote {OUT.relative_to(ROOT)}/{name}.jsonl ({len(results)} pages, "
           f"{len(errors_)} errors)")
+    if STOP.is_set():
+        sys.exit("stopped early on a billing/auth error (see *_errors.json); "
+                 "rerun the same command to resume from the cache")
 
 
 if __name__ == "__main__":

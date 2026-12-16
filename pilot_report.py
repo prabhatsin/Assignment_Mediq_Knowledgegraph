@@ -1,11 +1,14 @@
-"""Phase 2 pilot check: 5 sample pages, number-guard flags, cost, and a projection
-of node count and cost for the full corpus.
+"""Phase 2 extraction report.
 
-Reads data/cache/extraction/pilot.jsonl; writes docs/pilot_report.md.
+  --run pilot  5 sample pages, number-guard flags, cost, and a projection of node
+               count and cost for the full corpus -> docs/pilot_report.md
+  --run all    the same per-document table and number-guard summary for the full
+               run, with actual (pre-merge) node counts -> docs/extraction_report.md
 """
 
 from __future__ import annotations
 
+import argparse
 import json
 import re
 from collections import Counter, defaultdict
@@ -14,8 +17,9 @@ from pathlib import Path
 from extract import LOW_QUALITY, PRICE_IN, PRICE_OUT
 
 ROOT = Path(__file__).parent
-PILOT = ROOT / "data" / "cache" / "extraction" / "pilot.jsonl"
-REPORT = ROOT / "docs" / "pilot_report.md"
+RUNS = ROOT / "data" / "cache" / "extraction"
+REPORTS = {"pilot": ROOT / "docs" / "pilot_report.md",
+           "all": ROOT / "docs" / "extraction_report.md"}
 
 ENTITY_FIELDS = {"Symptom": "symptoms", "Investigation": "investigations",
                  "Procedure": "procedures", "RedFlag": "red_flags",
@@ -64,7 +68,10 @@ def nodes_for(rows: list[dict]) -> Counter:
 
 
 def main() -> None:
-    rows = [json.loads(l) for l in PILOT.open()]
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--run", choices=list(REPORTS), default="pilot")
+    run = ap.parse_args().run
+    rows = [json.loads(l) for l in (RUNS / f"{run}.jsonl").open()]
     docs = {d["doc_id"]: d for d in map(json.loads, (ROOT / "manifest.jsonl").open())}
     pclass = [json.loads(l) for l in (ROOT / "data" / "page_class.jsonl").open()]
     pages_q = {(p["doc_id"], p["page"]): p for p in map(json.loads, (ROOT / "data" / "pages.jsonl").open())}
@@ -72,7 +79,7 @@ def main() -> None:
     w = out.append
 
     # ---------------------------------------------------------------- per-document summary
-    w("# Phase 2 pilot report\n")
+    w(f"# Phase 2 {'pilot' if run == 'pilot' else 'full extraction'} report\n")
     w("| document | type | pages | statements | flagged stmts | numbers checked | numbers flagged | in tok | out tok | cost $ |")
     w("|---|---|---|---|---|---|---|---|---|---|")
     by_doc = defaultdict(list)
@@ -113,6 +120,32 @@ def main() -> None:
     for r, s in flagged[:12]:
         w(f"- `{s['statement_id']}`: {s['review_reason']}  \n  text: {s['text'][:160]!r}")
     w("")
+
+    if run == "all":
+        errs = json.loads((RUNS / "all_errors.json").read_text())
+        empty = [r for r in rows if not r["statements"]]
+        w("## Coverage\n")
+        w(f"- pages extracted: {len(rows)}; failed: {len(errs)}; pages with no statements: "
+          f"{len(empty)}")
+        for e in errs[:20]:
+            w(f"  - failed {e['doc_id']} p{e['page']}: {e['error'][:120]}")
+        n = nodes_for(rows)
+        fixed = {"Document": sum(1 for d in docs.values() if d["content_available"]
+                                 and d["status"] in ("current", "superseded")),
+                 "Page": sum(1 for p in pages_q.values() if p["keep"]),
+                 "Specialty": len({d["specialty"] for d in docs.values()})}
+        counts = {**fixed, **n}
+        w("\n## Node counts from the extraction (before synonym merging)\n")
+        w("| label | nodes |")
+        w("|---|---|")
+        for k, v in sorted(counts.items(), key=lambda kv: -kv[1]):
+            w(f"| {k} | {v:,} |")
+        w(f"| **total** | **{sum(counts.values()):,}** |")
+        w("\nEntities are deduplicated by normalised name only; Phase 3 synonym merging "
+          "lowers Condition/Drug/Symptom/Investigation counts further.")
+        REPORTS[run].write_text("\n".join(out) + "\n")
+        print("\n".join(l for l in out if not l.startswith("| gl-") and not l.startswith("| stw-")))
+        return
 
     # ---------------------------------------------------------------- 5-page check
     w("## Five pages side by side\n")
@@ -191,7 +224,7 @@ def main() -> None:
     w(f"- **projected extraction cost: ${proj_cost:,.0f}** at standard pricing "
       f"(${PRICE_IN}/1M in, ${PRICE_OUT}/1M out incl. thinking); Batch API halves it "
       f"(~${proj_cost / 2:,.0f}); the pilot pages are cached and not re-billed")
-    REPORT.write_text("\n".join(out) + "\n")
+    REPORTS[run].write_text("\n".join(out) + "\n")
     print("\n".join(out))
 
 
