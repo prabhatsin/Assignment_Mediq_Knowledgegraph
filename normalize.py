@@ -68,7 +68,7 @@ def base_key(name: str) -> str:
     s = re.sub(r"[^a-z0-9]+", " ", s).strip()
     for a, b in SPELLING:
         s = re.sub(a, b, s)
-    words = s.split()
+    words = [w for w in s.split() if w != "mellitus"]          # diabetes mellitus = diabetes
     if words and len(words[-1]) > 4:
         w = words[-1]
         if w.endswith(("tases", "noses", "oses")):          # metastases -> metastasis
@@ -133,21 +133,23 @@ class Merger:
                 ak = base_key(a)
                 if not ak or ak == k:
                     continue
-                prev = self.alias["Condition"].get(ak)
-                if prev and prev != k:
-                    self.review.append(("Condition", a, f"{prev} | {k}",
-                                        "alias used for two different conditions; not merged"))
-                    self.alias["Condition"][ak] = ""            # poisoned: never merge
-                elif prev is None:
-                    # the letter-by-letter abbreviation match is the proof; it already
-                    # requires every qualifier word ("adult", "type 2") to be spelled out
-                    if is_abbreviation(a, c["name"]):
-                        self.alias["Condition"][ak] = k
-                    elif is_abbreviation(c["name"], a) and k not in self.alias["Condition"]:
-                        self.alias["Condition"][k] = ak      # name "STEMI", alias the long form
-                    else:
-                        self.review.append(("Condition", a, k, "page lists it as an alias but "
-                                            "it is not an abbreviation; not merged"))
+                # Only proven abbreviations compete (the letter-by-letter match already
+                # requires every qualifier word, "adult" or "type 2", to be spelled out).
+                if is_abbreviation(a, c["name"]):
+                    short, long_ = ak, k
+                elif is_abbreviation(c["name"], a):
+                    short, long_ = k, ak                  # name "STEMI", alias the long form
+                else:
+                    self.review.append(("Condition", a, k, "page lists it as an alias but "
+                                        "it is not an abbreviation; not merged"))
+                    continue
+                prev = self.alias["Condition"].get(short)
+                if prev is None:
+                    self.alias["Condition"][short] = long_
+                elif prev and prev != long_:
+                    self.review.append(("Condition", short, f"{prev} | {long_}",
+                                        "abbreviation of two different conditions; not merged"))
+                    self.alias["Condition"][short] = ""   # ambiguous: never merge
 
     def key(self, label: str, name: str) -> str:
         k = drug_key(name) if label == "Drug" else base_key(name)
@@ -157,9 +159,13 @@ class Merger:
         if target:
             self.merges.append((label, name, target, "abbreviation defined on page"))
             k = target
-        compact = k.replace(" ", "")                 # chorio amnionitis = chorioamnionitis
+        # chorio amnionitis = chorioamnionitis; diabetes type 1 = type 1 diabetes
+        compact = "".join(sorted(k.split())) if label == "Condition" else k.replace(" ", "")
         first = self.compact[label].setdefault(compact, k)
-        if first != k:
+        if first != k and label == "Condition" and k.replace(" ", "") != first.replace(" ", ""):
+            self.merges.append((label, name, first, "same words, different order"))
+            k = first
+        elif first != k:
             self.merges.append((label, name, first, "spacing/hyphenation variant"))
             k = first
         self.display.setdefault((label, k), name.strip())

@@ -1,7 +1,9 @@
 beautifulsoup4
+fastapi
 google-genai
 neo4j
 pydantic
 pymupdf
 python-dotenv
 requests
+uvicorn

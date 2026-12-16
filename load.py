@@ -29,7 +29,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 import extract as E
-from normalize import Merger
+from normalize import Merger, base_key, discriminators
 
 ROOT = Path(__file__).parent
 REVIEW = ROOT / "docs" / "merge_review.tsv"
@@ -52,6 +52,86 @@ PREFIX = {"Condition": "cond", "Drug": "drug", "Symptom": "sym", "Investigation"
           "Procedure": "proc", "RedFlag": "rf", "ReferralCriterion": "ref"}
 
 
+# Words that say what kind of document it is, not what it is about.
+GENERIC = {"guideline", "guidelines", "management", "consensus", "document", "for", "of", "the",
+           "in", "and", "icmr", "national", "diagnosis", "diagnostic", "treatment",
+           "standard", "workflow", "approach", "to", "on", "with", "part", "a", "b", "all",
+           "evidence", "based", "use", "image", "guided", "surgical", "s", "stw", "chapter",
+           "section", "introduction", "or", "its", "an"}
+AGE_WORDS = {"adult", "adults", "child", "children", "paediatric", "pediatric", "neonatal",
+             "neonate", "neonates", "newborn", "infant", "infants", "adolescent", "in"}
+CHILD_SPECIALTIES = {"Paediatrics", "Neonatology", "Pediatric Cardiology", "Paediatric Surgery",
+                     "Paediatric Tuberculosis"}
+# Guidelines whose title does not name the condition they are about.
+TITLE_TOPIC = {
+    "gl-consensus-and-evidence-based-inosa-guidelines-2014": "obstructive sleep apnea",
+    "gl-index-tb-guidelines": "extrapulmonary tuberculosis",
+    "gl-national-treatment-guidelines-antimicrobial-use-2025": "infectious disease syndromes",
+    "gl-2017-candida-auris-advisory": "candida auris infection",
+}
+
+
+def core_tokens(text: str) -> list[str]:
+    k = re.sub(r"\btype i\b", "type 1", base_key(text))
+    k = re.sub(r"\btype ii\b", "type 2", k)
+    k = re.sub(r"^\d+(\s\d+)*\s", "", k)           # "7 5 otitis externa" -> numbering
+    return [t for t in k.split() if t not in GENERIC and t not in AGE_WORDS
+            and not re.fullmatch(r"\d{4}", t)]
+
+
+def topic_match(topic: list[str], cond_key: str) -> float:
+    """Share of the topic's words found in the condition name (0..1); 0 if they
+    disagree on a type/stage/acuity qualifier."""
+    ct = set(core_tokens(cond_key))
+    if not topic or not ct:
+        return 0.0
+    td, cd = discriminators(" ".join(topic)) - AGE_WORDS, discriminators(cond_key) - AGE_WORDS
+    if not td <= cd:
+        return 0.0
+    if "".join(topic) == "".join(core_tokens(cond_key)):      # post partum = postpartum
+        return 1.0
+    same = lambda a, b: a == b or (min(len(a), len(b)) >= 4 and (a.startswith(b) or b.startswith(a)))  # noqa: E731
+    recall = sum(any(same(t, c) for c in ct) for t in set(topic)) / len(set(topic))
+    precision = sum(any(same(c, t) for t in topic) for c in ct) / len(ct)
+    # recall gates (the title's words must be there); F1 ranks, so "Type 1 diabetes"
+    # beats "Complications associated with type 1 diabetes" for a T1DM guideline
+    return 0.0 if recall < 0.67 else 2 * recall * precision / (recall + precision)
+
+
+def title_topics(title: str) -> list[list[str]]:
+    """The whole title, plus each part of 'X and Y' / 'X & Y' / 'X/Y' titles."""
+    parts = re.split(r"\s+(?:and|&)\s+|/", title, flags=re.I)
+    out = [core_tokens(title)] + ([core_tokens(p) for p in parts] if len(parts) > 1 else [])
+    return [t for t in out if t]
+
+
+def doc_population(d: dict) -> str:
+    words = set(base_key(d["title"]).split())
+    if d["specialty"] in CHILD_SPECIALTIES or words & {"child", "children", "paediatric",
+                                                       "pediatric", "neonatal", "newborn"}:
+        return "child"
+    if "adult" in words or "adults" in words or d["specialty"].startswith("Adult"):
+        return "adult"
+    return "any"
+
+
+NUMBERED_HEADING = re.compile(r"^\s*(\d{1,2}(?:\.\d{1,2}){1,3})\.?\s+([A-Z][^\n]{2,90}?)\s*$")
+
+
+def pdf_headings(doc: dict, page_no: int) -> list[str]:
+    """Numbered headings printed on a guideline page ('18.5 Antibiotic Associated
+    Diarrhoea'), from the PDF text layer; short lines only, so sentences are skipped."""
+    import pymupdf
+    with pymupdf.open(ROOT / doc["file"]) as pdf:
+        lines = pdf[page_no - 1].get_text().splitlines()
+    out = []
+    for line in lines:
+        m = NUMBERED_HEADING.match(line)
+        if m and len(m.group(2).split()) <= 10 and not re.search(r"\d{4}|doi|pmid", line, re.I):
+            out.append(f"{m.group(1)} {m.group(2).strip()}")
+    return out
+
+
 def slug(s: str, n: int = 60) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:n].rstrip("-")
 
@@ -67,6 +147,7 @@ class Graph:
         self.nodes: dict[str, dict[str, dict]] = defaultdict(dict)        # label -> id -> props
         self.rels: dict[tuple, dict] = {}                                # key -> row
         self.page_statements: dict[str, list[str]] = defaultdict(list)   # page id -> stmt ids
+        self.names: dict[str, set[str]] = defaultdict(set)               # condition -> names
 
     def node(self, label: str, nid: str, **props) -> str:
         cur = self.nodes[label].setdefault(nid, {"id": nid})
@@ -77,8 +158,9 @@ class Graph:
 
     def rel(self, a_label, a, rtype, b_label, b, prov: dict | None = None) -> None:
         sid = (prov or {}).get("statement_id", "")
+        props = {k: v for k, v in (prov or {}).items() if v is not None}
         self.rels.setdefault((a_label, a, rtype, b_label, b, sid),
-                             {"a": a, "b": b, "sid": sid, **(prov or {})})
+                             {"a": a, "b": b, "sid": sid, "props": props})
 
 
 def build(records: list[dict], docs: dict, pages: dict) -> tuple[Graph, Merger]:
@@ -112,14 +194,20 @@ def build(records: list[dict], docs: dict, pages: dict) -> tuple[Graph, Merger]:
         g.node("CareLevel", f"care:{v}", name=v)
 
     covers = defaultdict(Counter)
+    headings: dict[str, set[str]] = defaultdict(set)
     last_section: dict[str, str] = {}
     for r in sorted(records, key=lambda r: (r["doc_id"], r["page"])):
         d = docs[r["doc_id"]]
         pid = f"{r['doc_id']}:p{r['page']}"
-        heading = r["section_heading"] or last_section.get(r["doc_id"]) or d["title"]
+        printed = pdf_headings(d, r["page"]) if d["type"] == "guideline" else []
+        headings[r["doc_id"]].update(printed)
+        # a heading printed on the page beats one carried over from the previous page
+        heading = r["section_heading"] or (printed[0] if printed else None) or \
+            last_section.get(r["doc_id"]) or d["title"]
         last_section[r["doc_id"]] = heading
         sec = f"{r['doc_id']}:sec:{slug(heading)}"
         g.node("Section", sec, title=heading, doc_id=r["doc_id"])
+        headings[r["doc_id"]].add(heading)
         g.rel("Document", r["doc_id"], "HAS_SECTION", "Section", sec)
 
         page_conds = []
@@ -127,15 +215,15 @@ def build(records: list[dict], docs: dict, pages: dict) -> tuple[Graph, Merger]:
             ck = m.key("Condition", c["name"])
             cid = f"cond:{ck}"
             g.node("Condition", cid, name=c["name"].strip(), icd_code=c.get("icd_code"))
+            g.names[cid].update([c["name"].strip(), *[a.strip() for a in c.get("aliases", [])]])
             page_conds.append(cid)
+            covers[r["doc_id"]][cid] += 0           # a candidate for title/section match
             if c.get("subtype_of"):
                 parent = f"cond:{m.key('Condition', c['subtype_of'])}"
                 if parent != cid:
                     g.node("Condition", parent, name=c["subtype_of"].strip())
                     g.rel("Condition", cid, "SUBTYPE_OF", "Condition", parent,
                           {"doc_id": r["doc_id"], "page": r["page"], "statement_id": ""})
-            if d["type"] == "STW":
-                covers[r["doc_id"]][cid] += 3     # an STW page is about its conditions
 
         for st in r["statements"]:
             sid = st["statement_id"]
@@ -152,6 +240,7 @@ def build(records: list[dict], docs: dict, pages: dict) -> tuple[Graph, Merger]:
             for c in st["conditions"]:
                 cid = f"cond:{m.key('Condition', c)}"
                 g.node("Condition", cid, name=c.strip())
+                g.names[cid].add(c.strip())
                 conds.append(cid)
             for cid in conds:
                 g.rel("Statement", sid, "ABOUT", "Condition", cid, prov)
@@ -190,13 +279,44 @@ def build(records: list[dict], docs: dict, pages: dict) -> tuple[Graph, Merger]:
             for v in st["care_levels"]:
                 g.rel("Statement", sid, "AT_LEVEL", "CareLevel", f"care:{v}", prov)
 
-    # COVERS: conditions a document is substantially about (STW page conditions, or
-    # >= 3 statements in a guideline)
-    for doc_id, cnt in covers.items():
-        for cid, n in cnt.items():
-            if n >= 3:
+    # COVERS: what each document is about.
+    #   primary=true  the condition is named in the document title (or TITLE_TOPIC)
+    #   section=true  the condition is the subject of one of its section headings
+    #   otherwise     >= 3 statements are about it (a mention, not grounds to answer)
+    for doc_id in loaded:
+        d, cnt = docs[doc_id], covers[doc_id]
+        title = TITLE_TOPIC.get(doc_id, d["title"].replace("(All)", ""))
+        whole = f"cond:{m.key('Condition', re.sub(r'[(][^)]*[)]', '', title))}"
+        primary = {whole} if whole in cnt else set()        # title is a known name/alias
+        for topic in ([] if primary else title_topics(title)):
+            scored = sorted(((topic_match(topic, cid[5:]), cid) for cid in cnt), reverse=True)
+            if scored and scored[0][0] >= 0.5:
+                primary |= {cid for sc, cid in scored if sc >= scored[0][0] - 0.1}
+        if not primary:                       # no extracted condition matches the title:
+            name = TITLE_TOPIC.get(doc_id) or re.sub(r"\s*\(all\)\s*", "", d["title"], flags=re.I)
+            cid = f"cond:{m.key('Condition', name)}"
+            g.node("Condition", cid, name=name, source="document_title")
+            g.names[cid].add(name)
+            primary = {cid}
+        section = set()
+        for hd in headings[doc_id]:
+            ht = core_tokens(hd)
+            if 0 < len(ht) <= 6:
+                section |= {cid for cid in cnt if topic_match(ht, cid[5:]) >= 0.8}
+        g.nodes["Document"][doc_id].update(
+            population=doc_population(d),
+            primary_conditions=sorted(g.nodes["Condition"][c]["name"] for c in primary))
+        for cid in set(cnt) | primary:
+            n = cnt.get(cid, 0)
+            if cid in primary or cid in section or n >= 3:
                 g.rel("Document", doc_id, "COVERS", "Condition", cid,
-                      {"doc_id": doc_id, "statements": n})
+                      {"doc_id": doc_id, "statements": n, "primary": cid in primary,
+                       "section": cid in section and cid not in primary,
+                       "level": "title" if cid in primary else
+                                ("section" if cid in section else "mentions")})
+    for cid, names in g.names.items():
+        if cid in g.nodes["Condition"]:
+            g.nodes["Condition"][cid]["aliases"] = " | ".join(sorted(names))
 
     # no empty nodes: an entity that only appeared in a page's condition list, with no
     # statement or relationship behind it, is not created
@@ -240,6 +360,12 @@ def write(g: Graph, driver, database: str | None) -> None:
         for batch in chunks(rows):
             s.run("UNWIND $rows AS r MATCH (st:Statement {page_id: r.pid}) "
                   "WHERE NOT st.id IN r.ids DETACH DELETE st", rows=batch)
+        # Rebuild, don't accumulate: drop every relationship that carries provenance for
+        # the documents being loaded (merge rules may have re-keyed their entities), then
+        # MERGE them again from this build. Entities left orphaned are removed below.
+        docs_loaded = list(g.nodes["Document"])
+        s.run("MATCH ()-[r]->() WHERE r.doc_id IN $docs "
+              "CALL (r) { DELETE r } IN TRANSACTIONS OF 20000 ROWS", docs=docs_loaded)
         for label in LABELS:
             rows = list(g.nodes[label].values())
             for batch in chunks(rows):
@@ -251,7 +377,7 @@ def write(g: Graph, driver, database: str | None) -> None:
             for batch in chunks(rows):
                 s.run(f"UNWIND $rows AS r MATCH (a:{al} {{id: r.a}}) MATCH (b:{bl} {{id: r.b}}) "
                       f"MERGE (a)-[x:{rt} {{statement_id: r.sid}}]->(b) "
-                      f"SET x.doc_id = r.doc_id, x.page = r.page, x.statements = r.statements",
+                      f"SET x += r.props",
                       rows=batch)
         # entities left without any relationship (e.g. after a page was re-extracted)
         for label in ENTITY_LABELS:

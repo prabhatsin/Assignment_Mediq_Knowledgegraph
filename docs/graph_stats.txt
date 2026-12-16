@@ -1,48 +1,48 @@
-Graph stats  2026-12-16 19:52 UTC
+Graph stats  2026-12-16 20:31 UTC
 
-total nodes             19,885   target > 14,000: PASS   AuraDB Free cap 200,000: OK
-total relationships     57,400   AuraDB Free cap 400,000: OK
+total nodes             22,851   target > 14,000: PASS   AuraDB Free cap 200,000: OK
+total relationships     67,106   AuraDB Free cap 400,000: OK
 
 nodes per label
-  Statement                6,123
-  Regimen                  2,836
-  Symptom                  2,371
-  Investigation            1,878
-  Procedure                1,727
-  Condition                1,112
-  RedFlag                  1,063
-  Drug                     1,010
-  ReferralCriterion          829
-  Page                       392
-  Section                    342
-  Document                   163
+  Statement                7,470
+  Regimen                  3,209
+  Symptom                  2,598
+  Investigation            2,170
+  Procedure                1,818
+  RedFlag                  1,254
+  Condition                1,245
+  Drug                     1,117
+  ReferralCriterion          854
+  Page                       518
+  Section                    395
+  Document                   164
   Specialty                   28
   Population                   7
   CareLevel                    4
 
 relationships per type
-  MENTIONS                12,849
-  ABOUT                    7,019
-  HAS_STATEMENT            6,123
-  ON_PAGE                  6,123
-  HAS_SYMPTOM              4,900
-  INVESTIGATED_BY          4,341
-  APPLIES_TO               3,597
-  RECOMMENDS               2,984
-  USES_DRUG                2,984
-  HAS_RED_FLAG             1,669
-  REFER_WHEN               1,159
-  AT_LEVEL                 1,014
-  COVERS                     938
-  SUBTYPE_OF                 611
-  HAS_PAGE                   392
-  HAS_SECTION                342
-  CONTRAINDICATES            192
-  IN_SPECIALTY               163
+  MENTIONS                14,425
+  ABOUT                    8,814
+  HAS_STATEMENT            7,470
+  ON_PAGE                  7,470
+  HAS_SYMPTOM              5,586
+  INVESTIGATED_BY          5,141
+  APPLIES_TO               4,463
+  RECOMMENDS               3,378
+  USES_DRUG                3,378
+  HAS_RED_FLAG             2,030
+  REFER_WHEN               1,206
+  AT_LEVEL                 1,042
+  SUBTYPE_OF                 703
+  COVERS                     702
+  HAS_PAGE                   518
+  HAS_SECTION                395
+  CONTRAINDICATES            221
+  IN_SPECIALTY               164
 
 orphan nodes (no relationships)             0   target 0: PASS
 statements with no page link                0   target 0: PASS
 duplicate ids                               0   target 0: PASS
 nodes without an id                         0
 clinical relationships missing doc_id/page/statement_id    0   target 0: PASS
-statements flagged needs_review            41 of 6,123
+statements flagged needs_review            57 of 7,470

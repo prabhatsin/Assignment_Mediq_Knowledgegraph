@@ -245,6 +245,10 @@ STOP = threading.Event()   # set on a billing/auth error so queued pages are not
 # Mean cost per request measured in the pilot (USD). Used to reserve budget before a
 # call; the reservation is replaced by the real cost from usage_metadata afterwards.
 EST_COST = {"STW": 0.061, "guideline": 0.018}
+# Reserved per in-flight request: the most expensive request seen per type, so actual
+# spend cannot pass the budget unless a single page costs more than any page so far.
+# (Reserving the mean let a T1DM run end at $3.06 on a $3.00 budget.)
+RESERVE_COST = {"STW": 0.11, "guideline": 0.06}
 
 
 class Budget:
@@ -359,7 +363,7 @@ def extract_pass(doc, page_no, image, text, mode, pass_no, hi_res) -> tuple[dict
     if path.exists():
         c = json.loads(path.read_text())
         return c["result"], c["usage"], True
-    est = EST_COST[doc["type"]]
+    est = RESERVE_COST[doc["type"]]
     if not BUDGET.reserve(est):
         raise BudgetExhausted(f"budget ${BUDGET.limit} reached")
     try:
