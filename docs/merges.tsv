@@ -5,20 +5,26 @@ Condition	Chorioamnionitis	chorio amnionitis	spacing/hyphenation variant
 Condition	DCIS	ductal carcinoma in situ	abbreviation defined on page
 Condition	Genitourinary Tuberculosis	genito urinary tuberculosis	spacing/hyphenation variant
 Condition	PUO	pyrexia of unknown origin	abbreviation defined on page
+Condition	Post Partum Haemorrhage	postpartum hemorrhage	spacing/hyphenation variant
 Condition	Prediabetes	pre diabetes	spacing/hyphenation variant
 Condition	UTI	urinary tract infection	abbreviation defined on page
 Condition	prediabetes	pre diabetes	spacing/hyphenation variant
 Drug	ACEi	ace i	spacing/hyphenation variant
+Drug	Acetaminophen	paracetamol	dose-form prefix / drug synonym
 Drug	Amoxclav	amox clav	spacing/hyphenation variant
 Drug	Amoxycillin	amoxicillin	dose-form prefix / drug synonym
 Drug	Anti-coagulants	anticoagulant	spacing/hyphenation variant
+Drug	Anti-histaminics	antihistaminic	spacing/hyphenation variant
 Drug	Cap. Fluoxetine	fluoxetine	dose-form prefix / drug synonym
 Drug	Cefalexin	cephalexin	dose-form prefix / drug synonym
 Drug	Co-trimoxazole	cotrimoxazole	dose-form prefix / drug synonym
+Drug	Epinephrine	adrenaline	dose-form prefix / drug synonym
 Drug	GLP 1RA	glp 1 ra	spacing/hyphenation variant
 Drug	GLP-1RA	glp 1 ra	spacing/hyphenation variant
 Drug	GLP1 RA	glp 1 ra	spacing/hyphenation variant
 Drug	HRE	h r e	spacing/hyphenation variant
+Drug	IV Antibiotics	antibiotic	dose-form prefix / drug synonym
+Drug	IV antibiotics	antibiotic	dose-form prefix / drug synonym
 Drug	IV fluid infusion	fluid infusion	dose-form prefix / drug synonym
 Drug	IV fluids	fluid	dose-form prefix / drug synonym
 Drug	IV iron	iron	dose-form prefix / drug synonym
@@ -53,6 +59,7 @@ Drug	Inj Quinine	quinine	dose-form prefix / drug synonym
 Drug	Inj Steroids	steroid	dose-form prefix / drug synonym
 Drug	Inj Teicoplanin	teicoplanin	dose-form prefix / drug synonym
 Drug	Inj Terlipressin	terlipressin	dose-form prefix / drug synonym
+Drug	Inj Tetanus toxoid	tetanus toxoid	dose-form prefix / drug synonym
 Drug	Inj Thiamine	thiamine	dose-form prefix / drug synonym
 Drug	Inj Vancomcyin	vancomcyin	dose-form prefix / drug synonym
 Drug	Inj Vancomycin	vancomycin	dose-form prefix / drug synonym
@@ -62,6 +69,7 @@ Drug	Inj vancomycin	vancomycin	dose-form prefix / drug synonym
 Drug	Inj. Octreotide	octreotide	dose-form prefix / drug synonym
 Drug	Inj. Oxytocin	oxytocin	dose-form prefix / drug synonym
 Drug	Inj. Pantoprazole	pantoprazole	dose-form prefix / drug synonym
+Drug	Inj. Phenobarbitone	phenobarbitone	dose-form prefix / drug synonym
 Drug	Inj. Phenytoin	phenytoin	dose-form prefix / drug synonym
 Drug	Inj. Somatostatin	somatostatin	dose-form prefix / drug synonym
 Drug	Inj. Vancomycin	vancomycin	dose-form prefix / drug synonym
@@ -69,14 +77,21 @@ Drug	NS	normal saline	dose-form prefix / drug synonym
 Drug	Non-Steroidal Anti-Inflammatory Drugs (NSAIDs)	nonsteroidal anti inflammatory drug	spacing/hyphenation variant
 Drug	Norepinephrine	noradrenaline	dose-form prefix / drug synonym
 Drug	ORS	oral rehydration solution	dose-form prefix / drug synonym
+Drug	Oral TKI	tki	dose-form prefix / drug synonym
 Drug	Oral Tolvaptan	tolvaptan	dose-form prefix / drug synonym
 Drug	Oral antihyperglycemic agents	antihyperglycemic agent	dose-form prefix / drug synonym
 Drug	Oral beta-blocker	beta blocker	dose-form prefix / drug synonym
 Drug	Oral corticosteroids (minipulse)	corticosteroid	dose-form prefix / drug synonym
 Drug	Oral hematinics	hematinic	dose-form prefix / drug synonym
+Drug	Oral prednisolone	prednisolone	dose-form prefix / drug synonym
 Drug	Oral steroid (minipulse)	steroid	dose-form prefix / drug synonym
+Drug	Oral steroid mini pulse	steroid mini pulse	dose-form prefix / drug synonym
 Drug	Oral steroids	steroid	dose-form prefix / drug synonym
+Drug	PGE1	pg e1	spacing/hyphenation variant
 Drug	RL	ringer lactate	dose-form prefix / drug synonym
+Drug	Ringer's Lactate	ringer lactate	dose-form prefix / drug synonym
+Drug	Ringer’s lactate	ringer lactate	dose-form prefix / drug synonym
+Drug	Syrup Lactulose	lactulose	dose-form prefix / drug synonym
 Drug	T. Atomoxetine	atomoxetine	dose-form prefix / drug synonym
 Drug	T. Clonidine	clonidine	dose-form prefix / drug synonym
 Drug	T. Risperidone	risperidone	dose-form prefix / drug synonym
@@ -99,14 +114,18 @@ Drug	Tab. Thyroxine	thyroxine	dose-form prefix / drug synonym
 Drug	Trimethoprim Sulfamethoxazole	cotrimoxazole	dose-form prefix / drug synonym
 Drug	Trimethoprim-Sulfamethoxazole	cotrimoxazole	dose-form prefix / drug synonym
 Drug	Trimethoprim-sulfamethoxazole	cotrimoxazole	dose-form prefix / drug synonym
+Drug	Vitamin K	phytomenadione	dose-form prefix / drug synonym
 Drug	anti-snake venom	antisnake venom	spacing/hyphenation variant
+Drug	antimalarials	anti malarial	spacing/hyphenation variant
 Drug	antiplatelets	anti platelet	spacing/hyphenation variant
+Drug	co-trimoxazole	cotrimoxazole	dose-form prefix / drug synonym
 Drug	dual antiplatelets	dual anti platelet	spacing/hyphenation variant
 Drug	lignocaine	lidocaine	dose-form prefix / drug synonym
 Drug	oral Artesunate+Pyrimethamine /Sulphadoxine	artesunate pyrimethamine sulfadoxine	dose-form prefix / drug synonym
 Drug	oral Pantoprazole	pantoprazole	dose-form prefix / drug synonym
 Drug	oral Quinine	quinine	dose-form prefix / drug synonym
 Drug	oral and nasal decongestants	and nasal decongestant	dose-form prefix / drug synonym
+Drug	oral antibiotic	antibiotic	dose-form prefix / drug synonym
 Drug	oral antibiotics	antibiotic	dose-form prefix / drug synonym
 Drug	oral contraceptives	contraceptives	dose-form prefix / drug synonym
 Drug	oral corticosteroids	corticosteroid	dose-form prefix / drug synonym
@@ -114,35 +133,54 @@ Drug	oral decongestants	decongestant	dose-form prefix / drug synonym
 Drug	oral iron	iron	dose-form prefix / drug synonym
 Drug	oral methylxanthine	methylxanthine	dose-form prefix / drug synonym
 Drug	oral steroids	steroid	dose-form prefix / drug synonym
+Drug	oral steroids mini pulse	steroids mini pulse	dose-form prefix / drug synonym
 Drug	tab labetalol	labetalol	dose-form prefix / drug synonym
+Drug	vitamin K	phytomenadione	dose-form prefix / drug synonym
+Investigation	Bone scan	bonescan	spacing/hyphenation variant
 Investigation	CHEST X-RAY	chestx ray	spacing/hyphenation variant
+Investigation	CHEST XRAY	chestx ray	spacing/hyphenation variant
 Investigation	Chest X Ray	chestx ray	spacing/hyphenation variant
 Investigation	Chest X ray	chestx ray	spacing/hyphenation variant
+Investigation	Chest X- ray	chestx ray	spacing/hyphenation variant
 Investigation	Chest X-Ray	chestx ray	spacing/hyphenation variant
 Investigation	Chest X-ray	chestx ray	spacing/hyphenation variant
 Investigation	Chest Xray	chestx ray	spacing/hyphenation variant
 Investigation	Chest x-ray	chestx ray	spacing/hyphenation variant
 Investigation	E.C.G	ecg	spacing/hyphenation variant
 Investigation	Electro Cardiogram	electrocardiogram	spacing/hyphenation variant
+Investigation	GCC for RNFL thickness	gcc for rnflthickness	spacing/hyphenation variant
 Investigation	Gene Xpert	genexpert	spacing/hyphenation variant
+Investigation	HBs Ag	hbsag	spacing/hyphenation variant
+Investigation	HER2/neu	her2neu	spacing/hyphenation variant
+Investigation	IgM anti HEV	igm antihev	spacing/hyphenation variant
+Investigation	IgM anti-HAV	igm antihav	spacing/hyphenation variant
 Investigation	Ki-67	ki67	spacing/hyphenation variant
 Investigation	Microalbuminuria	micro albuminuria	spacing/hyphenation variant
 Investigation	X- Ray KUB	xray kub	spacing/hyphenation variant
+Investigation	Xray	x ray	spacing/hyphenation variant
 Investigation	bio-chemistry	biochemistry	spacing/hyphenation variant
 Investigation	bone scan	bonescan	spacing/hyphenation variant
 Investigation	chest X-ray	chestx ray	spacing/hyphenation variant
 Investigation	chest Xray	chestx ray	spacing/hyphenation variant
+Investigation	intraocular pressure (IOP)	intra ocular pressure	spacing/hyphenation variant
 Investigation	routine biochemistry	routine bio chemistry	spacing/hyphenation variant
 Procedure	3D CRT	3dcrt	spacing/hyphenation variant
+Procedure	I/V antibiotics	iv antibiotic	spacing/hyphenation variant
 Procedure	Ileocolonoscopy	ileo colonoscopy	spacing/hyphenation variant
+Procedure	Life style modification	lifestyle modification	spacing/hyphenation variant
 Procedure	NbUVB	nb uv b	spacing/hyphenation variant
 Procedure	Postoperative RT	post operative rt	spacing/hyphenation variant
 Procedure	Re-vascularization	revascularization	spacing/hyphenation variant
 Procedure	electroconvulsive therapy	electro convulsive therapy	spacing/hyphenation variant
+Procedure	orogastric tube feeding	oro gastric tube feeding	spacing/hyphenation variant
 Procedure	postoperative RT	post operative rt	spacing/hyphenation variant
+RedFlag	distal neurovascular deficit	distal neuro vascular deficit	spacing/hyphenation variant
 ReferralCriterion	Non responders	nonresponder	spacing/hyphenation variant
+ReferralCriterion	Red Flag Signs	redflag sign	spacing/hyphenation variant
+ReferralCriterion	Red flag sign (Bleeding, Venous ulcer)	redflag sign	spacing/hyphenation variant
 Symptom	Chest indrawing	chest in drawing	spacing/hyphenation variant
 Symptom	chest indrawing	chest in drawing	spacing/hyphenation variant
 Symptom	extrapyramidal symptoms	extra pyramidal symptom	spacing/hyphenation variant
 Symptom	extrapyramidal symptoms (EPS)	extra pyramidal symptom	spacing/hyphenation variant
 Symptom	hepato-splenomegaly	hepatosplenomegaly	spacing/hyphenation variant
+Symptom	multi-organ failure	multiorgan failure	spacing/hyphenation variant

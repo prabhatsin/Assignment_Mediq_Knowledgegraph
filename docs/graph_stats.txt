@@ -1,0 +1,48 @@
+Graph stats  2026-12-16 19:52 UTC
+
+total nodes             19,885   target > 14,000: PASS   AuraDB Free cap 200,000: OK
+total relationships     57,400   AuraDB Free cap 400,000: OK
+
+nodes per label
+  Statement                6,123
+  Regimen                  2,836
+  Symptom                  2,371
+  Investigation            1,878
+  Procedure                1,727
+  Condition                1,112
+  RedFlag                  1,063
+  Drug                     1,010
+  ReferralCriterion          829
+  Page                       392
+  Section                    342
+  Document                   163
+  Specialty                   28
+  Population                   7
+  CareLevel                    4
+
+relationships per type
+  MENTIONS                12,849
+  ABOUT                    7,019
+  HAS_STATEMENT            6,123
+  ON_PAGE                  6,123
+  HAS_SYMPTOM              4,900
+  INVESTIGATED_BY          4,341
+  APPLIES_TO               3,597
+  RECOMMENDS               2,984
+  USES_DRUG                2,984
+  HAS_RED_FLAG             1,669
+  REFER_WHEN               1,159
+  AT_LEVEL                 1,014
+  COVERS                     938
+  SUBTYPE_OF                 611
+  HAS_PAGE                   392
+  HAS_SECTION                342
+  CONTRAINDICATES            192
+  IN_SPECIALTY               163
+
+orphan nodes (no relationships)             0   target 0: PASS
+statements with no page link                0   target 0: PASS
+duplicate ids                               0   target 0: PASS
+nodes without an id                         0
+clinical relationships missing doc_id/page/statement_id    0   target 0: PASS
+statements flagged needs_review            41 of 6,123

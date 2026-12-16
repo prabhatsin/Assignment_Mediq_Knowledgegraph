@@ -1,19 +1,31 @@
 label	a	b	reason
+Condition	ACS	acute coronary syndrome | coronary artery disease	alias used for two different conditions; not merged
+Condition	ACTIVE LOWER GI BLEEDING	presentation with hematochezia or melena and ugie is normal	page lists it as an alias but it is not an abbreviation; not merged
+Condition	ACUTE GASTROINTESTINAL BLEED	acute gastrointestinal bleed in adults part b	page lists it as an alias but it is not an abbreviation; not merged
+Condition	AD	aortic dissection | acute aortic dissection	alias used for two different conditions; not merged
 Condition	AMR	antimicrobial resistance	page lists it as an alias but it is not an abbreviation; not merged
+Condition	AO/OTA type-31-A pertrochanteric fractures	intertrochanteric femoral fractures	page lists it as an alias but it is not an abbreviation; not merged
 Condition	AOM	resolving aom	page lists it as an alias but it is not an abbreviation; not merged
 Condition	ARI	acute respiratory infection in adult	page lists it as an alias but it is not an abbreviation; not merged
+Condition	ASD	autism spectrum disorder | atrial septal defect	alias used for two different conditions; not merged
 Condition	ATT Hepatitis	antitubercular therapy related hepatitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	ATT Related Hepatitis	antitubercular therapy related hepatitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	AUR	acute urinary retention in men	page lists it as an alias but it is not an abbreviation; not merged
+Condition	AV septal defect	atrioventricular septal defect	page lists it as an alias but it is not an abbreviation; not merged
+Condition	AVSD	atrioventricular septal defect	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Abdominal TB	adult abdominal tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Abdominal TB	pediatric abdominal tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Abscess	furuncle abscess	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Ac. Epididymo-Orchitis	acute epididymo orchitis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Acne vulgaris	acne	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Acute Coronary Syndrome	coronary artery disease	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Acute Dissection	acute aortic dissection	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Acute GI Bleed in Adults	acute gi bleed	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Acute Gastrointestinal Bleed	acute gi bleed	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Acute Pyelonephritis	pyelonephritis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Acute Severe Asthma	acute asthma	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Acute cholangitis	acute cholangitis and cholecystitis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Acute cholecystitis	acute calculous cholecystitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Acute diverticulitis	diverticulitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Acute febrile syndrome	acute undifferentiated febrile illness	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Acute myelopathy like tuberculosis	acute myelopathy	page lists it as an alias but it is not an abbreviation; not merged
@@ -23,16 +35,21 @@ Condition	Acute otitis externa	otitis externa	page lists it as an alias but it i
 Condition	Acute otitis media	resolving aom	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Acute paronychia	paronychia	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Acute pharyngitis	pharyngitis and sore throat	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Acute scrotum	acute scrotum in children	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Acute septic Arthritis	septic arthritis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Adult Lymph Node TB	adult lymph node tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Adult Musculoskeletal TB	adult musculoskeletal tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Adult Tubercular Meningitis	tubercular meningitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Allergic (reaction is secondary to allergens such as pollen)	allergic conjunctivitis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Alopecia due to inherited/ congenital disorders	congenital alopecia	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Alzheimer's Disease	probable ad	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Alzheimers Dementia	probable ad	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Animal (Dog/cat/monkey/Human)	bite wound infection	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Aortic Dissection	acute aortic dissection	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Aspergillus	fungal keratitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Atonic PPH	postpartum hemorrhage	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Atopic dermatitis	atopic eczema	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Autoimmune blistering diseases	immunobullous dermatosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	B.10.2	chronic osteomyelitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	B.10.3	gas gangrene	page lists it as an alias but it is not an abbreviation; not merged
 Condition	B.10.4	septic arthritis	page lists it as an alias but it is not an abbreviation; not merged
@@ -44,13 +61,17 @@ Condition	B.11.3.1	orbital cellulitis	page lists it as an alias but it is not an
 Condition	B.11.3.2	preseptal cellulitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	B.11.4	infectious retinitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	B.12.1	acute bronchitis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Biliary Obstruction	obstructive jaundice	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Bradyarrhythmia	bradyarrthymias in symptomatic patient	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Brain Abscess	complicated	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Brain tumors	suspected brain tumor	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Bronchitis	acute bronchitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	CAP	community acquired pneumonia | pneumonia lrti	alias used for two different conditions; not merged
 Condition	CBD STONES	common bile duct stone	page lists it as an alias but it is not an abbreviation; not merged
 Condition	CBD STONES IN CASE OF GALL STONE DISEASE	common bile duct stone	page lists it as an alias but it is not an abbreviation; not merged
 Condition	CBD stones	common bile duct stone	page lists it as an alias but it is not an abbreviation; not merged
+Condition	CCHD	critical heart disease in the newborn	page lists it as an alias but it is not an abbreviation; not merged
+Condition	CHD	critical heart disease in the newborn	page lists it as an alias but it is not an abbreviation; not merged
 Condition	CHF	heart failure	page lists it as an alias but it is not an abbreviation; not merged
 Condition	CLABSI	central line associated bloodstream infection	page lists it as an alias but it is not an abbreviation; not merged
 Condition	CMV	cmv infection	page lists it as an alias but it is not an abbreviation; not merged
@@ -62,15 +83,22 @@ Condition	CRS	chronic rhinosinusitis	page lists it as an alias but it is not an 
 Condition	CRSsNP	chronic sinusitis without nasal polypi	page lists it as an alias but it is not an abbreviation; not merged
 Condition	CRSwNP	chronic sinusitis with nasal polypi	page lists it as an alias but it is not an abbreviation; not merged
 Condition	CVD	cardiovascular disease	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Callus	corns callosity	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Candida species	fungal keratitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Catheter-related bloodstream infection	clabsi	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Cavernous Sinus Thrombosis	complicated	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Cerebral venous sinus thrombosis	cerebral venous thrombosis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Chicken Pox	varicella	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Childhood empyema	empyema thoracis in children	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Cholangitis	acute cholangitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Cholangitis	cholecystitis and cholangitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Cholecystitis	cholecystitis and cholangitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Chorio-amnionitis	chorioamnionitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Chorioamnionitis	chorio amnionitis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Chronic Stable angina	coronary artery disease	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Chronic Venous Insufficiency	varicose vein	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Chronic bullous disease of childhood	linear iga bullous diseases chronic bullous disease of childhood	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Chronic spontaneous	chronic spontaneous urticaria	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Cirrhosis	chronic liver disease	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Clean incised wounds	clean incised wounds stroke cuts sharp cuts involving only skin	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Clinical Diabetes	diabetes	page lists it as an alias but it is not an abbreviation; not merged
@@ -85,24 +113,41 @@ Condition	Complicated - persistence and non-improvement of symptoms & new onset 
 Condition	Complicated appendicitis	complicated	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Complicated orbital cellulitis	complicated	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Conductive HL	conductive hearing loss	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Congenital Hernia	congenital inguinal hernias	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Contact lens associated & Pseudomonas spp. keratoconjunctivitis	pseudomonas spp keratoconjunctivitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Contaminated wounds	contused lacerated wounds contaminated wound	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Contused lacerated wounds	contused lacerated wounds contaminated wound	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Critical AS	critical stenosis of pv mv av	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Critical CHD	critical heart disease in the newborn	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Critical PS	critical stenosis of pv mv av	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Croup	laryngotracheobronchitis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Cryptorchidism	undescended testis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Cytomegalovirus disease	cmv disease	page lists it as an alias but it is not an abbreviation; not merged
 Condition	DKA	diabetic ketoacidosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	DKA	hyperglycemic emergencies	page lists it as an alias but it is not an abbreviation; not merged
 Condition	DM	diabetes	page lists it as an alias but it is not an abbreviation; not merged
+Condition	DORV	double outlet right ventricle with vsd ps	page lists it as an alias but it is not an abbreviation; not merged
+Condition	DRESS syndrome	drug induced hypersensitivity syndrome dress	page lists it as an alias but it is not an abbreviation; not merged
+Condition	DRESS syndrome	drug rash with eosinophilia and systemic symptoms syndrome	page lists it as an alias but it is not an abbreviation; not merged
 Condition	DS-TB	drug susceptible tb | drug sensitive tuberculosis	alias used for two different conditions; not merged
+Condition	Dermatitis	eczema dermatitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Diabetes	type 2 diabetes	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Diabetes mellitus	diabetes	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Diabetic peripheral neuropathy with loss of protective sensation	neuropathy loss of protective sensation	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Diarrhea	acute diarrhea	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Disseminated HSV infection	disseminated or cns hsv infection	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Distal radial fractures	fracture distal end radius	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Distal radius fracture	fracture distal end radius	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Drug Sensitive-TB	drug sensitive tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Drug induced hypersensitivity syndrome	drug rash with eosinophilia and systemic symptoms syndrome	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Ductal Carcinoma In Situ	dcis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Eczema	eczema dermatitis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Empyema	empyema thoracis in children	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Endogenous/ Hematogenous (bacteraemia any source)	endogenous hematogenous endophthalmitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Endothelial	endothelial viral keratitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Enteric GNBs	bacterial infection	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Epididymitis	epididymitis epididymo orchitis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Epididymo-orchitis	epididymitis epididymo orchitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Epidural abscess	acute myelopathy	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Epiglottis	epiglottitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Epithelial	epithelial viral keratitis	page lists it as an alias but it is not an abbreviation; not merged
@@ -113,7 +158,10 @@ Condition	Eyelid infections	periocular infection	page lists it as an alias but i
 Condition	FEMALE GENITAL	female genital tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	FEMALE GENITAL TB	female genital tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	FGTB	female genital tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Fat necrosis	fat necrosis of scrotum	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Febrile Child	fever in children	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Femoral neck fractures	fracture neck of femur	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Fibroid	uterine fibroid	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Fibroids	leiomyoma	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Fibroids & Polyps	uterine fibroids and polyp	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Folliculitis	folliculitis uncomplicated superficial	page lists it as an alias but it is not an abbreviation; not merged
@@ -123,6 +171,7 @@ Condition	Fusarium	fungal keratitis	page lists it as an alias but it is not an a
 Condition	GABHS pharyngitis	streptococcal pharyngitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	GASTROINTESTINAL	gastrointestinal tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	GDM	gestational diabetes mellitus | gestational diabetes	alias used for two different conditions; not merged
+Condition	GI BLEEDING	acute gastrointestinal bleed in adults part b	page lists it as an alias but it is not an abbreviation; not merged
 Condition	GI TB	gastrointestinal tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	GUTB	genitourinary tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Gastro-duodenal TB	gastrointestinal tb	page lists it as an alias but it is not an abbreviation; not merged
@@ -132,25 +181,46 @@ Condition	Glomerular disorders	glomerular disease	page lists it as an alias but 
 Condition	Gonococcal arthritis	septic arthritis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	HA-IAIs	hospital acquired intra abdominal infection	page lists it as an alias but it is not an abbreviation; not merged
 Condition	HAI	hospital acquired sepsis organ device	page lists it as an alias but it is not an abbreviation; not merged
+Condition	HCC	hepatocellular carcinoma	page lists it as an alias but it is not an abbreviation; not merged
+Condition	HCC	primary liver tumor	page lists it as an alias but it is not an abbreviation; not merged
 Condition	HD	hemodialysis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	HER2 over-expressing tumors	her2 positive non metastatic breast cancer	page lists it as an alias but it is not an abbreviation; not merged
+Condition	HF	heart failure | pediatric heart failure	alias used for two different conditions; not merged
 Condition	HHS	hyperglycemic emergencies	page lists it as an alias but it is not an abbreviation; not merged
+Condition	HIE	hypoxic ischemic encephalopathy | post asphyxial management of neonates	alias used for two different conditions; not merged
 Condition	HL	hearing impairment in pediatric age group	page lists it as an alias but it is not an abbreviation; not merged
+Condition	HLHS	hypoplastic left heart	page lists it as an alias but it is not an abbreviation; not merged
 Condition	HSCT	bone marrow transplant	page lists it as an alias but it is not an abbreviation; not merged
 Condition	HSV CNS infection	disseminated or cns hsv infection	page lists it as an alias but it is not an abbreviation; not merged
 Condition	HTN	hypertension in adult	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Haematuria	gross hematuria	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Hair loss	alopecia hair loss	page lists it as an alias but it is not an abbreviation; not merged
+Condition	HbAS	carriers heterozygous	page lists it as an alias but it is not an abbreviation; not merged
+Condition	HbS-β thalassemia	other symptomatic genetic variant	page lists it as an alias but it is not an abbreviation; not merged
+Condition	HbSD-Punjab disease	other symptomatic genetic variant	page lists it as an alias but it is not an abbreviation; not merged
+Condition	HbSE disease	other symptomatic genetic variant	page lists it as an alias but it is not an abbreviation; not merged
+Condition	HbSS	disease sufferer homozygous	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Hearing Loss	hearing impairment in pediatric age group	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Heart Failure: A Breathless Patient	heart failure	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Hemolytic disease	hemolytic anemia	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Hepatitis	parenchymal liver disease	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Hepatocellular Carcinoma	primary liver tumor	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Herpes zoster ophthalmicus	varicella zoster ophthalmicus	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Human and animal bites wound infections	bite wound infection	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Hyperbilirubinemia	neonatal jaundice in infants 35 week	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Hyperglycemia	type 2 diabetes	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Hyperthermia	thermal care of newborn	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Hypervolemia	hypervolemic hyponatremia	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Hypoglycaemia	hypoglycemic episodes	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Hypoplastic Left Heart Syndrome	hypoplastic left heart	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Hypothermia in newborns	thermal care of newborn	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Hypovolemia	hypovolemic hyponatremia	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Hypoxic-ischemic encephalopathy	post asphyxial management of neonates	page lists it as an alias but it is not an abbreviation; not merged
 Condition	IFG	impaired fasting glucose | prediabetes	alias used for two different conditions; not merged
 Condition	IGT	impaired glucose tolerance | prediabetes	alias used for two different conditions; not merged
 Condition	IGT/IFG	pre diabetes	page lists it as an alias but it is not an abbreviation; not merged
+Condition	IHCC	intrahepatic cholangiocarcinoma	page lists it as an alias but it is not an abbreviation; not merged
+Condition	IMH	intramural hematoma	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Ileocecal TB	intestinal tb	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Impaired Fasting Glucose	prediabetes	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Impaired Glucose tolerance	prediabetes	page lists it as an alias but it is not an abbreviation; not merged
@@ -165,14 +235,18 @@ Condition	Infections in SOT recipients	infections in solid organ transplant reci
 Condition	Infectious retinitis	retinitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Infective exacerbation	infective exacerbation of asthma copd	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Infective retinitis	retinitis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Infertility	female infertility	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Influenza	influenza like symptom	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Influenza like illness	influenza like symptom	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Inguinal hernia	congenital inguinal hernias	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Insect bite with possible subsequent secondary infection	insect bites	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Intestinal TB	gastrointestinal tb	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Jaundice	neonatal jaundice	page lists it as an alias but it is not an abbreviation; not merged
 Condition	LABC	locally advanced breast cancer | breast cancer	alias used for two different conditions; not merged
 Condition	LN TB	adult lymph node tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	LOBC	large operable breast cancer | breast cancer	alias used for two different conditions; not merged
 Condition	LOBC/LABC	breast cancer	page lists it as an alias but it is not an abbreviation; not merged
+Condition	LOPS	neuropathy loss of protective sensation	page lists it as an alias but it is not an abbreviation; not merged
 Condition	LRTI	pneumonia lrti	page lists it as an alias but it is not an abbreviation; not merged
 Condition	LYMPHADENITIS	tuberculous lymphadenitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Laryngitis	layngopharyngitis	page lists it as an alias but it is not an abbreviation; not merged
@@ -188,26 +262,46 @@ Condition	MBC	metastatic breast cancer | breast cancer	alias used for two differ
 Condition	MENINGITIS	tuberculous meningitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	MGTB	male genital tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	MI	acute myocardial infarction	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Maculopapular exanthem	maculopapular exanthematous reaction	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Malleolar fractures	ankle fractures	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Mechanical obstruction	obstructive jaundice	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Medically Unexplained Symptoms	somatoform disorder	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Meningitis syndrome	acute meningitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Middle ear fluid	otitis media with effusion	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Mild hypothermia	hypothermia	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Moderate hypothermia	hypothermia	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Monogenic diabetes	other types of diabetes	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Myocarditis	acute myocarditis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	NSTE-ACS	coronary artery disease	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Necrotizing enterocolitis	nec	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Neonatal Sepsis	sepsis in neonates	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Neonatal jaundice	neonatal jaundice in infants 35 week	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Non Hematogenous - Caused by bacteria that gain access to bone directly from an adjacent focus of infection, direct inoculation during surgery or after trauma	non hematogenous osteomyelitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Non bullous (NBI)	impetigo	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Non-Herpetic Ulcers	genital ulcers non herpetic ulcer	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Nummular dermatitis/eczematous	nummular eczema	page lists it as an alias but it is not an abbreviation; not merged
+Condition	OA	hip osteoarthritis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	OA	osteoarthritis of knee joint	page lists it as an alias but it is not an abbreviation; not merged
 Condition	OBC	operable breast cancer | breast cancer	alias used for two different conditions; not merged
+Condition	OPMD	oral premalignant disorder	page lists it as an alias but it is not an abbreviation; not merged
 Condition	OSTEOARTICULAR/ MUSCULOSKELETAL	osteoarticular musculoskeletal tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	OTHER JOINTS/BONES	musculoskeletal tuberculosis of other joints bones	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Obstructed TAPVC	total anomalous pulmonary venous connection	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Odontogenic Sinusitis	complicated	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Omphalitis	superficial infections omphalitis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Open Fracture	open fractures	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Orbital cellulitis	periocular infection	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Osteoarthritis of hip	hip osteoarthritis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Osteoarticular TB	pediatric osteoarticular tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	PAD	peripheral artery disease | peripheral arterial disease	alias used for two different conditions; not merged
 Condition	PCOS	polycystic ovary syndrome	page lists it as an alias but it is not an abbreviation; not merged
 Condition	PCP	pneumocystis jirovecii pneumonia	page lists it as an alias but it is not an abbreviation; not merged
+Condition	PHT	portal hypertension	page lists it as an alias but it is not an abbreviation; not merged
 Condition	PLEURAL	pleural tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	PPH	postpartum hemorrhage	page lists it as an alias but it is not an abbreviation; not merged
+Condition	PRIMARY	primary hip osteoarthritis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	PYELONEPHRITIS	complicated uti pyelonephritis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Painful scrotal swelling	acute scrotum in children	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Para-pneumonic effusion or empyema	para pneumonic pleural effusion empyema	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Pediatric Intrathoracic TB	pediatric intrathoracic tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Pediatric TB	pediatric intrathoracic tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
@@ -218,6 +312,7 @@ Condition	Pleural Tuberculosis	adult pleural tuberculosis	page lists it as an al
 Condition	Pneumocystis pneumonia	pcp	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Pneumonia	community acquired pneumonia	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Pneumonia	pneumonia lrti	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Postpartum hemorrhage	post partum hemorrhage	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Potts spine	pediatric osteoarticular tb	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Pregnancy	normal pregnancy	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Primary Peritonitis	peritonitis	page lists it as an alias but it is not an abbreviation; not merged
@@ -225,38 +320,57 @@ Condition	Primary peritonitis	peritonitis	page lists it as an alias but it is no
 Condition	Prostatitis	acute prostatitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Pseudomonas infections	pseudomonas aeruginosa infection	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Pulmonary, Pleural, Mediastinal Tuberculosis	pediatric intrathoracic tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	RD	respiratory distress in neonates	page lists it as an alias but it is not an abbreviation; not merged
+Condition	REILD	radiembolization induced liver disease	page lists it as an alias but it is not an abbreviation; not merged
+Condition	RF	acute rheumatic fever	page lists it as an alias but it is not an abbreviation; not merged
 Condition	RPGN	rapidly progressive glomerulonephritis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Recurrent folliculitis	folliculitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Renal Stone	renal and ureteric stones	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Respiratory Catarrh	acute uri	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Respiratory Distress	respiratory distress in neonates	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Rheumatic fever	acute rheumatic fever	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Rhinitis	common cold	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Rhinitis	rhinitis common cold	page lists it as an alias but it is not an abbreviation; not merged
 Condition	SAM	severe acute malnutrition with complication	page lists it as an alias but it is not an abbreviation; not merged
+Condition	SECONDARY	secondary hip osteoarthritis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	SJS-TEN	erythema multiforme stevens johnson syndrome toxic epidermal necrolysis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	SNHL	sensorineural hearing loss	page lists it as an alias but it is not an abbreviation; not merged
 Condition	SSTI	management of sstis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	SSTI	necrotizing fasciitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	ST Elevation MI	st elevation myocardial infarction	page lists it as an alias but it is not an abbreviation; not merged
 Condition	STB	pott s spine	page lists it as an alias but it is not an abbreviation; not merged
+Condition	STEMI	st elevation myocardial infarction | coronary artery disease	alias used for two different conditions; not merged
 Condition	SUNCT	short lasting unilateral neuralgiform pain with conjunctival injection and tearing syndrome	page lists it as an alias but it is not an abbreviation; not merged
+Condition	SVT	supraventricular tachycardia	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Seborrhoeic dermatitis	seborrheic eczema	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Second-degree deep burns	second degree burn	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Secondary Peritonitis	peritonitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Secondary peritonitis	peritonitis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Seizures	neonatal seizures	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Sepsis	sepsis and septic shock in children	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Septic Shock	sepsis and septic shock in children	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Severe Acute Malnutrition	severe acute malnutrition with complication	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Severe hypothermia	hypothermia	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Severe pneumonia	severe pneumonia in children	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Short bones TB	dactylitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Shunt Infection	suspected shunt infection ventriculitis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Shunt lesions	left to right shunt lesion	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Sick neonate	sick newborn needing referral	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Somatization Disorder	somatoform disorder	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Spinal TB	pott s spine	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Spinal cord stroke	acute myelopathy	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Spine injury	spinal injury	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Stromal	stromal viral keratitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Submucosal Group	submucus fibroid	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Supracondylar fracture of humerus	supracondylar fracture of humerus in children	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Surgical infection	surgical site infection	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Suspicion of Fungal sinusitis	fungal sinusitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Symptomatic Bradycardia	bradyarrthymias in symptomatic patient	page lists it as an alias but it is not an abbreviation; not merged
+Condition	T1 diabetes	diabetes mellitus type 1	page lists it as an alias but it is not an abbreviation; not merged
+Condition	T1, T2, N0, N1, M0	early breast cancer	page lists it as an alias but it is not an abbreviation; not merged
 Condition	T2DM	type 2 diabetes	page lists it as an alias but it is not an abbreviation; not merged
 Condition	T3, N0-1 Breast Cancer	large operable breast cancer	page lists it as an alias but it is not an abbreviation; not merged
+Condition	T3, T4, any N Any T, N2, N3	advanced breast cancer	page lists it as an alias but it is not an abbreviation; not merged
 Condition	T3-4 any N; N2-3 any T Breast Cancer	locally advanced breast cancer	page lists it as an alias but it is not an abbreviation; not merged
 Condition	TB	adult extrapulmonary tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	TB	adult pleural tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
@@ -268,6 +382,13 @@ Condition	TB meningitis	adult tb meningitis	page lists it as an alias but it is 
 Condition	TBA	arthritis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	TBM	pediatric tubercular meningitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	TBM	tubercular meningitis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	TGA	dtga with intact ventricular septum	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Testicular injury	testicular trauma	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Testicular torsion	intravaginal torsion of testis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Tinea manuum	tinea pedis manuum	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Tinea pedis	tinea pedis manuum	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Torsion of testicular appendage	testicular appendage torsion	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Torsion testis	intravaginal torsion of testis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Transverse myelitis	acute myelopathy	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Trauma	acute myelopathy	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Traumatic PPH	postpartum hemorrhage	page lists it as an alias but it is not an abbreviation; not merged
@@ -278,15 +399,23 @@ Condition	Tubercular dactylitis	dactylitis	page lists it as an alias but it is n
 Condition	Tubercular dactylitis	pediatric osteoarticular tb	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Tuberculosis	adult lymph node tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Tumor	acute myelopathy	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Type 1 Diabetes Mellitus	diabetes mellitus type 1	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Type 1 diabetes	diabetes	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Type 2 Diabetes	diabetes	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Type 2 Diabetes	type 2 diabetes mellitus	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Type 2 Diabetes Mellitus	diabetes mellitus type 2	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Type 2 diabetes	diabetes	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Type 2 diabetes mellitus	type 2 diabetes	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Type A	type a extra articular fracture	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Type A dissection	acute type a dissection	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Type B	type b partial articular fracture	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Type B dissection	acute type b dissection	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Type C	type c complete articular fracture	page lists it as an alias but it is not an abbreviation; not merged
+Condition	UDT	undescended testis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	UROGENITAL	urogenital tuberculosis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	URTI	laryngitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	URTI	layngopharyngitis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Ulcer	diabetic foot ulcer	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Uncomplicated	cystitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Uncomplicated (abscess <2.5cm & patient neurologically stable)	uncomplicated brain abscess	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Ureteric stone	renal and ureteric stones	page lists it as an alias but it is not an abbreviation; not merged
@@ -294,19 +423,27 @@ Condition	Uterine fibroids	uterine fibroids and polyp	page lists it as an alias 
 Condition	VZV	varicella zoster ophthalmicus	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Varicella	varicella or disseminated zoster or localized zoster	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Vascular Dementia	vd mixed dementia	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Ventral Hernia	incisional hernia	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Ventriculitis	suspected shunt infection ventriculitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Verrucous TB	tuberculosis verrucosa cutis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Viral Rhinitis	uncomplicated viral rhinitis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Volkmann's ischaemia	compartment syndrome	page lists it as an alias but it is not an abbreviation; not merged
 Condition	acute GVHD	graft versus host disease	page lists it as an alias but it is not an abbreviation; not merged
+Condition	acute charcot's foot	charcot s foot	page lists it as an alias but it is not an abbreviation; not merged
 Condition	acute onset diarrhea with danger sign	acute onset diarrhea with no danger sign	similar spelling: needs review
+Condition	acute type a dissection	acute type b dissection	similar spelling: needs review
 Condition	advanced renal disease	renal impairment	page lists it as an alias but it is not an abbreviation; not merged
+Condition	alopecia totalis	alopecia areata	page lists it as an alias but it is not an abbreviation; not merged
+Condition	alopecia universalis	alopecia areata	page lists it as an alias but it is not an abbreviation; not merged
 Condition	arthritis	pediatric osteoarticular tb	page lists it as an alias but it is not an abbreviation; not merged
 Condition	bacterial pharyngitis	pharyngitis and sore throat	page lists it as an alias but it is not an abbreviation; not merged
 Condition	bullous (BI)	impetigo	page lists it as an alias but it is not an abbreviation; not merged
 Condition	burn	burn wound	page lists it as an alias but it is not an abbreviation; not merged
+Condition	cHCC-CC	combined hepatocellular cholangiocarcinoma	page lists it as an alias but it is not an abbreviation; not merged
 Condition	candidemia	invasive candidiasis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	carcinoma of the breast	breast cancer	page lists it as an alias but it is not an abbreviation; not merged
 Condition	cerebrovascular disease	cardiovascular disease	page lists it as an alias but it is not an abbreviation; not merged
+Condition	charcot foot	charcot s foot	similar spelling: needs review
 Condition	cholecystitis	acute cholangitis and cholecystitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	chronic Chlamydia conjunctivitis	trachoma	page lists it as an alias but it is not an abbreviation; not merged
 Condition	chronic sinusitis with nasal polypi	chronic sinusitis without nasal polypi	similar spelling: needs review
@@ -318,9 +455,11 @@ Condition	contralateral breast caner	contralateral breast cancer	page lists it a
 Condition	corneal ulcers	keratitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	cranial neuropathies	cranial motor neuropathy	page lists it as an alias but it is not an abbreviation; not merged
 Condition	deep keratitis	keratitis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	dextro-Transposition of the Great Arteries	dtga with intact ventricular septum	page lists it as an alias but it is not an abbreviation; not merged
 Condition	diabetes	diabetes mellitus	page lists it as an alias but it is not an abbreviation; not merged
 Condition	diabetes	type 2 diabetes	page lists it as an alias but it is not an abbreviation; not merged
 Condition	diabetes and pregnancy	gestational diabetes mellitus	page lists it as an alias but it is not an abbreviation; not merged
+Condition	diabetes mellitus type 1	diabetes mellitus type 2	differs in type/age/severity: never merged
 Condition	diabetic foot	diabetic foot disease	page lists it as an alias but it is not an abbreviation; not merged
 Condition	diabetic foot infection or any other reason for diminished blood supply to the bones	complicated osteomyelitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	diabetic nephropathy	diabetic neuropathy	similar spelling: needs review
@@ -330,10 +469,12 @@ Condition	disseminated zoster	varicella or disseminated zoster or localized zost
 Condition	diverticulitis with features of sepsis	diverticulitis without features of sepsis	similar spelling: needs review
 Condition	drug-induced diabetes	other types of diabetes	page lists it as an alias but it is not an abbreviation; not merged
 Condition	due to toxin/drug	acute onset peripheral neuropathy	page lists it as an alias but it is not an abbreviation; not merged
+Condition	early presentation within 72 hours	acute appendicitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	effusio-constrictive pericarditis	effusive constrictive pericarditis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	encephalitis	cmv reactivation or disease	page lists it as an alias but it is not an abbreviation; not merged
 Condition	encephalitis with meningeal signs and features of sepsis	complicated encephalitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	endophthalmitis (within 6 weeks of surgery)	acute postoperative endophthalmitis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	erythroplakia	oral premalignant disorder	page lists it as an alias but it is not an abbreviation; not merged
 Condition	farmyard wounds	contused lacerated wounds contaminated wound	page lists it as an alias but it is not an abbreviation; not merged
 Condition	flesh-eating disease	necrotizing fasciitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	full thickness burns	third degree burn	page lists it as an alias but it is not an abbreviation; not merged
@@ -346,6 +487,10 @@ Condition	high arch foot	pes cavus	page lists it as an alias but it is not an ab
 Condition	hyperglycaemia in pregnancy	gestational diabetes mellitus	page lists it as an alias but it is not an abbreviation; not merged
 Condition	infections in solid organ transplant patient	infections in solid organ transplant recipient	similar spelling: needs review
 Condition	ischaemic heart disease	cardiovascular disease	page lists it as an alias but it is not an abbreviation; not merged
+Condition	late presentation beyond ≥ 72 hours	acute appendicitis	page lists it as an alias but it is not an abbreviation; not merged
+Condition	leukoplakia	oral premalignant disorder	page lists it as an alias but it is not an abbreviation; not merged
+Condition	lichen planus	oral premalignant disorder	page lists it as an alias but it is not an abbreviation; not merged
+Condition	lip cancer	lip and oral cancer	page lists it as an alias but it is not an abbreviation; not merged
 Condition	liver abscess with no predisposing hepato biliary tract abnormality or immunocompromised condition	liver abscess with predisposing hepato biliary tract abnormality or immunocompromised condition	similar spelling: needs review
 Condition	localized zoster	varicella or disseminated zoster or localized zoster	page lists it as an alias but it is not an abbreviation; not merged
 Condition	maternal and neonatal tetanus	tetanus neonatorum	page lists it as an alias but it is not an abbreviation; not merged
@@ -353,15 +498,18 @@ Condition	mental retardation	intellectual disability	page lists it as an alias b
 Condition	metastatic breast cancer	breast cancer	page lists it as an alias but it is not an abbreviation; not merged
 Condition	metastatic disease	metastatic breast cancer	page lists it as an alias but it is not an abbreviation; not merged
 Condition	morbid obesity	obesity	page lists it as an alias but it is not an abbreviation; not merged
+Condition	mostly physical	inducible urticaria	page lists it as an alias but it is not an abbreviation; not merged
 Condition	myonecrosis	gas gangrene	page lists it as an alias but it is not an abbreviation; not merged
 Condition	nephritic syndrome	nephrotic syndrome	similar spelling: needs review
 Condition	nephropathy	diabetic nephropathy	page lists it as an alias but it is not an abbreviation; not merged
 Condition	omphalitis	superficial infection	page lists it as an alias but it is not an abbreviation; not merged
+Condition	oral cancer	lip and oral cancer	page lists it as an alias but it is not an abbreviation; not merged
 Condition	orthopaedic implant infections	orthopedic implant associated infection	page lists it as an alias but it is not an abbreviation; not merged
 Condition	osteoporosis	fragility fractures	page lists it as an alias but it is not an abbreviation; not merged
 Condition	pancreatic diabetes	other types of diabetes	page lists it as an alias but it is not an abbreviation; not merged
 Condition	parapharyngeal abscess	head and neck abscesses	page lists it as an alias but it is not an abbreviation; not merged
 Condition	peri-apical infections	pulp infection	page lists it as an alias but it is not an abbreviation; not merged
+Condition	peripheral arterial disease	peripheral artery disease	similar spelling: needs review
 Condition	peritonsillar abscess	head and neck abscesses	page lists it as an alias but it is not an abbreviation; not merged
 Condition	peritonsillar/parapharyngeal and retropharyngeal abscess	head and neck abscesses	page lists it as an alias but it is not an abbreviation; not merged
 Condition	pneumonitis	cmv reactivation or disease	page lists it as an alias but it is not an abbreviation; not merged
@@ -374,6 +522,7 @@ Condition	retinitis	cmv reactivation or disease	page lists it as an alias but it
 Condition	retropharyngeal abscess	head and neck abscesses	page lists it as an alias but it is not an abbreviation; not merged
 Condition	roadside wounds	contused lacerated wounds contaminated wound	page lists it as an alias but it is not an abbreviation; not merged
 Condition	second degree superficial	second degree burn	page lists it as an alias but it is not an abbreviation; not merged
+Condition	secondary hypothyroidism	central hypothyroidism	page lists it as an alias but it is not an abbreviation; not merged
 Condition	sepsis	septicemia	page lists it as an alias but it is not an abbreviation; not merged
 Condition	severe osteoporosis	fragility fractures	page lists it as an alias but it is not an abbreviation; not merged
 Condition	sharp cuts involving only skin	clean incised wounds stroke cuts sharp cuts involving only skin	page lists it as an alias but it is not an abbreviation; not merged
@@ -382,6 +531,7 @@ Condition	sight threatening eye disease	diabetic retinopathy	page lists it as an
 Condition	soft tissue DFI	diabetic foot infection	page lists it as an alias but it is not an abbreviation; not merged
 Condition	strep throat	group a streptococcus pharyngitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	stroke cuts	clean incised wounds stroke cuts sharp cuts involving only skin	page lists it as an alias but it is not an abbreviation; not merged
+Condition	sub mucous fibrosis	oral premalignant disorder	page lists it as an alias but it is not an abbreviation; not merged
 Condition	submandibular space infection	ludwig s angina	page lists it as an alias but it is not an abbreviation; not merged
 Condition	superficial abscesses	superficial infection	page lists it as an alias but it is not an abbreviation; not merged
 Condition	type 1 diabetes	type 2 diabetes	differs in type/age/severity: never merged
@@ -397,6 +547,8 @@ Drug	amoxicillin clavulanate	amoxycillin clavulanate	similar spelling: needs rev
 Drug	amphotericin b deoxycholate	amphotericin deoxycholate	similar spelling: needs review
 Drug	angiotensin 2 receptor blocker	angiotensin ii receptor blocker	differs in type/age/severity: never merged
 Drug	anthracycline	anthracyclines	similar spelling: needs review
+Drug	antihistamine	antihistamines	similar spelling: needs review
+Drug	benzathine penicillin	benzathine penicillin g	similar spelling: needs review
 Drug	benzodiazepine	benzodiazepines	similar spelling: needs review
 Drug	bisphosphonates	bisphosponates	similar spelling: needs review
 Drug	cyclosporine	cyclosporine a	similar spelling: needs review
@@ -407,6 +559,7 @@ Drug	glp 1 ra	glp 1 ras	similar spelling: needs review
 Drug	glycopeptide	glycopeptides	similar spelling: needs review
 Drug	hypertonic 3 saline	hypertonic saline	differs in type/age/severity: never merged
 Drug	ichthammol glycerine	ichthammol gycerine	similar spelling: needs review
+Drug	inotrope	inotropes	similar spelling: needs review
 Drug	levosabutamol	levosalbutamol	similar spelling: needs review
 Drug	liposomal amphotericin	liposomal amphotericin b	similar spelling: needs review
 Drug	methylpredniolone	methylprednisolone	similar spelling: needs review
@@ -414,7 +567,10 @@ Drug	methylxanthine	methylxanthines	similar spelling: needs review
 Drug	oxymetazline	oxymetazoline	similar spelling: needs review
 Drug	penicillin v	penicillin vk	similar spelling: needs review
 Drug	piperacillin tazobactam	piperacillin tazobactum	similar spelling: needs review
+Drug	steroid mini pulse	steroids mini pulse	similar spelling: needs review
 Drug	sulfonylurea	sulfonylureas	similar spelling: needs review
 Drug	taxane	taxanes	similar spelling: needs review
+Drug	tetracycline	tetracyclines	similar spelling: needs review
 Drug	valganciclovir	valgancyclovir	similar spelling: needs review
 Drug	vitamin d	vitamin d3	similar spelling: needs review
+Drug	zoledronic acid	zolendronic acid	similar spelling: needs review

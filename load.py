@@ -86,25 +86,26 @@ def build(records: list[dict], docs: dict, pages: dict) -> tuple[Graph, Merger]:
     for r in records:                       # page-printed abbreviations first
         m.learn_aliases(r["conditions"])
 
-    for d in docs.values():
-        if not d["content_available"] and d["status"] == "unavailable":
-            continue                        # mislinked file: not part of the corpus
-        g.node("Document", d["doc_id"], title=d["title"], type=d["type"], year=d["year"],
+    # Only what has been extracted: a Document needs at least one page with statements,
+    # and a Page needs at least one statement. No empty Document or Page nodes.
+    records = [r for r in records if r["statements"]]
+    loaded = {r["doc_id"] for r in records}
+    for doc_id in sorted(loaded):
+        d = docs[doc_id]
+        g.node("Document", doc_id, title=d["title"], type=d["type"], year=d["year"],
                status=d["status"], url=d["url"], publisher=d.get("publisher", "ICMR"),
-               specialty=d["specialty"], content_available=d["content_available"])
+               specialty=d["specialty"])
         g.node("Specialty", "spec:" + slug(d["specialty"]), name=d["specialty"])
-        g.rel("Document", d["doc_id"], "IN_SPECIALTY", "Specialty", "spec:" + slug(d["specialty"]))
+        g.rel("Document", doc_id, "IN_SPECIALTY", "Specialty", "spec:" + slug(d["specialty"]))
         for old in d["supersedes"]:
-            if old in docs and not (docs[old]["status"] == "unavailable"):
-                g.rel("Document", d["doc_id"], "SUPERSEDES", "Document", old)
-    for p in pages.values():
-        d = docs[p["doc_id"]]
-        if not p["keep"] or d["status"] != "current":
-            continue
-        pid = f"{p['doc_id']}:p{p['page']}"
-        g.node("Page", pid, doc_id=p["doc_id"], number=p["page"],
-               url=f"{d['url']}#page={p['page']}", has_text=p["has_text"])
-        g.rel("Document", p["doc_id"], "HAS_PAGE", "Page", pid)
+            if old in loaded:               # superseded editions are not extracted
+                g.rel("Document", doc_id, "SUPERSEDES", "Document", old)
+    for r in records:
+        d, p = docs[r["doc_id"]], pages[(r["doc_id"], r["page"])]
+        pid = f"{r['doc_id']}:p{r['page']}"
+        g.node("Page", pid, doc_id=r["doc_id"], number=r["page"],
+               url=f"{d['url']}#page={r['page']}", has_text=p["has_text"])
+        g.rel("Document", r["doc_id"], "HAS_PAGE", "Page", pid)
     for v in POPULATIONS:
         g.node("Population", f"pop:{v}", name=v)
     for v in CARE_LEVELS:
@@ -136,7 +137,6 @@ def build(records: list[dict], docs: dict, pages: dict) -> tuple[Graph, Merger]:
             if d["type"] == "STW":
                 covers[r["doc_id"]][cid] += 3     # an STW page is about its conditions
 
-        g.page_statements[pid]                    # pages with no statements still count
         for st in r["statements"]:
             sid = st["statement_id"]
             prov = {"doc_id": r["doc_id"], "page": r["page"], "statement_id": sid}
@@ -201,7 +201,7 @@ def build(records: list[dict], docs: dict, pages: dict) -> tuple[Graph, Merger]:
     # no empty nodes: an entity that only appeared in a page's condition list, with no
     # statement or relationship behind it, is not created
     linked = {(k[0], k[1]) for k in g.rels} | {(k[3], k[4]) for k in g.rels}
-    for label in ENTITY_LABELS:
+    for label in ENTITY_LABELS + ["Population", "CareLevel"]:
         for nid in [n for n in g.nodes[label] if (label, n) not in linked]:
             del g.nodes[label][nid]
 
