@@ -1,0 +1,569 @@
+gl-2022-guidance-on-diagnosis-management-of-carbapenem-resistan	p1	cover	early page with no clinical content
+gl-2022-guidance-on-diagnosis-management-of-carbapenem-resistan	p3	cover	early page with no clinical content
+gl-2022-guidance-on-diagnosis-management-of-carbapenem-resistan	p21	references	heading: '21 References: 1. ICMR Antimicrobial Resistance Research and'
+gl-2022-guidance-on-diagnosis-management-of-carbapenem-resistan	p23	committee	heading: '23 List of contributors Compilation Dr Nitin Bansal,'
+gl-2022-guidance-on-diagnosis-management-of-carbapenem-resistan	p24	blank	no text layer and blank render
+gl-2018-antimicrobial-stewardship-program-guideline	p1	front_matter	heading: 'Preface Antimicrobial resistance (AMR) is a major public hea'
+gl-2018-antimicrobial-stewardship-program-guideline	p2	contents	heading: 'Antimicrobial Stewardship Program Guideline Page 1 CONTENTS '
+gl-2018-antimicrobial-stewardship-program-guideline	p3	contents	dotted leaders / trailing page numbers
+gl-2018-antimicrobial-stewardship-program-guideline	p57	references	citation-dense page
+gl-2018-antimicrobial-stewardship-program-guideline	p58	references	citation-dense page
+gl-2018-antimicrobial-stewardship-program-guideline	p60	references	27 author-initial patterns, 12 years
+gl-2018-antimicrobial-stewardship-program-guideline	p61	references	22 author-initial patterns, 12 years
+gl-2017-hospital-infection-control-guidelines	p3	contents	heading: 'i CONTENTS Page no. i. List of abbreviations'
+gl-2017-candida-auris-advisory	p4	references	citation-dense page
+gl-acute-myeloid-leukemia	p1	cover	early page with no clinical content
+gl-acute-myeloid-leukemia	p2	front_matter	heading: '2 3 PREFACE Globally, there is a strong perception that stud'
+gl-acute-myeloid-leukemia	p3	front_matter	heading: '4 5 FOREWORD Biosafety and biosecurity are essential pillars'
+gl-acute-myeloid-leukemia	p4	front_matter	heading: '6 7 ACKNOWLEDGEMENTS We gratefully acknowledge the inputs fr'
+gl-consensus-document-for-management-of-pediatric-lymphoma	p2	cover	early page with no clinical content
+gl-consensus-document-for-management-of-pediatric-lymphoma	p3	front_matter	heading: 'Disclaimer This consensus document represents the current th'
+gl-consensus-document-for-management-of-pediatric-lymphoma	p4	front_matter	heading: 'Foreword I am glad to write this foreword for consensus docu'
+gl-consensus-document-for-management-of-pediatric-lymphoma	p6	front_matter	heading: 'Preface Pediatric tumors constitute 6-8% of all cancers. Ind'
+gl-consensus-document-for-management-of-pediatric-lymphoma	p8	front_matter	heading: 'Acknowledgement The Consensus Document on Management of  Ped'
+gl-consensus-document-for-management-of-pediatric-lymphoma	p9	committee	heading: 'Members of the Subcommittee Chairman Dr. Sameer Bakhshi Depa'
+gl-consensus-document-for-management-of-pediatric-lymphoma	p10	contents	heading: 'CONTENTS Foreword iii Message from Chairperson'
+gl-consensus-document-for-management-of-pediatric-lymphoma	p28	references	citation-dense page
+gl-consensus-document-for-management-of-pediatric-lymphoma	p29	references	citation-dense page
+gl-consensus-document-for-management-of-pediatric-lymphoma	p55	references	heading: '54\x08 Consensus Document for Management of Pediatric Lymphomas'
+gl-consensus-document-for-management-of-pediatric-lymphoma	p56	references	61 author-initial patterns, 19 years
+gl-consensus-document-for-management-of-pediatric-lymphoma	p57	references	50 author-initial patterns, 18 years
+gl-consensus-document-for-management-of-pediatric-lymphoma	p58	references	60 author-initial patterns, 15 years
+gl-consensus-document-for-management-of-pediatric-lymphoma	p59	references	citation-dense page
+gl-consensus-document-for-management-of-pediatric-lymphoma	p78	references	heading: '77\x08 Consensus Document for Management of Pediatric Lymphomas'
+gl-consensus-document-for-management-of-pediatric-lymphoma	p79	references	citation-dense page
+gl-consensus-document-for-management-of-pediatric-lymphoma	p80	references	citation-dense page
+gl-consensus-document-for-management-of-pediatric-lymphoma	p90	references	citation-dense page
+gl-consensus-document-for-management-of-pediatric-lymphoma	p91	references	citation-dense page
+gl-consensus-document-for-management-of-pediatric-lymphoma	p92	references	citation-dense page
+gl-consensus-document-for-management-of-pediatric-lymphoma	p107	references	citation-dense page
+gl-consensus-document-for-management-of-pediatric-lymphoma	p131	references	citation-dense page
+gl-consensus-document-for-management-of-pediatric-lymphoma	p151	references	heading: '150\x08 Consensus Document for Management of Pediatric Lymphoma'
+gl-consensus-document-for-management-of-pediatric-lymphoma	p152	references	citation-dense page
+gl-consensus-document-for-management-of-pediatric-lymphoma	p153	references	citation-dense page
+gl-consensus-document-for-management-of-hepatocellular-carcinom	p2	cover	early page with no clinical content
+gl-consensus-document-for-management-of-hepatocellular-carcinom	p4	front_matter	heading: 'iii Foreword I am glad to write this foreword for Consensus '
+gl-consensus-document-for-management-of-hepatocellular-carcinom	p8	front_matter	heading: 'vii Acknowledgement The Consensus Document on Management of '
+gl-consensus-document-for-management-of-hepatocellular-carcinom	p9	committee	heading: 'viii Members of the Sub-Committee Chairperson Dr. Bhawna Sir'
+gl-consensus-document-for-management-of-hepatocellular-carcinom	p12	contents	heading: 'xi Contents Foreword iii'
+gl-consensus-document-for-management-of-hepatocellular-carcinom	p46	references	heading: '33\x08 Consensus Document for Management of Hepatocellular Carc'
+gl-consensus-document-for-management-of-hepatocellular-carcinom	p47	references	citation-dense page
+gl-consensus-document-for-management-of-hepatocellular-carcinom	p48	references	citation-dense page
+gl-consensus-document-for-management-of-hepatocellular-carcinom	p49	references	citation-dense page
+gl-consensus-document-for-management-of-hepatocellular-carcinom	p50	references	citation-dense page
+gl-consensus-document-for-management-of-hepatocellular-carcinom	p51	references	citation-dense page
+gl-consensus-document-for-management-of-hepatocellular-carcinom	p52	references	citation-dense page
+gl-consensus-document-for-management-of-hepatocellular-carcinom	p53	references	citation-dense page
+gl-consensus-document-for-management-of-hepatocellular-carcinom	p54	references	67 author-initial patterns, 14 years
+gl-consensus-document-for-management-of-hepatocellular-carcinom	p55	references	60 author-initial patterns, 16 years
+gl-consensus-document-for-management-of-hepatocellular-carcinom	p56	references	58 author-initial patterns, 14 years
+gl-consensus-document-for-management-of-hepatocellular-carcinom	p57	references	58 author-initial patterns, 16 years
+gl-consensus-document-for-management-of-hepatocellular-carcinom	p58	references	citation-dense page
+gl-consensus-document-for-management-of-neuroendocrine-tumours	p2	cover	early page with no clinical content
+gl-consensus-document-for-management-of-neuroendocrine-tumours	p4	front_matter	heading: 'iii Foreword I am glad to write this foreword for Consensus '
+gl-consensus-document-for-management-of-neuroendocrine-tumours	p8	front_matter	heading: 'vii Acknowledgement The Consensus Document on Management of '
+gl-consensus-document-for-management-of-neuroendocrine-tumours	p9	committee	heading: 'viii Members of the Sub-Committee Chairperson Dr. Bhawna Sir'
+gl-consensus-document-for-management-of-neuroendocrine-tumours	p12	contents	heading: 'xi Contents Foreword iii'
+gl-consensus-document-for-management-of-neuroendocrine-tumours	p56	references	heading: '43\x08 Consensus Document for Management of Neuroendocrine Tumo'
+gl-consensus-document-for-management-of-neuroendocrine-tumours	p57	references	74 author-initial patterns, 22 years
+gl-consensus-document-for-management-of-neuroendocrine-tumours	p58	references	90 author-initial patterns, 24 years
+gl-consensus-document-for-management-of-neuroendocrine-tumours	p59	references	120 author-initial patterns, 19 years
+gl-consensus-document-for-management-of-neuroendocrine-tumours	p60	references	citation-dense page
+gl-consensus-document-for-management-of-neuroendocrine-tumours	p61	references	105 author-initial patterns, 21 years
+gl-consensus-document-for-management-of-neuroendocrine-tumours	p62	references	97 author-initial patterns, 23 years
+gl-consensus-document-for-management-of-pancreatic-cancer	p2	cover	early page with no clinical content
+gl-consensus-document-for-management-of-pancreatic-cancer	p3	front_matter	heading: 'ii Disclaimer This consensus document represents the current'
+gl-consensus-document-for-management-of-pancreatic-cancer	p4	front_matter	heading: 'iii Foreword I am glad to write this foreword for Consensus '
+gl-consensus-document-for-management-of-pancreatic-cancer	p8	front_matter	heading: 'vii Acknowledgement The Consensus Document on Management of '
+gl-consensus-document-for-management-of-pancreatic-cancer	p9	committee	heading: 'viii Members of the Sub-Committee Chairperson Dr. Shailesh V'
+gl-consensus-document-for-management-of-pancreatic-cancer	p12	contents	heading: 'xi Contents Foreword iii'
+gl-consensus-document-for-management-of-pancreatic-cancer	p52	references	heading: '39\x08 ICMR Consensus Document for Management of Pancreatic Can'
+gl-consensus-document-for-management-of-pancreatic-cancer	p53	references	104 author-initial patterns, 22 years
+gl-consensus-document-for-management-of-pancreatic-cancer	p54	references	94 author-initial patterns, 19 years
+gl-consensus-document-for-management-of-pancreatic-cancer	p55	references	85 author-initial patterns, 20 years
+gl-consensus-document-for-management-of-pancreatic-cancer	p56	references	98 author-initial patterns, 18 years
+gl-consensus-document-for-management-of-pancreatic-cancer	p57	references	citation-dense page
+gl-consensus-document-for-management-of-pancreatic-cancer	p58	references	92 author-initial patterns, 21 years
+gl-consensus-document-for-management-of-pancreatic-cancer	p59	references	90 author-initial patterns, 19 years
+gl-breast-cancer	p2	cover	early page with no clinical content
+gl-breast-cancer	p4	front_matter	heading: 'Foreword I am glad to write this foreword for consensus docu'
+gl-breast-cancer	p8	front_matter	heading: 'Acknowledgement The Consensus Document on Management of Canc'
+gl-breast-cancer	p9	committee	heading: 'Members of the Sub-Committee Chairperson Dr.R.Sarin Prof. Ra'
+gl-breast-cancer	p10	contents	heading: 'table of Contents Foreword i Message from Chairperson'
+gl-breast-cancer	p11	blank	no text layer and blank render
+gl-breast-cancer	p39	references	citation-dense page
+gl-breast-cancer	p40	references	citation-dense page
+gl-breast-cancer	p41	references	citation-dense page
+gl-buccal-mucosa-cancer	p1	cover	early page with no clinical content
+gl-buccal-mucosa-cancer	p3	front_matter	heading: 'Foreword I am glad to write this foreword for Consensus docu'
+gl-buccal-mucosa-cancer	p7	front_matter	heading: 'Acknowledgement The Consensus Document on Management of Canc'
+gl-buccal-mucosa-cancer	p8	committee	heading: 'Members of the Sub-Committee Chairman Dr. G.K. Rath Chief, I'
+gl-buccal-mucosa-cancer	p9	contents	heading: 'table of CONTENTS Foreword (i) Message from Chairperson'
+gl-buccal-mucosa-cancer	p33	references	heading: '23\x08 Consensus Document for Management of Buccal Mucosa Cance'
+gl-buccal-mucosa-cancer	p34	references	61 author-initial patterns, 19 years
+gl-buccal-mucosa-cancer	p35	references	61 author-initial patterns, 15 years
+gl-cervix-cancer	p2	cover	early page with no clinical content
+gl-cervix-cancer	p4	front_matter	heading: 'Foreword I am glad to write this foreword for consensus docu'
+gl-cervix-cancer	p8	front_matter	heading: 'Acknowledgement The Consensus Document on Management of Cerv'
+gl-cervix-cancer	p9	committee	heading: 'Members of the Sub-Committee Chairman Dr S. K. Shrivastava P'
+gl-cervix-cancer	p10	contents	heading: 'table of Contents Page No. Foreword 3'
+gl-cervix-cancer	p55	references	citation-dense page
+gl-cervix-cancer	p56	references	citation-dense page
+gl-cervix-cancer	p57	references	citation-dense page
+gl-cervix-cancer	p58	references	75 author-initial patterns, 17 years
+gl-cervix-cancer	p59	references	44 author-initial patterns, 15 years
+gl-colorectal-cancer	p2	cover	early page with no clinical content
+gl-colorectal-cancer	p4	front_matter	heading: '3\x08 Consensus Document for Management of Colorectal Cancer Fo'
+gl-colorectal-cancer	p6	front_matter	heading: '5\x08 Consensus Document for Management of Colorectal Cancer Pr'
+gl-colorectal-cancer	p8	front_matter	heading: '7\x08 Consensus Document for Management of Colorectal Cancer Ac'
+gl-colorectal-cancer	p9	committee	heading: 'Members of the Sub-Committee Chairperson Dr. Bhawna Sirohi C'
+gl-colorectal-cancer	p10	contents	heading: 'table of Contents Foreword 3 Message from Chairperson'
+gl-colorectal-cancer	p80	references	35 author-initial patterns, 22 years
+gl-colorectal-cancer	p81	references	38 author-initial patterns, 16 years
+gl-colorectal-cancer	p82	references	41 author-initial patterns, 17 years
+gl-colorectal-cancer	p83	references	45 author-initial patterns, 17 years
+gl-colorectal-cancer	p84	references	40 author-initial patterns, 14 years
+gl-esophageal-cancer	p2	cover	early page with no clinical content
+gl-esophageal-cancer	p4	front_matter	heading: 'Foreword I am glad to write this foreword for Consensus Docu'
+gl-esophageal-cancer	p6	front_matter	heading: '5\x08 Consensus Document for Management of Esophageal Cancer Pr'
+gl-esophageal-cancer	p8	front_matter	heading: '7\x08 Consensus Document for Management of Esophageal Cancer Ac'
+gl-esophageal-cancer	p9	committee	heading: '8\x08 Consensus Document for Management of Esophageal Cancer Me'
+gl-esophageal-cancer	p10	contents	heading: '9\x08 Consensus Document for Management of Esophageal Cancer Co'
+gl-esophageal-cancer	p35	references	citation-dense page
+gl-esophageal-cancer	p36	references	citation-dense page
+gl-esophageal-cancer	p37	references	citation-dense page
+gl-esophageal-cancer	p38	references	citation-dense page
+gl-esophageal-cancer	p39	references	citation-dense page
+gl-esophageal-cancer	p40	references	citation-dense page
+gl-esophageal-cancer	p41	references	citation-dense page
+gl-gastric-cancer	p2	cover	early page with no clinical content
+gl-gastric-cancer	p4	front_matter	heading: 'Foreword I am glad to write this foreword for Consensus Docu'
+gl-gastric-cancer	p6	front_matter	heading: '5\x08 Consensus Document for Management of Gastric Cancer Prefa'
+gl-gastric-cancer	p8	front_matter	heading: '7\x08 Consensus Document for Management of Gastric Cancer Ackno'
+gl-gastric-cancer	p9	committee	heading: '8\x08 Consensus Document for Management of Gastric Cancer Membe'
+gl-gastric-cancer	p10	contents	heading: '9\x08 Consensus Document for Management of Gastric Cancer table'
+gl-gastric-cancer	p11	blank	no text layer and blank render
+gl-gastric-cancer	p64	references	38 author-initial patterns, 28 years
+gl-gastric-cancer	p65	references	63 author-initial patterns, 25 years
+gl-gastric-cancer	p66	references	58 author-initial patterns, 22 years
+gl-gastric-cancer	p67	references	57 author-initial patterns, 22 years
+gl-gastric-cancer	p68	references	citation-dense page
+gl-gastric-cancer	p69	references	citation-dense page
+gl-gastric-cancer	p70	references	54 author-initial patterns, 19 years
+gl-gallbladder-cancer	p1	cover	early page with no clinical content
+gl-gallbladder-cancer	p2	cover	early page with no clinical content
+gl-gallbladder-cancer	p3	front_matter	heading: 'Disclaimer This consensus document represents the current th'
+gl-gallbladder-cancer	p4	front_matter	heading: 'Foreword I am glad to write this foreword for consensus docu'
+gl-gallbladder-cancer	p8	front_matter	heading: 'Acknowledgement The Consensus Document on Management of Canc'
+gl-gallbladder-cancer	p9	committee	heading: 'Members of the Subcommittee Chairman Dr. Hari S. Shukla Prof'
+gl-gallbladder-cancer	p10	contents	heading: 'CONTENTS Foreword i Message from Chairperson'
+gl-gallbladder-cancer	p49	references	citation-dense page
+gl-gallbladder-cancer	p50	references	67 author-initial patterns, 21 years
+gl-gallbladder-cancer	p51	references	citation-dense page
+gl-gallbladder-cancer	p52	references	54 author-initial patterns, 19 years
+gl-gallbladder-cancer	p53	references	citation-dense page
+gl-gallbladder-cancer	p54	references	citation-dense page
+gl-gallbladder-cancer	p55	references	citation-dense page
+gl-gallbladder-cancer	p56	references	citation-dense page
+gl-gallbladder-cancer	p57	references	citation-dense page
+gl-gallbladder-cancer	p58	references	citation-dense page
+gl-gallbladder-cancer	p59	references	citation-dense page
+gl-gallbladder-cancer	p60	references	citation-dense page
+gl-gallbladder-cancer	p61	references	citation-dense page
+gl-gallbladder-cancer	p62	references	citation-dense page
+gl-gallbladder-cancer	p63	references	citation-dense page
+gl-gallbladder-cancer	p64	references	48 author-initial patterns, 16 years
+gl-larynx-and-hypopharynx-cancers	p2	cover	early page with no clinical content
+gl-larynx-and-hypopharynx-cancers	p4	front_matter	heading: 'Foreword I am glad to write this foreword for Consensus Docu'
+gl-larynx-and-hypopharynx-cancers	p6	front_matter	heading: 'Preface The past two decades have witnessed a sea-change in '
+gl-larynx-and-hypopharynx-cancers	p8	front_matter	heading: 'Acknowledgement The Consensus Document on Management of Canc'
+gl-larynx-and-hypopharynx-cancers	p9	committee	heading: 'Members of the Sub-Committee Chairman Dr.Paul Sebastian Dire'
+gl-larynx-and-hypopharynx-cancers	p10	contents	heading: 'Contents Foreword (i) Message from Chairperson'
+gl-larynx-and-hypopharynx-cancers	p44	references	citation-dense page
+gl-larynx-and-hypopharynx-cancers	p45	references	49 author-initial patterns, 16 years
+gl-larynx-and-hypopharynx-cancers	p46	references	58 author-initial patterns, 21 years
+gl-mss-myelodysplastic-syndrome-mds	p3	cover	early page with no clinical content
+gl-mss-myelodysplastic-syndrome-mds	p5	front_matter	heading: 'Foreword I am glad to write this foreword for Consensus docu'
+gl-mss-myelodysplastic-syndrome-mds	p9	front_matter	heading: 'Acknowledgement The Consensus Document on Management of Myel'
+gl-mss-myelodysplastic-syndrome-mds	p10	committee	heading: 'Members of the Sub-Committee Chairperson Dr. (Col) Deepak Ku'
+gl-mss-myelodysplastic-syndrome-mds	p13	contents	heading: 'CONTENTS Foreword iii Message from Chairperson'
+gl-mss-myelodysplastic-syndrome-mds	p58	references	heading: '44\x08 Consensus Document for Management of Myelodysplastic Syn'
+gl-mss-myelodysplastic-syndrome-mds	p59	references	citation-dense page
+gl-mss-myelodysplastic-syndrome-mds	p60	references	citation-dense page
+gl-mss-myelodysplastic-syndrome-mds	p61	references	citation-dense page
+gl-mss-myelodysplastic-syndrome-mds	p62	references	citation-dense page
+gl-mss-myelodysplastic-syndrome-mds	p63	references	citation-dense page
+gl-mss-myelodysplastic-syndrome-mds	p64	references	citation-dense page
+gl-mss-myelodysplastic-syndrome-mds	p65	references	citation-dense page
+gl-multiple-myeloma	p2	cover	early page with no clinical content
+gl-multiple-myeloma	p4	front_matter	heading: 'Foreword I am glad to write this foreword for Consensus Docu'
+gl-multiple-myeloma	p8	front_matter	heading: 'Acknowledgement The Consensus Document on Management of Canc'
+gl-multiple-myeloma	p9	committee	heading: 'Members of the Sub-Committee Chairperson Dr. Hemant Malhotra'
+gl-multiple-myeloma	p10	contents	heading: 'Contents Foreword (i) Message from Chairperson'
+gl-multiple-myeloma	p59	references	heading: '48\x08 Consensus Document for Management of Multiple Myeloma CH'
+gl-multiple-myeloma	p60	references	47 author-initial patterns, 22 years
+gl-non-hodgikin-s-lymphoma-high-grade	p1	cover	early page with no clinical content
+gl-non-hodgikin-s-lymphoma-high-grade	p2	front_matter	heading: 'Disclaimer This consensus document represents the current th'
+gl-non-hodgikin-s-lymphoma-high-grade	p3	front_matter	heading: 'Foreword I am glad to write this foreword for consensus docu'
+gl-non-hodgikin-s-lymphoma-high-grade	p7	front_matter	heading: 'Acknowledgement The Consensus Document on Management of Canc'
+gl-non-hodgikin-s-lymphoma-high-grade	p8	committee	heading: 'Members of the Subcommittee Chairperson Dr. DC Doval Directo'
+gl-non-hodgikin-s-lymphoma-high-grade	p9	front_matter	heading: 'Foreword iii Message from Chairperson iv'
+gl-non-hodgikin-s-lymphoma-high-grade	p65	references	citation-dense page
+gl-non-hodgikin-s-lymphoma-high-grade	p66	references	citation-dense page
+gl-non-hodgikin-s-lymphoma-high-grade	p67	references	citation-dense page
+gl-non-hodgikin-s-lymphoma-high-grade	p68	references	citation-dense page
+gl-non-hodgikin-s-lymphoma-high-grade	p69	references	citation-dense page
+gl-non-hodgikin-s-lymphoma-high-grade	p70	references	citation-dense page
+gl-non-hodgikin-s-lymphoma-high-grade	p71	references	citation-dense page
+gl-non-hodgikin-s-lymphoma-high-grade	p72	references	citation-dense page
+gl-prostate-cancer	p2	cover	early page with no clinical content
+gl-prostate-cancer	p4	front_matter	heading: 'iii Foreword I am glad to write this foreword for Consensus '
+gl-prostate-cancer	p8	front_matter	heading: 'Acknowledgement Consensus Document on Management of Prostate'
+gl-prostate-cancer	p12	contents	heading: 'Contents Foreword (iii) Message from Chairperson’s Desk'
+gl-prostate-cancer	p53	references	citation-dense page
+gl-prostate-cancer	p54	references	heading: 'Consensus Document for Management of Prostate Cancer 41 Refe'
+gl-prostate-cancer	p55	references	heading: 'Consensus Document for Management of Prostate Cancer 42 Refe'
+gl-prostate-cancer	p56	references	heading: 'Consensus Document for Management of Prostate Cancer 43 Refe'
+gl-prostate-cancer	p57	references	heading: 'Consensus Document for Management of Prostate Cancer 44 Refe'
+gl-prostate-cancer	p58	references	heading: 'Consensus Document for Management of Prostate Cancer 45 Refe'
+gl-prostate-cancer	p59	references	heading: 'Consensus Document for Management of Prostate Cancer 46 Refe'
+gl-prostate-cancer	p60	references	heading: 'Consensus Document for Management of Prostate Cancer 47 Refe'
+gl-prostate-cancer	p61	references	heading: 'Consensus Document for Management of Prostate Cancer 48 Refe'
+gl-prostate-cancer	p62	references	heading: 'Consensus Document for Management of Prostate Cancer 49 Refe'
+gl-prostate-cancer	p63	references	heading: 'Consensus Document for Management of Prostate Cancer 50 Refe'
+gl-prostate-cancer	p64	references	heading: 'Consensus Document for Management of Prostate Cancer 51 Refe'
+gl-prostate-cancer	p65	references	heading: 'Consensus Document for Management of Prostate Cancer 52 Refe'
+gl-prostate-cancer	p66	references	heading: 'Consensus Document for Management of Prostate Cancer 53 Refe'
+gl-retinoblastoma	p2	cover	early page with no clinical content
+gl-retinoblastoma	p3	front_matter	heading: 'ii Designed & Printed at M/s Aravali Printers & Publishers ('
+gl-retinoblastoma	p4	front_matter	heading: 'iii Foreword I am glad to write this foreword for Consensus '
+gl-retinoblastoma	p6	front_matter	heading: 'v Preface Retinoblastoma is the most common intraocular tumo'
+gl-retinoblastoma	p8	front_matter	heading: 'Acknowledgement The Consensus Document on Management of Reti'
+gl-retinoblastoma	p9	committee	heading: 'Members of the Sub-Committee Chairperson Prof. Sameer Bakhsh'
+gl-retinoblastoma	p10	contents	heading: 'Contents Foreword (iii) Message from Chairperson’s Desk'
+gl-retinoblastoma	p66	references	56 author-initial patterns, 21 years
+gl-retinoblastoma	p67	references	92 author-initial patterns, 25 years
+gl-retinoblastoma	p68	references	84 author-initial patterns, 23 years
+gl-retinoblastoma	p69	references	90 author-initial patterns, 24 years
+gl-retinoblastoma	p70	references	89 author-initial patterns, 25 years
+gl-retinoblastoma	p71	references	85 author-initial patterns, 25 years
+gl-retinoblastoma	p72	references	97 author-initial patterns, 19 years
+gl-retinoblastoma	p73	references	87 author-initial patterns, 25 years
+gl-retinoblastoma	p74	references	64 author-initial patterns, 24 years
+gl-ovarian-cancer	p3	cover	early page with no clinical content
+gl-ovarian-cancer	p5	front_matter	heading: 'Foreword I am glad to write this foreword for Consensus docu'
+gl-ovarian-cancer	p9	front_matter	heading: 'Acknowledgement Consensus Document on Management of Epitheli'
+gl-ovarian-cancer	p10	committee	heading: 'Members of the Sub-Committee Chairperson Dr. Hemant  B. Tong'
+gl-ovarian-cancer	p11	contents	heading: 'CONTENTS Foreword III Message from Chairperson'
+gl-ovarian-cancer	p17	references	heading: '5\x08 Consensus Document for Management of Epithelial Ovarian C'
+gl-ovarian-cancer	p18	references	citation-dense page
+gl-ovarian-cancer	p26	references	citation-dense page
+gl-ovarian-cancer	p30	references	heading: '18\x08 Consensus Document for Management of Epithelial Ovarian '
+gl-ovarian-cancer	p33	references	citation-dense page
+gl-ovarian-cancer	p37	references	citation-dense page
+gl-ovarian-cancer	p38	references	citation-dense page
+gl-ovarian-cancer	p45	references	heading: '33\x08 Consensus Document for Management of Epithelial Ovarian '
+gl-ovarian-cancer	p46	references	citation-dense page
+gl-ovarian-cancer	p47	references	citation-dense page
+gl-ovarian-cancer	p50	references	heading: '38\x08 Consensus Document for Management of Epithelial Ovarian '
+gl-ovarian-cancer	p54	references	heading: '42\x08 Consensus Document for Management of Epithelial Ovarian '
+gl-ovarian-cancer	p58	references	citation-dense page
+gl-ovarian-cancer	p59	references	citation-dense page
+gl-ovarian-cancer	p62	references	citation-dense page
+gl-soft-tissue-sarcoma-and-osteosarcoma	p2	cover	early page with no clinical content
+gl-soft-tissue-sarcoma-and-osteosarcoma	p4	front_matter	heading: 'Foreword I am glad to write this foreword for Consensus Docu'
+gl-soft-tissue-sarcoma-and-osteosarcoma	p6	front_matter	heading: 'Preface Bone and Soft Tissue Sarcoma (STS), encompasses a br'
+gl-soft-tissue-sarcoma-and-osteosarcoma	p7	front_matter	heading: 'Preface The purpose of clinical practice guidelines is to op'
+gl-soft-tissue-sarcoma-and-osteosarcoma	p9	front_matter	heading: 'Acknowledgement The Consensus Document on Management of Canc'
+gl-soft-tissue-sarcoma-and-osteosarcoma	p10	committee	heading: 'Members of the Sub-Committee Chairperson Dr. Sandeep Kumar P'
+gl-soft-tissue-sarcoma-and-osteosarcoma	p12	contents	heading: '11\x08 Consensus Document for Management of Soft Tissue Sarcoma'
+gl-soft-tissue-sarcoma-and-osteosarcoma	p20	references	citation-dense page
+gl-soft-tissue-sarcoma-and-osteosarcoma	p21	references	citation-dense page
+gl-soft-tissue-sarcoma-and-osteosarcoma	p22	references	citation-dense page
+gl-soft-tissue-sarcoma-and-osteosarcoma	p31	references	citation-dense page
+gl-soft-tissue-sarcoma-and-osteosarcoma	p40	references	citation-dense page
+gl-tongue-cancer	p3	front_matter	heading: 'Foreword I am glad to write this foreword for consensus docu'
+gl-tongue-cancer	p5	front_matter	heading: 'Preface Incidence of cancer in the country has been increasi'
+gl-tongue-cancer	p7	front_matter	heading: 'Acknowledgement The Consensus Document on Management of Canc'
+gl-tongue-cancer	p8	committee	heading: 'Members of the Subcommittee Chairman Dr. Anil. K. D’Cruz Dir'
+gl-tongue-cancer	p45	references	citation-dense page
+gl-tongue-cancer	p46	references	citation-dense page
+gl-tongue-cancer	p47	references	citation-dense page
+gl-tongue-cancer	p48	references	41 author-initial patterns, 14 years
+gl-tongue-cancer	p49	references	citation-dense page
+gl-urinary-bladder	p2	cover	early page with no clinical content
+gl-urinary-bladder	p4	front_matter	heading: 'iii Foreword With great pleasure and a sense of accomplishme'
+gl-urinary-bladder	p5	front_matter	heading: 'iv Message I take this opportunity to thank Indian Council o'
+gl-urinary-bladder	p8	front_matter	heading: 'Acknowledgement The Consensus Document on Management of Urin'
+gl-urinary-bladder	p9	committee	heading: 'Members of the Sub-Committee Chairperson Dr Prashanth Giridh'
+gl-urinary-bladder	p10	contents	heading: 'Contents Foreword (iii) Message from Chairperson’s Desk'
+gl-urinary-bladder	p11	blank	no text layer and blank render
+gl-urinary-bladder	p41	references	heading: 'Consensus Document for Management of Urinary Bladder Cancer '
+gl-urinary-bladder	p42	references	heading: 'Consensus Document for Management of Urinary Bladder Cancer '
+gl-urinary-bladder	p43	references	heading: 'Consensus Document for Management of Urinary Bladder Cancer '
+gl-urinary-bladder	p44	references	heading: 'Consensus Document for Management of Urinary Bladder Cancer '
+gl-urinary-bladder	p45	references	heading: 'Consensus Document for Management of Urinary Bladder Cancer '
+gl-urinary-bladder	p46	references	heading: 'Consensus Document for Management of Urinary Bladder Cancer '
+gl-urinary-bladder	p47	references	heading: 'Consensus Document for Management of Urinary Bladder Cancer '
+gl-urinary-bladder	p48	references	heading: 'Consensus Document for Management of Urinary Bladder Cancer '
+gl-urinary-bladder	p49	references	heading: 'Consensus Document for Management of Urinary Bladder Cancer '
+gl-urinary-bladder	p50	references	heading: 'Consensus Document for Management of Urinary Bladder Cancer '
+gl-urinary-bladder	p51	references	heading: 'Consensus Document for Management of Urinary Bladder Cancer '
+gl-urinary-bladder	p52	references	heading: 'Consensus Document for Management of Urinary Bladder Cancer '
+gl-urinary-bladder	p53	references	heading: 'Consensus Document for Management of Urinary Bladder Cancer '
+gl-urinary-bladder	p54	references	heading: 'Consensus Document for Management of Urinary Bladder Cancer '
+gl-urinary-bladder	p55	references	heading: 'Consensus Document for Management of Urinary Bladder Cancer '
+gl-uterine-cancer	p1	cover	early page with no clinical content
+gl-uterine-cancer	p3	front_matter	heading: 'Foreword I am glad to write this foreword for Consensus Docu'
+gl-uterine-cancer	p5	front_matter	heading: 'Consensus Document for Management of Uterine Cancer \x08 5 Pref'
+gl-uterine-cancer	p7	front_matter	heading: 'Consensus Document for Management of Uterine Cancer \x08 7 Ackn'
+gl-uterine-cancer	p8	committee	heading: 'Members of the Sub-Committee Chairpersons Dr. Neerja Bhatla '
+gl-uterine-cancer	p9	contents	heading: 'Consensus Document for Management of Uterine Cancer \x08 9 Cont'
+gl-uterine-cancer	p29	references	citation-dense page
+gl-uterine-cancer	p30	references	citation-dense page
+gl-uterine-cancer	p31	references	citation-dense page
+gl-uterine-cancer	p40	references	citation-dense page
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p2	blank	no text layer and blank render
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p4	committee	17 'Dr./Prof.' names, 2 clinical cues
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p5	contents	heading: 'iii CONTENTS Preface by Dr Soumya Swaminathan, DG, ICMR & Se'
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p26	references	citation-dense page
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p38	references	66 author-initial patterns, 20 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p39	references	103 author-initial patterns, 16 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p40	references	97 author-initial patterns, 17 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p41	references	65 author-initial patterns, 21 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p42	references	53 author-initial patterns, 17 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p43	references	84 author-initial patterns, 16 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p44	references	63 author-initial patterns, 18 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p45	references	72 author-initial patterns, 17 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p46	references	60 author-initial patterns, 17 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p47	references	74 author-initial patterns, 18 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p48	references	74 author-initial patterns, 19 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p49	references	64 author-initial patterns, 27 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p50	references	60 author-initial patterns, 30 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p51	references	81 author-initial patterns, 27 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p52	references	66 author-initial patterns, 26 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p53	references	68 author-initial patterns, 25 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p54	references	72 author-initial patterns, 26 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p55	references	62 author-initial patterns, 26 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p56	references	66 author-initial patterns, 31 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p57	references	77 author-initial patterns, 24 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p58	references	64 author-initial patterns, 27 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p60	references	63 author-initial patterns, 21 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p61	references	72 author-initial patterns, 21 years
+gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p62	references	58 author-initial patterns, 17 years
+gl-index-tb-guidelines	p1	cover	early page with no clinical content
+gl-index-tb-guidelines	p2	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p3	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p4	cover	title/divider page
+gl-index-tb-guidelines	p5	blank	10 words
+gl-index-tb-guidelines	p6	blank	10 words
+gl-index-tb-guidelines	p7	blank	10 words
+gl-index-tb-guidelines	p8	blank	10 words
+gl-index-tb-guidelines	p9	blank	10 words
+gl-index-tb-guidelines	p10	blank	10 words
+gl-index-tb-guidelines	p11	blank	10 words
+gl-index-tb-guidelines	p12	blank	10 words
+gl-index-tb-guidelines	p13	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p14	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p15	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p16	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p17	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p18	blank	10 words
+gl-index-tb-guidelines	p19	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p20	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p21	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p22	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p23	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p24	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p25	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p26	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p27	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p28	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p29	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p30	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p31	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p32	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p33	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p34	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p35	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p36	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p37	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p38	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p39	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p40	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p41	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p42	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p43	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p44	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p45	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p46	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p47	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p48	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p49	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p50	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p51	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p52	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p53	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p54	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p55	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p56	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p57	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p58	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p59	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p60	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p61	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p62	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p63	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p64	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p65	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p66	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p67	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p68	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p69	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p70	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p71	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p72	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p73	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p74	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p75	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p76	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p77	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p78	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p79	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p80	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p81	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p82	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p83	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p84	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p85	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p86	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p87	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p88	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p89	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p90	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p91	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p92	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p93	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p94	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p95	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p96	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p97	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p98	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p99	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p100	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p101	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p102	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p103	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p104	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p105	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p106	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p107	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p108	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p109	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p110	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p111	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p112	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p113	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p114	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p115	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p116	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p117	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p118	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p119	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p120	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p121	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p122	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p123	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p124	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p125	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p126	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p127	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p128	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p129	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p130	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p131	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p132	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p133	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p134	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-consensus-and-evidence-based-inosa-guidelines-2014	p1	cover	early page with no clinical content
+gl-consensus-and-evidence-based-inosa-guidelines-2014	p3	cover	early page with no clinical content
+gl-consensus-and-evidence-based-inosa-guidelines-2014	p6	abbreviations	heading: 'INOSA Guidelines Abbreviations AASM American Academy of Slee'
+gl-consensus-and-evidence-based-inosa-guidelines-2014	p9	contents	heading: 'INOSA Guidelines vii | P a g e Contents 1'
+gl-consensus-and-evidence-based-inosa-guidelines-2014	p24	references	heading: 'INOSA Guidelines 2.5 References 1. American Academy of Sleep'
+gl-consensus-and-evidence-based-inosa-guidelines-2014	p25	references	49 author-initial patterns, 15 years
+gl-consensus-and-evidence-based-inosa-guidelines-2014	p30	references	heading: 'INOSA Guidelines 3.8 References: 1. Young T, Finn L, Peppard'
+gl-consensus-and-evidence-based-inosa-guidelines-2014	p31	references	75 author-initial patterns, 18 years
+gl-consensus-and-evidence-based-inosa-guidelines-2014	p32	references	68 author-initial patterns, 16 years
+gl-consensus-and-evidence-based-inosa-guidelines-2014	p49	references	53 author-initial patterns, 19 years
+gl-consensus-and-evidence-based-inosa-guidelines-2014	p50	references	76 author-initial patterns, 17 years
+gl-consensus-and-evidence-based-inosa-guidelines-2014	p51	references	49 author-initial patterns, 17 years
+gl-consensus-and-evidence-based-inosa-guidelines-2014	p63	references	heading: 'First Edition-2014 53 | P a g e 5.6 References'
+gl-consensus-and-evidence-based-inosa-guidelines-2014	p64	references	citation-dense page
+gl-consensus-and-evidence-based-inosa-guidelines-2014	p65	references	citation-dense page
+gl-consensus-and-evidence-based-inosa-guidelines-2014	p66	references	citation-dense page
+gl-consensus-and-evidence-based-inosa-guidelines-2014	p73	references	heading: 'First Edition-2014 63 | P a g e 6.3 References'
+gl-icmr-guidelines-on-diagnosis-and-management-of-rickettsial-d	p1	cover	early page with no clinical content
+gl-icmr-guidelines-on-diagnosis-and-management-of-rickettsial-d	p2	cover	early page with no clinical content
+gl-icmr-guidelines-on-diagnosis-and-management-of-rickettsial-d	p3	cover	early page with no clinical content
+gl-icmr-guidelines-on-diagnosis-and-management-of-rickettsial-d	p4	contents	heading: '4 Contents Foreword ii'
+gl-icmr-guidelines-on-diagnosis-and-management-of-rickettsial-d	p18	references	66 author-initial patterns, 22 years
+gl-icmr-guidelines-on-diagnosis-and-management-of-rickettsial-d	p19	references	19 author-initial patterns, 12 years
+gl-national-guidelines-for-hematopoietic-cell-transplantation-2	p1	cover	title/divider page
+gl-national-guidelines-for-hematopoietic-cell-transplantation-2	p2	cover	early page with no clinical content
+gl-national-guidelines-for-hematopoietic-cell-transplantation-2	p3	cover	early page with no clinical content
+gl-national-guidelines-for-hematopoietic-cell-transplantation-2	p4	front_matter	heading: 'PREFACE The journey of the bone marrow transplant (BMT) star'
+gl-national-guidelines-for-hematopoietic-cell-transplantation-2	p6	front_matter	heading: 'ACKNOWLEDGEMENT The Hematopoietic Cell Transplantation guide'
+gl-national-guidelines-for-hematopoietic-cell-transplantation-2	p7	contents	heading: 'Contents Abbreviations 1. Preamble'
+gl-national-guidelines-for-hematopoietic-cell-transplantation-2	p8	abbreviations	heading: 'Abbreviations ASTCT/ASBMT: American society of transplantati'
+gl-national-guidelines-for-hematopoietic-cell-transplantation-2	p31	references	heading: 'National Guidelines for Hematopoietic Cell Transplantation 2'
+gl-national-guidelines-for-hematopoietic-cell-transplantation-2	p32	references	citation-dense page
+gl-national-guidelines-for-hematopoietic-cell-transplantation-2	p34	blank	9 words
+gl-national-guidelines-for-hematopoietic-cell-transplantation-2	p65	blank	8 words
+gl-national-guidelines-for-hematopoietic-cell-transplantation-2	p67	committee	12 'Dr./Prof.' names, 0 clinical cues
+gl-guidelines-for-management-of-type-1-diabetes	p2	blank	no text layer and blank render
+gl-guidelines-for-management-of-type-1-diabetes	p3	cover	early page with no clinical content
+gl-guidelines-for-management-of-type-1-diabetes	p5	contents	heading: 'iii Table of Content Preface v'
+gl-guidelines-for-management-of-type-1-diabetes	p6	blank	no text layer and blank render
+gl-guidelines-for-management-of-type-1-diabetes	p7	front_matter	heading: 'v Preface The ICMR type 1 diabetes guidelines come at a time'
+gl-guidelines-for-management-of-type-1-diabetes	p8	blank	no text layer and blank render
+gl-guidelines-for-management-of-type-1-diabetes	p17	references	citation-dense page
+gl-guidelines-for-management-of-type-1-diabetes	p18	references	citation-dense page
+gl-guidelines-for-management-of-type-1-diabetes	p41	references	citation-dense page
+gl-guidelines-for-management-of-type-1-diabetes	p50	references	heading: '42 Guidelines for Management of Type 1 Diabetes References 1'
+gl-guidelines-for-management-of-type-1-diabetes	p51	references	citation-dense page
+gl-guidelines-for-management-of-type-1-diabetes	p73	references	citation-dense page
+gl-guidelines-for-management-of-type-1-diabetes	p74	references	citation-dense page
+gl-guidelines-for-management-of-type-1-diabetes	p75	references	89 author-initial patterns, 22 years
+gl-guidelines-for-management-of-type-1-diabetes	p76	references	53 author-initial patterns, 20 years
+gl-guidelines-for-management-of-type-1-diabetes	p91	references	heading: '83 Microvascular Complications-Retinopathy References 1.'
+gl-guidelines-for-management-of-type-1-diabetes	p92	references	59 author-initial patterns, 20 years
+gl-guidelines-for-management-of-type-1-diabetes	p95	abbreviations	heading: '87 Microvascular complications-Nephropathy Abbreviations: AG'
+gl-guidelines-for-management-of-type-1-diabetes	p103	references	64 author-initial patterns, 19 years
+gl-guidelines-for-management-of-type-1-diabetes	p118	references	citation-dense page
+gl-guidelines-for-management-of-type-1-diabetes	p123	abbreviations	heading: '115 Macrovascular complications Figure 1: Pathophysiology of'
+gl-guidelines-for-management-of-type-1-diabetes	p128	references	citation-dense page
+gl-guidelines-for-management-of-type-1-diabetes	p129	references	citation-dense page
+gl-guidelines-for-management-of-type-1-diabetes	p130	references	citation-dense page
+gl-guidelines-for-management-of-type-1-diabetes	p167	references	52 author-initial patterns, 21 years
+gl-guidelines-for-management-of-type-1-diabetes	p168	references	citation-dense page
+gl-guidelines-for-management-of-type-1-diabetes	p169	references	33 author-initial patterns, 15 years
+gl-guidelines-for-management-of-type-2-diabetes	p2	cover	early page with no clinical content
+gl-guidelines-for-management-of-type-2-diabetes	p3	contents	heading: 'ICMR Guidelines for Management of Type 2 Diabetes 2018 ICMR '
+gl-guidelines-for-management-of-type-2-diabetes	p80	committee	32 'Dr./Prof.' names, 2 clinical cues
+gl-national-treatment-guidelines-antimicrobial-use-2025	p1	cover	early page with no clinical content
+gl-national-treatment-guidelines-antimicrobial-use-2025	p3	cover	early page with no clinical content
+gl-national-treatment-guidelines-antimicrobial-use-2025	p8	contents	heading: '1 Contents Acknowledgements ................................'
+gl-national-treatment-guidelines-antimicrobial-use-2025	p9	contents	dotted leaders / trailing page numbers
+gl-national-treatment-guidelines-antimicrobial-use-2025	p10	contents	dotted leaders / trailing page numbers
+gl-national-treatment-guidelines-antimicrobial-use-2025	p11	contents	dotted leaders / trailing page numbers
+gl-national-treatment-guidelines-antimicrobial-use-2025	p12	front_matter	heading: '5 Acknowledgements National Centre for Disease Control and I'
+gl-national-treatment-guidelines-antimicrobial-use-2025	p13	committee	25 'Dr./Prof.' names, 0 clinical cues
+gl-national-treatment-guidelines-antimicrobial-use-2025	p14	abbreviations	heading: '7 Abbreviations AMR Antimicrobial resistance'
+gl-national-treatment-guidelines-antimicrobial-use-2025	p30	references	heading: '23 References: 1. Robinson JL, Freire D, Bialy L. Treatment '
+gl-national-treatment-guidelines-antimicrobial-use-2025	p34	references	heading: '27 Figure 3.1: Protocol for management of patients with acut'
+gl-national-treatment-guidelines-antimicrobial-use-2025	p52	blank	no text layer and blank render
+gl-national-treatment-guidelines-antimicrobial-use-2025	p72	references	heading: '65 References: 1. Li X, Sun L, Zhang P, Wang Y. Novel Approa'
+gl-national-treatment-guidelines-antimicrobial-use-2025	p95	references	heading: '88 For etiological agent of Diphtheria, see Annexure B.13.2 '
+gl-national-treatment-guidelines-antimicrobial-use-2025	p103	references	heading: '96 References: 1. Tahmasebi, E.; Keshvad, A.; Alam, M.; Abba'
+gl-national-treatment-guidelines-antimicrobial-use-2025	p114	references	heading: '107 References: 1. Mehta Y (2024) Challenges in the Diagnosi'
+gl-national-treatment-guidelines-antimicrobial-use-2025	p117	references	70 author-initial patterns, 12 years

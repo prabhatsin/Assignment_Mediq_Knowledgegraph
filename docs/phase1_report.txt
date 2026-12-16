@@ -1,0 +1,246 @@
+type      specialty                                  docs  cur  sup  dup fail  pages   kept kept_txt
+STW       (full volume)                                 4    4    0    0    0    244      0        0
+STW       Adult Extrapulmonary Tuberculosis            11   11    0    0    0     31     10       10
+STW       Cardiology                                    8    8    0    0    0     24      7        7
+STW       Cardiothoracic and Vascular Surgery(CTVS)     6    6    0    0    0     12      6        6
+STW       Dermatology                                  15   15    0    0    0     40     14       14
+STW       ENT                                           8    8    0    0    0     24      7        7
+STW       Endocrinology                                 7    7    0    0    0     24      6        6
+STW       Gastroenterology                              5    5    0    0    0     20      4        4
+STW       General Surgery                               6    6    0    0    0     22      5        5
+STW       Haemolytic Anaemia                            2    2    0    0    0     14      1        1
+STW       Infertility                                   2    2    0    0    0     14      1        1
+STW       Interventional Radiology                      8    8    0    0    0     18      9        9
+STW       Investigations Treatment                      4    4    0    0    0     16      3        3
+STW       Neonatology                                  11   11    0    0    0     32     10       10
+STW       Nephrology                                    7    7    0    0    0     22      6        6
+STW       Neurology                                     7    7    0    0    0     22      6        6
+STW       Neurosurgery                                  4    4    0    0    0      6      3        3
+STW       Obstetrics & Gynecology                       7    7    0    0    0     22      6        6
+STW       Oncology                                      4    4    0    0    0     18      3        3
+STW       Ophthalmology                                 4    4    0    0    0     18      3        3
+STW       Orthopaedics                                 15   15    0    0    0     38     13       13
+STW       Paediatric Surgery                            6    6    0    0    0     22      5        5
+STW       Paediatric Tuberculosis                       6    6    0    0    0     21      5        5
+STW       Paediatrics                                   8    8    0    0    0     24      7        7
+STW       Pediatric Cardiology                          7    7    0    0    0     16      8        8
+STW       Psychiatry                                    9    9    0    0    0     27      9        8
+STW       Pulmonology                                   5    5    0    0    0     18      4        4
+STW       Urology                                       7    6    0    0    1     20      5        5
+guideline Endocrinology                                 2    2    0    0    0    255    255      249
+guideline Gastroenterology                              1    1    0    0    0     62     62       55
+guideline Haematology                                   1    1    0    0    0     68     68       67
+guideline Infectious Diseases                           9    6    3    0    0    685    368      365
+guideline Oncology                                     24   23    1    0    0   1538   1407     1373
+guideline Pulmonology                                   1    1    0    0    0     77     75       75
+guideline Tuberculosis                                  1    1    0    0    0    134    134      134
+TOTAL                                                 232  227    4    0    1   3648   2535     2483
+
+Duplicates removed
+  whole files with the same SHA-256: 0
+  pages, identical normalised text (or image when no text)                         477
+  pages, same rendered image, dHash <= 0.03 (broken text layer)                     63
+  pages, text shingle Jaccard >= 0.9                                                37
+  pages, older edition (Jaccard 0.6-0.9)                                             5
+  pages, older edition (same STW title on page)                                      1
+  pages, front matter in (All)/volume files (cover, contents, committees)          133
+  pages in superseded documents (kept on disk, not searched)                       397
+  pages in whole-file duplicates                                                     0
+  pages in placeholder files (no guideline content)                                  0
+  pages kept (unique, current)                                                    2535
+  kept pages by source: {'individual': 166, 'guideline': 2369}
+
+Older-edition pages found inside (All)/volume files, by specialty of the newer file
+  stw-v1-ent-ent-all                                           -> ENT                              1
+  stw-v4-interventional-radiology-interventional-radiology-all -> Interventional Radiology         3
+  stw-v4-orthopaedics-orthopaedics-all                         -> Orthopaedics                     1
+  stw-vol2                                                     -> Paediatric Tuberculosis          1
+
+Kept pages with a garbled text layer (text_quality < 0.85): 13
+  gl-2018-antimicrobial-stewardship-program-guideline p62 quality=0.846
+  gl-acute-myeloid-leukemia p5 quality=0.825
+  gl-consensus-document-for-management-of-pediatric-lymphoma p19 quality=0.796
+  gl-consensus-document-for-management-of-pediatric-lymphoma p26 quality=0.784
+  gl-colorectal-cancer p66 quality=0.833
+  gl-colorectal-cancer p67 quality=0.791
+  gl-multiple-myeloma p38 quality=0.766
+  gl-non-hodgikin-s-lymphoma-high-grade p73 quality=0.718
+  gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease p59 quality=0.838
+  gl-icmr-guidelines-on-diagnosis-and-management-of-rickettsial-d p20 quality=0.75
+  gl-guidelines-for-management-of-type-2-diabetes p81 quality=0.839
+  gl-guidelines-for-management-of-type-2-diabetes p82 quality=0.741
+  gl-national-treatment-guidelines-antimicrobial-use-2025 p25 quality=0.8
+
+Superseded documents
+  gl-2022-treatment-guidelines-for-antimicrobial-use-in-common-sy (2022, ICMR)  superseded by gl-national-treatment-guidelines-antimicrobial-use-2025
+      placeholder file, dropped from corpus
+  gl-2019-treatment-guidelines-for-antimicrobial-use-in-common-sy (2019, ICMR)  superseded by gl-2022-treatment-guidelines-for-antimicrobial-use-in-common-sy
+  gl-2017-treatment-guidelines-for-antimicrobial-use-in-common-sy (2017, ICMR)  superseded by gl-2019-treatment-guidelines-for-antimicrobial-use-in-common-sy
+  gl-national-guidelines-in-the-management-of-retinoblastoma (2010, ICMR)  superseded by gl-retinoblastoma
+      note: same ICMR scope (management of retinoblastoma), rewritten; newer document does not explicitly cite the older one
+  stw-v2-paediatric-tuberculosis-paediatric-abdominal-tuberculosis (2024) supersedes its pages in stw-vol2
+
+Documents with pages lacking a text layer: 60
+  stw-vol1: 12 page(s)
+  stw-v1-cardiology-cardiology-all: 2 page(s)
+  stw-v1-ent-ent-all: 2 page(s)
+  stw-v1-nephrology-nephrology-all: 2 page(s)
+  stw-v1-neurology-neurology-all: 2 page(s)
+  stw-v1-obstetrics-gynecology-obstetrics-gynecology-all: 2 page(s)
+  stw-v1-paediatrics-paediatrics-all: 2 page(s)
+  stw-v1-psychiatry-child-and-adolescent-emotional-disorders: 1 page(s)
+  stw-v1-psychiatry-psychiatry-all: 2 page(s)
+  stw-v1-pulmonology-pulmonology-all: 2 page(s)
+  stw-v1-urology-urology-all: 2 page(s)
+  stw-vol2: 3 page(s)
+  stw-v2-adult-extrapulmonary-tuberculo-adult-extrapulmonary-tuberculosis-all: 1 page(s)
+  stw-v2-investigations-treatment-investigations-treatment-all: 1 page(s)
+  stw-v2-paediatric-tuberculosis-paediatric-tuberculosis-all: 1 page(s)
+  stw-vol3: 12 page(s)
+  stw-v3-dermatology-dermatology-all: 2 page(s)
+  stw-v3-endocrinology-endocrinology-all: 2 page(s)
+  stw-v3-gastroenterology-gastroenterology-all: 2 page(s)
+  stw-v3-general-surgery-general-surgery-all: 2 page(s)
+  stw-v3-haemolytic-anaemia-haemolytic-anaemia-all: 2 page(s)
+  stw-v3-infertility-infertility-all: 2 page(s)
+  stw-v3-neonatology-neonatology-all: 2 page(s)
+  stw-v3-oncology-oncology-all: 2 page(s)
+  stw-v3-ophthalmology-ophthalmology-all: 2 page(s)
+  stw-v3-orthopaedics-orthopaedics-all: 2 page(s)
+  stw-v3-paediatric-surgery-paediatric-surgery-all: 2 page(s)
+  stw-vol4: 6 page(s)
+  gl-2022-guidance-on-diagnosis-management-of-carbapenem-resistan: 1 page(s)
+  gl-2017-hospital-infection-control-guidelines: 1 page(s)
+  gl-acute-myeloid-leukemia: 1 page(s)
+  gl-consensus-document-for-management-of-pediatric-lymphoma: 2 page(s)
+  gl-consensus-document-for-management-of-hepatocellular-carcinom: 4 page(s)
+  gl-consensus-document-for-management-of-neuroendocrine-tumours: 4 page(s)
+  gl-consensus-document-for-management-of-pancreatic-cancer: 4 page(s)
+  gl-breast-cancer: 3 page(s)
+  gl-buccal-mucosa-cancer: 1 page(s)
+  gl-cervix-cancer: 1 page(s)
+  gl-colorectal-cancer: 2 page(s)
+  gl-esophageal-cancer: 3 page(s)
+  gl-gastric-cancer: 2 page(s)
+  gl-gallbladder-cancer: 1 page(s)
+  gl-larynx-and-hypopharynx-cancers: 3 page(s)
+  gl-mss-myelodysplastic-syndrome-mds: 6 page(s)
+  gl-multiple-myeloma: 3 page(s)
+  gl-non-hodgikin-s-lymphoma-high-grade: 2 page(s)
+  gl-prostate-cancer: 3 page(s)
+  gl-retinoblastoma: 2 page(s)
+  gl-ovarian-cancer: 5 page(s)
+  gl-soft-tissue-sarcoma-and-osteosarcoma: 4 page(s)
+  gl-tongue-cancer: 3 page(s)
+  gl-urinary-bladder: 2 page(s)
+  gl-uterine-cancer: 1 page(s)
+  gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease: 7 page(s)
+  gl-consensus-and-evidence-based-inosa-guidelines-2014: 2 page(s)
+  gl-national-guidelines-in-the-management-of-retinoblastoma: 1 page(s)
+  gl-national-guidelines-for-hematopoietic-cell-transplantation-2: 1 page(s)
+  gl-guidelines-for-management-of-type-1-diabetes: 5 page(s)
+  gl-guidelines-for-management-of-type-2-diabetes: 1 page(s)
+  gl-national-treatment-guidelines-antimicrobial-use-2025: 5 page(s)
+
+Failed or unusable downloads: 2
+  [failed] stw-v1-urology-urology-all-2024-1725952325  https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952325_urology_all.pdf  ValueError: response is not a PDF
+  [superseded] gl-2022-treatment-guidelines-for-antimicrobial-use-in-common-sy  https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/treatment_amr_2022.pdf  placeholder PDF (QR code only, no guideline text); dropped from corpus
+
+Guidelines-page documents skipped as non-clinical: 97
+  [Antimicrobial Resistance] 2026-Standard Operating Procedures - Bacteriology-3rd edition
+  [Antimicrobial Resistance] 2026-Standard Operating Procedures - Medical Mycology-3rd edition
+  [Antimicrobial Resistance] Annual Report: Antimicrobial Resistance Surveillance and Research Network (Jan 2023-Dec 20
+  [Antimicrobial Resistance] Annual Report: Antimicrobial Resistance Surveillance and Research Network (Jan 2022-Dec 20
+  [Antimicrobial Resistance] 2025- Guidance Document: Validation of Rapid Diagnostics for Pathogen Identification and A
+  [Antimicrobial Resistance] Annual Report: Antimicrobial Resistance Surveillance and Research Network (Jan 2021-Dec 20
+  [Antimicrobial Resistance] Annual Report: Antimicrobial Resistance Surveillance and Research Network (Jan 2020-Dec 20
+  [Antimicrobial Resistance] Annual Report: Antimicrobial Resistance Surveillance and Research Network (Jan 2019-Dec 20
+  [Antimicrobial Resistance] 2019-Enabling AMR-related Clinical Trials in India: Network Exploratory Workshop
+  [Antimicrobial Resistance] 2019-National Essential Diagnostics List
+  [Antimicrobial Resistance] 2019-Standard Operating Procedures - Bacteriology-2nd edition
+  [Antimicrobial Resistance] 2019-Standard Operating Procedures - Mycology Laboratories-2nd edition
+  [Antimicrobial Resistance] 2019-Standard Operating Procedures- Bacteriology- Veterinary Sector
+  [Antimicrobial Resistance] 2016-Standard Operating Procedures - Bacteriology-1st edition
+  [Antimicrobial Resistance] 2016-Standard Operating Procedures - Mycology Laboratories-1st edition Antimicrobial Resis
+  [Biorepositories] Guidelines for establishment of Biorepositories in ICMR Institutes (2026)
+  [Biosafety] General Guidelines for Establishment of Biosafety Level-3 Laboratory (2024)
+  [Cancer] Cancer Monograph
+  [Cancer] Cancer Research
+  [Cancer] Standard Operating Procedures for Immunophenotyping of Hematolymphoid Neoplasms
+  [Cancer] Standard Operating Procedures for Immunophenotyping of Hematolymphoid Neoplasms
+  [Code of Conduct for Scientists] Guidelines on Code of Conduct for Research Scientists engaged in field of Life Sciences
+  [Condemnation] Guidelines for Condemnation
+  [Clinical Laboratory] ICMR- Good Clinical Laboratory Practices (GCLP)-2021
+  [Clinical Laboratory] ICMR- Good Clinical Laboratory Practices (GCLP)-2008
+  [Data Quality] National Guidelines for Data Quality in Surveys
+  [Ethics] Operational Guidelines for Single Ethics Review of Multicentre Research in India (2026)
+  [Ethics] Frequently Asked Questions (FAQ) on the Operational Guidelines for Single Ethics Review of
+  [Ethics] Sample Approval for Single Ethics Review of Multicentre Research
+  [Ethics] Frequently Asked Questions on Institutional Animal Ethics Committee (IAEC) Approvals
+  [Ethics] An addendum to the ICMR National Ethical Guidelines for Biomedical and Health Research, 20
+  [Ethics] Guidance on Ethical Requirements for Laboratory Validation Testing (2024)
+  [Ethics] Ethical Requirements for Systematic Review & Meta-Analysis Proposals - An Addendum (2024)
+  [Ethics] Joint MoHFW-ICMR Guidelines for Ethical Use of Leftover De-identified/ Anonymous Samples f
+  [Ethics] Policy statement for the Ethical Conduct of Controlled Human Infection Studies (CHIS) in I
+  [Ethics] Guidelines for ICMR Network of Institutions: Joint Ethics Review of Multicentre Research (
+  [Ethics] Ethical Guidelines for Application of Artificial Intelligence in Biomedical Research and H
+  [Ethics] ICMR Consensus Guidelines on 'Do Not Attempt Resuscitation'. Natl Med J India, DOI: 10.410
+  [Ethics] ICMR Consensus Guidelines on 'Do Not Attempt Resuscitation'. Indian Journal of Medical Res
+  [Ethics] Guidelines National Guidelines for Ethics Committees Reviewing Biomedical & Health Researc
+  [Ethics] SOP Template for Ethics Review of Biomedical and Health Research During Covid-19 Pandemic 
+  [Ethics] ICMR Policy on Research Integrity and Publication Ethics (RIPE) (2019)
+  [Ethics] Common Forms for Ethics Committee Review
+  [Ethics] Handbook on National Ethical Guidelines for Biomedical and Health Research Involving Human
+  [Ethics] National Ethical Guidelines for Bio-Medical Research Involving Children (2017)
+  [Ethics] National Ethical Guidelines for Biomedical and Health Research Involving Human Participant
+  [Ethics] Ethical Guidelines for Biomedical Research on Human Participants (2006)
+  [Ethics] Ethical Guidelines for Biomedical Research on Human Subjects (2000)
+  [Ethics] Policy Statement on Ethical Considerations Involved in Research on Human Subjects (1980)
+  [Foods Derived from Genetically] Guidelines for Safety Assessment of Foods Derived from Genetically Engineered Plants (2012
+  [Gene Therapy] National Guidelines for Gene Therapy Product Development & Clinical Trials (2019)
+  [Gene Therapy] Salient features of the National Guidelines for Gene Therapy Product Development and Clini
+  [HIV] Mapping, Size Estimation and Risk Behaviour Survey Among Key Population Groups in Virtual 
+  [ICMR -Research Infrastructure ] ICMR -Research Infrastructure Sharing Ecosystem
+  [ICMR Brand] ICMR Brand Guidelines.
+  [ICMR-CDSCO Serial Number Title] ICMR-CDSCO Standard Performance Evaluation Protocols.
+  [Index TB Guidelines] Evidence Summaries and Guideline Panel Decision Tables
+  [ICMR Innovation ecosystem] ICMR Intellectual Property Policy
+  [ICMR Innovation ecosystem] ICMR Guidelines for Technology Development Collaboration
+  [ICMR Innovation ecosystem] ICMR Guidelines for Utilization of CSR Funds
+  [INOSA] INOSA Guidelines Executive summary
+  [INOSA] in Hindi
+  [Malaria] Drug policy for p.falciparum Malaria in NothEastern States
+  [Nanopharmaceuticals] Guidelines for Evaluation of Nanopharmaceuticals in India (2019)
+  [National Health Research] Guidelines for National Health Research Priority Projects
+  [Probiotics] 'ICMR-DBT' Guidelines for evaluation of probiotics in food
+  [Public Health Pesticides] Revised Common Protocol for Uniform Evaluation of Public Health Pesticides including Bio-l
+  [Public Health Pesticides] Standard Operating Procedure (SOP) for introduction of public Health Pesticides including 
+  [Rare and Other Inherited Disor] Registry Protocol: National Registry for Rare and Other Inherited Disorders
+  [Ricketesial Diseases] Standard Operating Procedure (SOP) for introduction of public Health Pesticides including 
+  [Stem Cell Research] Guidelines for Umbilical Cord Blood Banking: Collection, Processing, Testing, Storage, Ban
+  [Stem Cell Research] Evidence Based Status of Stem Cell Therapy for Human Diseases (2021)
+  [Stem Cell Research] National Guidelines for Stem Cell Research (2017)
+  [Stem Cell Research] Guidelines for Stem Cell Research (2013)
+  [Stem Cell Research] Guidelines for Stem Cell Research(2007)
+  [Stem Cell Research] Comprehensive regulatory protocol and flowchart explaining the regulatory regime governing
+  [Stem Cell Research] Public awareness for caregivers and patients on established forms of treatment for ASD and
+  [Stem Cell Research] Evidence Based Status of SCT for Amyotrophic Lateral Sclerosis and Motor Neuron diseases
+  [Stem Cell Research] Evidence Based Status of SCT for Autism Spectrum Disorder
+  [Stem Cell Research] Evidence Based Status of SCT for Critical Limb Ischemia
+  [Stem Cell Research] Evidence Based Status of SCT for Duchenne Muscular Dystrophy
+  [Stem Cell Research] Evidence Based Status of SCT for Heart Failure
+  [Stem Cell Research] Evidence Based Status of SCT for Lysosomal Storage Diseases
+  [Stem Cell Research] Evidence Based Status of SCT for Multiple Sclerosis
+  [Stem Cell Research] Evidence Based Status of SCT for Spinal Cord Injury
+  [Stem Cell Research] Evidence Based Status of SCT for Stroke
+  [Evidence Based Status of SCT] Evidence Based Status of SCT for Amyotrophic Lateral Sclerosis and Motor Neuron diseases
+  [Evidence Based Status of SCT] Evidence Based Status of SCT for Autism Spectrum Disorder
+  [Evidence Based Status of SCT] Evidence Based Status of SCT for Critical Limb Ischemia
+  [Evidence Based Status of SCT] Evidence Based Status of SCT for Duchenne Muscular Dystrophy
+  [Evidence Based Status of SCT] Evidence Based Status of SCT for Heart Failure
+  [Evidence Based Status of SCT] Evidence Based Status of SCT for Lysosomal Storage Diseases
+  [Evidence Based Status of SCT] Evidence Based Status of SCT for Multiple Sclerosis
+  [Evidence Based Status of SCT] Evidence Based Status of SCT for Spinal Cord Injury
+  [Evidence Based Status of SCT] Evidence Based Status of SCT for Stroke
+  [Technology Transfer and Revenu] Technology Transfer and Revenue Sharing
+  [Transational Research] Guidelines for processing Transational Research Projects submitted by the ICMR Institutes

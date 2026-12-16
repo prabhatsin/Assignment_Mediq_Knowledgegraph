@@ -1,0 +1,20 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# environment
+.venv/
+__pycache__/
+*.pyc
+
+# source PDFs: ICMR/NCDC documents are all rights reserved; manifest.jsonl has URLs + hashes
+data/pdfs/
+*.pdf
+
+# extraction cache (Gemini responses, rendered page images)
+data/cache/
+
+# local run artefacts
+data/candidates.json
+data/*.log
