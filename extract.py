@@ -242,6 +242,39 @@ def number_guard(st: dict, page_text: str | None) -> dict:
 _client = None
 _lock = threading.Lock()
 STOP = threading.Event()   # set on a billing/auth error so queued pages are not sent
+# Mean cost per request measured in the pilot (USD). Used to reserve budget before a
+# call; the reservation is replaced by the real cost from usage_metadata afterwards.
+EST_COST = {"STW": 0.061, "guideline": 0.018}
+
+
+class Budget:
+    """Thread-safe spend ledger. reserve() refuses a request that could push actual
+    spend plus in-flight reservations over the limit."""
+
+    def __init__(self, limit: float | None):
+        self.limit, self.spent, self.reserved = limit, 0.0, 0.0
+        self.lock = threading.Lock()
+        self.exhausted = False
+
+    def reserve(self, est: float) -> bool:
+        with self.lock:
+            if self.limit is not None and self.spent + self.reserved + est > self.limit:
+                self.exhausted = True
+                return False
+            self.reserved += est
+            return True
+
+    def settle(self, est: float, actual: float) -> None:
+        with self.lock:
+            self.reserved -= est
+            self.spent += actual
+
+
+BUDGET = Budget(None)
+
+
+class BudgetExhausted(RuntimeError):
+    pass
 
 
 def client():
@@ -317,12 +350,24 @@ def cache_key(doc: dict, page_no: int, mode: str, pass_no: int) -> str:
     return hashlib.sha256(raw.encode()).hexdigest()
 
 
+def cache_path(doc: dict, page_no: int, mode: str, pass_no: int) -> Path:
+    return CACHE / f"{cache_key(doc, page_no, mode, pass_no)}.json"
+
+
 def extract_pass(doc, page_no, image, text, mode, pass_no, hi_res) -> tuple[dict, dict, bool]:
-    path = CACHE / f"{cache_key(doc, page_no, mode, pass_no)}.json"
+    path = cache_path(doc, page_no, mode, pass_no)
     if path.exists():
         c = json.loads(path.read_text())
         return c["result"], c["usage"], True
-    result, usage = call_gemini(image, user_prompt(doc, page_no, text), hi_res, seed=pass_no)
+    est = EST_COST[doc["type"]]
+    if not BUDGET.reserve(est):
+        raise BudgetExhausted(f"budget ${BUDGET.limit} reached")
+    try:
+        result, usage = call_gemini(image, user_prompt(doc, page_no, text), hi_res, seed=pass_no)
+    except Exception:
+        BUDGET.settle(est, 0.0)
+        raise
+    BUDGET.settle(est, usage["in"] * PRICE_IN / 1e6 + usage["out"] * PRICE_OUT / 1e6)
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps({"doc_id": doc["doc_id"], "page": page_no, "mode": mode,
@@ -332,34 +377,27 @@ def extract_pass(doc, page_no, image, text, mode, pass_no, hi_res) -> tuple[dict
     return result, usage, False
 
 
-def process_page(doc: dict, page: dict, pdf_path: Path) -> dict:
-    if STOP.is_set():
-        raise RuntimeError("skipped: run stopped after a billing/auth error")
-    with pymupdf.open(pdf_path) as pdf:
-        img_path, image = render(pdf, doc, page["page"])
-        raw_text = pdf[page["page"] - 1].get_text()
-    image_only = (not page["has_text"]) or page["text_quality"] < LOW_QUALITY
-    hi_res = doc["type"] == "STW"
-    usage_total, cached_all = Counter(), True
+def page_mode(page: dict) -> str:
+    return "image_only" if (not page["has_text"]) or page["text_quality"] < LOW_QUALITY \
+        else "text+image"
 
-    if not image_only:
-        res, usage, cached = extract_pass(doc, page["page"], image, raw_text, "text+image", 1, hi_res)
-        usage_total.update(usage)
-        cached_all &= cached
+
+def passes_for(page: dict) -> list[tuple[str, int]]:
+    return [("image_only", 1), ("image_only", 2)] if page_mode(page) == "image_only" \
+        else [("text+image", 1)]
+
+
+def postprocess(doc: dict, page: dict, raw_text: str, results: list[dict]) -> dict:
+    """Number guard (or two-pass agreement) and statement ids. Pure: no API calls."""
+    res = json.loads(json.dumps(results[0]))          # never mutate the cached object
+    if page_mode(page) == "text+image":
         for st in res["statements"]:
             g = number_guard(st, raw_text)
             st["number_checks"], st["needs_review"] = g["checks"], bool(g["missing"])
             st["review_reason"] = f"not in text layer: {g['missing']}" if g["missing"] else None
-        passes = 1
     else:
-        a, ua, ca = extract_pass(doc, page["page"], image, None, "image_only", 1, True)
-        b, ub, cb = extract_pass(doc, page["page"], image, None, "image_only", 2, True)
-        usage_total.update(ua)
-        usage_total.update(ub)
-        cached_all &= ca and cb
-        in_b = Counter(q for st in b["statements"] for v in guarded_fields(st)
+        in_b = Counter(q for st in results[1]["statements"] for v in guarded_fields(st)
                        for q, _ in quantities(v))
-        res = a
         for st in res["statements"]:
             qs = [q for v in guarded_fields(st) for q, _ in quantities(v)]
             disagree = [q for q in qs if in_b[q] == 0]
@@ -368,14 +406,49 @@ def process_page(doc: dict, page: dict, pdf_path: Path) -> dict:
             st["needs_review"] = bool(disagree)
             st["review_reason"] = (f"second image pass disagrees on: {disagree}"
                                    if disagree else None)
-        passes = 2
-
     for i, st in enumerate(res["statements"]):
         st["statement_id"] = f"{doc['doc_id']}:p{page['page']}:s{i + 1}"
-    return {"doc_id": doc["doc_id"], "page": page["page"], "mode": "image_only" if image_only
-            else "text+image", "passes": passes, "image": str(img_path.relative_to(ROOT)),
-            "text_quality": page["text_quality"], "usage": dict(usage_total),
-            "cached": cached_all, **res}
+    return res
+
+
+def record(doc: dict, page: dict, res: dict, usage: dict, cached: bool) -> dict:
+    return {"doc_id": doc["doc_id"], "page": page["page"], "mode": page_mode(page),
+            "passes": len(passes_for(page)),
+            "image": f"data/cache/renders/{doc['doc_id']}/p{page['page']:04d}.png",
+            "text_quality": page["text_quality"], "usage": usage, "cached": cached, **res}
+
+
+def process_page(doc: dict, page: dict, pdf_path: Path) -> dict:
+    if STOP.is_set():
+        raise RuntimeError("skipped: run stopped after a billing/auth error")
+    with pymupdf.open(pdf_path) as pdf:
+        _, image = render(pdf, doc, page["page"])
+        raw_text = pdf[page["page"] - 1].get_text()
+    text = raw_text if page_mode(page) == "text+image" else None
+    results, usage_total, cached_all = [], Counter(), True
+    for mode, n in passes_for(page):
+        hi_res = doc["type"] == "STW" or mode == "image_only"
+        r, u, c = extract_pass(doc, page["page"], image, text, mode, n, hi_res)
+        results.append(r)
+        usage_total.update(u)
+        cached_all &= c
+    return record(doc, page, postprocess(doc, page, raw_text, results), dict(usage_total),
+                  cached_all)
+
+
+def cached_page(doc: dict, page: dict) -> dict | None:
+    """The page record from the disk cache alone, or None if any pass is missing."""
+    results, usage = [], Counter()
+    for mode, n in passes_for(page):
+        path = cache_path(doc, page["page"], mode, n)
+        if not path.exists():
+            return None
+        c = json.loads(path.read_text())
+        results.append(c["result"])
+        usage.update(c["usage"])
+    with pymupdf.open(ROOT / doc["file"]) as pdf:
+        raw_text = pdf[page["page"] - 1].get_text()
+    return record(doc, page, postprocess(doc, page, raw_text, results), dict(usage), True)
 
 
 def load_targets(doc_ids: list[str] | None) -> tuple[dict, list[dict]]:
@@ -397,24 +470,38 @@ def main() -> None:
     g.add_argument("--pilot", action="store_true")
     g.add_argument("--all", action="store_true")
     g.add_argument("--docs", nargs="+")
+    ap.add_argument("--type", choices=["STW", "guideline"], help="only this document type")
+    ap.add_argument("--budget", type=float, help="stop before spending more than this (USD)")
+    ap.add_argument("--name", help="output name (default: pilot/all/docs)")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
     ids = PILOT if args.pilot else (None if args.all else args.docs)
     docs, targets = load_targets(ids)
+    if args.type:
+        targets = [t for t in targets if docs[t["doc_id"]]["type"] == args.type]
+    todo = Counter()
+    for t in targets:
+        d = docs[t["doc_id"]]
+        todo[d["type"]] += sum(not cache_path(d, t["page"], m, n).exists()
+                               for m, n in passes_for(t))
+    est = sum(EST_COST[k] * v for k, v in todo.items())
     if ids is not None:
         missing = set(ids) - {t["doc_id"] for t in targets}
         if missing:
             sys.exit(f"no clinical pages for: {sorted(missing)}")
-    n_img = sum((not t["has_text"]) or t["text_quality"] < LOW_QUALITY for t in targets)
+    n_img = sum(page_mode(t) == "image_only" for t in targets)
     print(f"{len(targets)} clinical pages in {len({t['doc_id'] for t in targets})} documents; "
           f"{n_img} image-only (2 passes) -> {len(targets) + n_img} requests "
           f"(model {model_name()}, prompt {PROMPT_VERSION})")
+    print(f"  not yet cached: {sum(todo.values())} requests {dict(todo)}, "
+          f"estimated ${est:.2f}" + (f"; budget ${args.budget:.2f}" if args.budget else ""))
     if args.dry_run:
         return
+    BUDGET.limit = args.budget
 
     OUT.mkdir(parents=True, exist_ok=True)
-    name = "pilot" if args.pilot else ("all" if args.all else "docs")
+    name = args.name or ("pilot" if args.pilot else ("all" if args.all else "docs"))
     results, errors_ = [], []
     t0 = time.time()
     with ThreadPoolExecutor(MAX_WORKERS) as pool:
@@ -424,6 +511,8 @@ def main() -> None:
             t = futs[f]
             try:
                 results.append(f.result())
+            except BudgetExhausted as e:
+                errors_.append({"doc_id": t["doc_id"], "page": t["page"], "error": str(e)})
             except Exception as e:  # noqa: BLE001 - keep going, report at the end
                 errors_.append({"doc_id": t["doc_id"], "page": t["page"],
                                 "error": f"{type(e).__name__}: {e}"[:300]})
@@ -438,6 +527,10 @@ def main() -> None:
     (OUT / f"{name}_errors.json").write_text(json.dumps(errors_, indent=1))
     print(f"wrote {OUT.relative_to(ROOT)}/{name}.jsonl ({len(results)} pages, "
           f"{len(errors_)} errors)")
+    print(f"spent this run: ${BUDGET.spent:.2f}"
+          + (f" of budget ${BUDGET.limit:.2f}" if BUDGET.limit else ""))
+    if BUDGET.exhausted:
+        print("stopped: budget reached; rerun with a higher --budget to continue from the cache")
     if STOP.is_set():
         sys.exit("stopped early on a billing/auth error (see *_errors.json); "
                  "rerun the same command to resume from the cache")

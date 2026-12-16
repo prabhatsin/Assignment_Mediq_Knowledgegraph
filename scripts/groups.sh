@@ -1,0 +1,2 @@
+GB="gl-national-treatment-guidelines-antimicrobial-use-2025 gl-guidelines-for-management-of-type-1-diabetes gl-guidelines-for-management-of-type-2-diabetes gl-index-tb-guidelines"
+GC="gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease gl-icmr-guidelines-on-diagnosis-and-management-of-rickettsial-d gl-2022-guidance-on-diagnosis-management-of-carbapenem-resistan gl-consensus-and-evidence-based-inosa-guidelines-2014 gl-2017-candida-auris-advisory gl-national-guidelines-for-hematopoietic-cell-transplantation-2"

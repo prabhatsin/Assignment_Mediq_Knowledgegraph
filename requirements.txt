@@ -1,5 +1,6 @@
 beautifulsoup4
 google-genai
+neo4j
 pydantic
 pymupdf
 python-dotenv
