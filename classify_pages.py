@@ -32,7 +32,8 @@ CLINICAL_CUES = re.compile(
     r"investigat\w*|surgery|chemotherapy|radiotherapy|antibiotic\w*|infection|"
     r"regimen|follow[- ]up|screening|prognosis|staging|stage)\b", re.I)
 HEAD = {
-    "contents": re.compile(r"^\W*(table of )?contents?\b|^\W*index\b", re.I),
+    # "Index" only as a whole line: "INDEX-TB GUIDELINES" is a running header
+    "contents": re.compile(r"^\W*(table of )?contents?\b|^\W*index\W*$", re.I),
     "references": re.compile(r"^\W*(references|bibliography|suggested reading)\b", re.I),
     "abbreviations": re.compile(r"^\W*(list of )?(abbreviations|acronyms)\b", re.I),
     "front_matter": re.compile(

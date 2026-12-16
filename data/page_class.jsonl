@@ -359,37 +359,6 @@
 {"doc_id": "gl-2017-candida-auris-advisory", "page": 3, "type": "guideline", "label": "clinical", "clinical": true, "why": "11 clinical cues"}
 {"doc_id": "gl-2017-candida-auris-advisory", "page": 4, "type": "guideline", "label": "references", "clinical": false, "why": "citation-dense page"}
 {"doc_id": "gl-2017-candida-auris-advisory", "page": 5, "type": "guideline", "label": "clinical", "clinical": true, "why": "1 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 1, "type": "guideline", "label": "cover", "clinical": false, "why": "early page with no clinical content"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 2, "type": "guideline", "label": "front_matter", "clinical": false, "why": "heading: '2 3 PREFACE Globally, there is a strong perception that stud'"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 3, "type": "guideline", "label": "front_matter", "clinical": false, "why": "heading: '4 5 FOREWORD Biosafety and biosecurity are essential pillars'"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 4, "type": "guideline", "label": "front_matter", "clinical": false, "why": "heading: '6 7 ACKNOWLEDGEMENTS We gratefully acknowledge the inputs fr'"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 5, "type": "guideline", "label": "clinical", "clinical": true, "why": "no usable text layer: read from image"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 6, "type": "guideline", "label": "clinical", "clinical": true, "why": "4 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 7, "type": "guideline", "label": "clinical", "clinical": true, "why": "3 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 8, "type": "guideline", "label": "clinical", "clinical": true, "why": "0 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 9, "type": "guideline", "label": "clinical", "clinical": true, "why": "2 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 10, "type": "guideline", "label": "clinical", "clinical": true, "why": "2 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 11, "type": "guideline", "label": "clinical", "clinical": true, "why": "1 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 12, "type": "guideline", "label": "clinical", "clinical": true, "why": "4 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 13, "type": "guideline", "label": "clinical", "clinical": true, "why": "2 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 14, "type": "guideline", "label": "clinical", "clinical": true, "why": "4 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 15, "type": "guideline", "label": "clinical", "clinical": true, "why": "1 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 16, "type": "guideline", "label": "clinical", "clinical": true, "why": "1 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 17, "type": "guideline", "label": "clinical", "clinical": true, "why": "3 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 18, "type": "guideline", "label": "clinical", "clinical": true, "why": "2 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 19, "type": "guideline", "label": "clinical", "clinical": true, "why": "1 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 20, "type": "guideline", "label": "clinical", "clinical": true, "why": "8 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 21, "type": "guideline", "label": "clinical", "clinical": true, "why": "8 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 22, "type": "guideline", "label": "clinical", "clinical": true, "why": "0 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 23, "type": "guideline", "label": "clinical", "clinical": true, "why": "4 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 24, "type": "guideline", "label": "clinical", "clinical": true, "why": "1 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 25, "type": "guideline", "label": "clinical", "clinical": true, "why": "4 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 26, "type": "guideline", "label": "clinical", "clinical": true, "why": "1 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 27, "type": "guideline", "label": "clinical", "clinical": true, "why": "6 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 28, "type": "guideline", "label": "clinical", "clinical": true, "why": "1 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 29, "type": "guideline", "label": "clinical", "clinical": true, "why": "2 clinical cues"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 30, "type": "guideline", "label": "clinical", "clinical": true, "why": "no usable text layer: read from image"}
-{"doc_id": "gl-acute-myeloid-leukemia", "page": 31, "type": "guideline", "label": "clinical", "clinical": true, "why": "0 clinical cues"}
 {"doc_id": "gl-consensus-document-for-management-of-pediatric-lymphoma", "page": 1, "type": "guideline", "label": "clinical", "clinical": true, "why": "no usable text layer: read from image"}
 {"doc_id": "gl-consensus-document-for-management-of-pediatric-lymphoma", "page": 2, "type": "guideline", "label": "cover", "clinical": false, "why": "early page with no clinical content"}
 {"doc_id": "gl-consensus-document-for-management-of-pediatric-lymphoma", "page": 3, "type": "guideline", "label": "front_matter", "clinical": false, "why": "heading: 'Disclaimer This consensus document represents the current th'"}
@@ -1829,7 +1798,7 @@
 {"doc_id": "gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease", "page": 61, "type": "guideline", "label": "references", "clinical": false, "why": "72 author-initial patterns, 21 years"}
 {"doc_id": "gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease", "page": 62, "type": "guideline", "label": "references", "clinical": false, "why": "58 author-initial patterns, 17 years"}
 {"doc_id": "gl-index-tb-guidelines", "page": 1, "type": "guideline", "label": "cover", "clinical": false, "why": "early page with no clinical content"}
-{"doc_id": "gl-index-tb-guidelines", "page": 2, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
+{"doc_id": "gl-index-tb-guidelines", "page": 2, "type": "guideline", "label": "clinical", "clinical": true, "why": "1 clinical cues"}
 {"doc_id": "gl-index-tb-guidelines", "page": 3, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
 {"doc_id": "gl-index-tb-guidelines", "page": 4, "type": "guideline", "label": "cover", "clinical": false, "why": "title/divider page"}
 {"doc_id": "gl-index-tb-guidelines", "page": 5, "type": "guideline", "label": "blank", "clinical": false, "why": "10 words"}
@@ -1840,128 +1809,128 @@
 {"doc_id": "gl-index-tb-guidelines", "page": 10, "type": "guideline", "label": "blank", "clinical": false, "why": "10 words"}
 {"doc_id": "gl-index-tb-guidelines", "page": 11, "type": "guideline", "label": "blank", "clinical": false, "why": "10 words"}
 {"doc_id": "gl-index-tb-guidelines", "page": 12, "type": "guideline", "label": "blank", "clinical": false, "why": "10 words"}
-{"doc_id": "gl-index-tb-guidelines", "page": 13, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 14, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 15, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 16, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 17, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
+{"doc_id": "gl-index-tb-guidelines", "page": 13, "type": "guideline", "label": "front_matter", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
+{"doc_id": "gl-index-tb-guidelines", "page": 14, "type": "guideline", "label": "clinical", "clinical": true, "why": "5 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 15, "type": "guideline", "label": "front_matter", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
+{"doc_id": "gl-index-tb-guidelines", "page": 16, "type": "guideline", "label": "abbreviations", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
+{"doc_id": "gl-index-tb-guidelines", "page": 17, "type": "guideline", "label": "clinical", "clinical": true, "why": "10 clinical cues"}
 {"doc_id": "gl-index-tb-guidelines", "page": 18, "type": "guideline", "label": "blank", "clinical": false, "why": "10 words"}
-{"doc_id": "gl-index-tb-guidelines", "page": 19, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 20, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 21, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 22, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 23, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 24, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 25, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 26, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 27, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 28, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 29, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 30, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 31, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 32, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 33, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 34, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 35, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 36, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 37, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 38, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 39, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 40, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 41, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 42, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 43, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 44, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 45, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 46, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 47, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 48, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 49, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 50, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 51, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 52, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 53, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 54, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 55, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 56, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 57, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 58, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 59, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 60, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 61, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 62, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 63, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 64, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 65, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 66, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 67, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 68, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 69, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 70, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 71, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 72, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 73, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 74, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 75, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 76, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 77, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 78, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 79, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 80, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 81, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 82, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 83, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 84, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 85, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 86, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 87, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 88, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 89, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 90, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 91, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 92, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 93, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 94, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 95, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 96, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 97, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 98, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 99, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 100, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 101, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 102, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 103, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 104, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 105, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 106, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 107, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 108, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 109, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 110, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 111, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 112, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 113, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 114, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 115, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 116, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 117, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 118, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 119, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 120, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 121, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 122, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 123, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 124, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 125, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 126, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 127, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 128, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 129, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 130, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 131, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 132, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 133, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
-{"doc_id": "gl-index-tb-guidelines", "page": 134, "type": "guideline", "label": "contents", "clinical": false, "why": "heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'"}
+{"doc_id": "gl-index-tb-guidelines", "page": 19, "type": "guideline", "label": "clinical", "clinical": true, "why": "12 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 20, "type": "guideline", "label": "clinical", "clinical": true, "why": "29 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 21, "type": "guideline", "label": "clinical", "clinical": true, "why": "15 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 22, "type": "guideline", "label": "clinical", "clinical": true, "why": "20 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 23, "type": "guideline", "label": "clinical", "clinical": true, "why": "16 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 24, "type": "guideline", "label": "clinical", "clinical": true, "why": "0 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 25, "type": "guideline", "label": "clinical", "clinical": true, "why": "18 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 26, "type": "guideline", "label": "clinical", "clinical": true, "why": "10 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 27, "type": "guideline", "label": "clinical", "clinical": true, "why": "15 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 28, "type": "guideline", "label": "clinical", "clinical": true, "why": "7 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 29, "type": "guideline", "label": "clinical", "clinical": true, "why": "5 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 30, "type": "guideline", "label": "clinical", "clinical": true, "why": "10 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 31, "type": "guideline", "label": "clinical", "clinical": true, "why": "20 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 32, "type": "guideline", "label": "clinical", "clinical": true, "why": "4 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 33, "type": "guideline", "label": "clinical", "clinical": true, "why": "24 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 34, "type": "guideline", "label": "clinical", "clinical": true, "why": "13 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 35, "type": "guideline", "label": "clinical", "clinical": true, "why": "27 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 36, "type": "guideline", "label": "clinical", "clinical": true, "why": "42 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 37, "type": "guideline", "label": "clinical", "clinical": true, "why": "46 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 38, "type": "guideline", "label": "clinical", "clinical": true, "why": "22 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 39, "type": "guideline", "label": "clinical", "clinical": true, "why": "16 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 40, "type": "guideline", "label": "clinical", "clinical": true, "why": "17 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 41, "type": "guideline", "label": "clinical", "clinical": true, "why": "19 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 42, "type": "guideline", "label": "clinical", "clinical": true, "why": "16 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 43, "type": "guideline", "label": "clinical", "clinical": true, "why": "12 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 44, "type": "guideline", "label": "clinical", "clinical": true, "why": "8 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 45, "type": "guideline", "label": "clinical", "clinical": true, "why": "13 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 46, "type": "guideline", "label": "clinical", "clinical": true, "why": "9 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 47, "type": "guideline", "label": "clinical", "clinical": true, "why": "7 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 48, "type": "guideline", "label": "clinical", "clinical": true, "why": "12 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 49, "type": "guideline", "label": "clinical", "clinical": true, "why": "15 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 50, "type": "guideline", "label": "clinical", "clinical": true, "why": "10 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 51, "type": "guideline", "label": "clinical", "clinical": true, "why": "17 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 52, "type": "guideline", "label": "clinical", "clinical": true, "why": "27 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 53, "type": "guideline", "label": "clinical", "clinical": true, "why": "23 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 54, "type": "guideline", "label": "clinical", "clinical": true, "why": "17 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 55, "type": "guideline", "label": "clinical", "clinical": true, "why": "13 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 56, "type": "guideline", "label": "clinical", "clinical": true, "why": "18 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 57, "type": "guideline", "label": "clinical", "clinical": true, "why": "16 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 58, "type": "guideline", "label": "clinical", "clinical": true, "why": "24 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 59, "type": "guideline", "label": "references", "clinical": false, "why": "35 author-initial patterns, 15 years"}
+{"doc_id": "gl-index-tb-guidelines", "page": 60, "type": "guideline", "label": "references", "clinical": false, "why": "27 author-initial patterns, 13 years"}
+{"doc_id": "gl-index-tb-guidelines", "page": 61, "type": "guideline", "label": "clinical", "clinical": true, "why": "0 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 62, "type": "guideline", "label": "clinical", "clinical": true, "why": "13 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 63, "type": "guideline", "label": "clinical", "clinical": true, "why": "17 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 64, "type": "guideline", "label": "clinical", "clinical": true, "why": "20 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 65, "type": "guideline", "label": "clinical", "clinical": true, "why": "22 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 66, "type": "guideline", "label": "clinical", "clinical": true, "why": "11 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 67, "type": "guideline", "label": "clinical", "clinical": true, "why": "11 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 68, "type": "guideline", "label": "clinical", "clinical": true, "why": "19 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 69, "type": "guideline", "label": "clinical", "clinical": true, "why": "11 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 70, "type": "guideline", "label": "clinical", "clinical": true, "why": "20 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 71, "type": "guideline", "label": "clinical", "clinical": true, "why": "31 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 72, "type": "guideline", "label": "clinical", "clinical": true, "why": "20 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 73, "type": "guideline", "label": "clinical", "clinical": true, "why": "18 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 74, "type": "guideline", "label": "clinical", "clinical": true, "why": "19 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 75, "type": "guideline", "label": "clinical", "clinical": true, "why": "3 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 76, "type": "guideline", "label": "clinical", "clinical": true, "why": "8 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 77, "type": "guideline", "label": "clinical", "clinical": true, "why": "23 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 78, "type": "guideline", "label": "clinical", "clinical": true, "why": "20 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 79, "type": "guideline", "label": "clinical", "clinical": true, "why": "15 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 80, "type": "guideline", "label": "clinical", "clinical": true, "why": "37 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 81, "type": "guideline", "label": "clinical", "clinical": true, "why": "15 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 82, "type": "guideline", "label": "clinical", "clinical": true, "why": "14 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 83, "type": "guideline", "label": "clinical", "clinical": true, "why": "15 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 84, "type": "guideline", "label": "clinical", "clinical": true, "why": "13 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 85, "type": "guideline", "label": "clinical", "clinical": true, "why": "17 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 86, "type": "guideline", "label": "clinical", "clinical": true, "why": "26 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 87, "type": "guideline", "label": "clinical", "clinical": true, "why": "12 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 88, "type": "guideline", "label": "clinical", "clinical": true, "why": "14 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 89, "type": "guideline", "label": "clinical", "clinical": true, "why": "11 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 90, "type": "guideline", "label": "clinical", "clinical": true, "why": "41 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 91, "type": "guideline", "label": "clinical", "clinical": true, "why": "18 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 92, "type": "guideline", "label": "clinical", "clinical": true, "why": "19 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 93, "type": "guideline", "label": "clinical", "clinical": true, "why": "10 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 94, "type": "guideline", "label": "clinical", "clinical": true, "why": "27 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 95, "type": "guideline", "label": "clinical", "clinical": true, "why": "13 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 96, "type": "guideline", "label": "clinical", "clinical": true, "why": "21 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 97, "type": "guideline", "label": "clinical", "clinical": true, "why": "9 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 98, "type": "guideline", "label": "clinical", "clinical": true, "why": "23 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 99, "type": "guideline", "label": "clinical", "clinical": true, "why": "18 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 100, "type": "guideline", "label": "clinical", "clinical": true, "why": "23 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 101, "type": "guideline", "label": "clinical", "clinical": true, "why": "33 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 102, "type": "guideline", "label": "clinical", "clinical": true, "why": "21 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 103, "type": "guideline", "label": "clinical", "clinical": true, "why": "14 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 104, "type": "guideline", "label": "clinical", "clinical": true, "why": "16 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 105, "type": "guideline", "label": "clinical", "clinical": true, "why": "12 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 106, "type": "guideline", "label": "clinical", "clinical": true, "why": "12 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 107, "type": "guideline", "label": "clinical", "clinical": true, "why": "11 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 108, "type": "guideline", "label": "clinical", "clinical": true, "why": "10 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 109, "type": "guideline", "label": "clinical", "clinical": true, "why": "24 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 110, "type": "guideline", "label": "clinical", "clinical": true, "why": "19 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 111, "type": "guideline", "label": "clinical", "clinical": true, "why": "11 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 112, "type": "guideline", "label": "clinical", "clinical": true, "why": "14 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 113, "type": "guideline", "label": "clinical", "clinical": true, "why": "31 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 114, "type": "guideline", "label": "clinical", "clinical": true, "why": "24 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 115, "type": "guideline", "label": "clinical", "clinical": true, "why": "10 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 116, "type": "guideline", "label": "clinical", "clinical": true, "why": "11 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 117, "type": "guideline", "label": "clinical", "clinical": true, "why": "12 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 118, "type": "guideline", "label": "clinical", "clinical": true, "why": "17 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 119, "type": "guideline", "label": "committee", "clinical": false, "why": "10 'Dr./Prof.' names, 1 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 120, "type": "guideline", "label": "committee", "clinical": false, "why": "16 'Dr./Prof.' names, 0 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 121, "type": "guideline", "label": "committee", "clinical": false, "why": "16 'Dr./Prof.' names, 0 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 122, "type": "guideline", "label": "committee", "clinical": false, "why": "16 'Dr./Prof.' names, 1 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 123, "type": "guideline", "label": "committee", "clinical": false, "why": "15 'Dr./Prof.' names, 4 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 124, "type": "guideline", "label": "committee", "clinical": false, "why": "19 'Dr./Prof.' names, 2 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 125, "type": "guideline", "label": "committee", "clinical": false, "why": "16 'Dr./Prof.' names, 1 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 126, "type": "guideline", "label": "committee", "clinical": false, "why": "20 'Dr./Prof.' names, 2 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 127, "type": "guideline", "label": "committee", "clinical": false, "why": "18 'Dr./Prof.' names, 0 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 128, "type": "guideline", "label": "committee", "clinical": false, "why": "19 'Dr./Prof.' names, 0 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 129, "type": "guideline", "label": "clinical", "clinical": true, "why": "6 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 130, "type": "guideline", "label": "committee", "clinical": false, "why": "18 'Dr./Prof.' names, 0 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 131, "type": "guideline", "label": "committee", "clinical": false, "why": "16 'Dr./Prof.' names, 1 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 132, "type": "guideline", "label": "committee", "clinical": false, "why": "19 'Dr./Prof.' names, 1 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 133, "type": "guideline", "label": "committee", "clinical": false, "why": "14 'Dr./Prof.' names, 4 clinical cues"}
+{"doc_id": "gl-index-tb-guidelines", "page": 134, "type": "guideline", "label": "clinical", "clinical": true, "why": "9 clinical cues"}
 {"doc_id": "gl-consensus-and-evidence-based-inosa-guidelines-2014", "page": 1, "type": "guideline", "label": "cover", "clinical": false, "why": "early page with no clinical content"}
 {"doc_id": "gl-consensus-and-evidence-based-inosa-guidelines-2014", "page": 3, "type": "guideline", "label": "cover", "clinical": false, "why": "early page with no clinical content"}
 {"doc_id": "gl-consensus-and-evidence-based-inosa-guidelines-2014", "page": 4, "type": "guideline", "label": "clinical", "clinical": true, "why": "0 clinical cues"}

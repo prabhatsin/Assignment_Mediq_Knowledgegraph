@@ -424,6 +424,15 @@ def analyse(docs: list[Doc]) -> list[dict]:
                         len(text) < 60 or bool(FRONT_MATTER.search(text))
                         or "standard treatment work" not in text)})
             d.page_has_text, d.pages_with_text = flags, sum(flags)
+            # A link that serves a different document: none of the title's distinctive
+            # words appear in the first pages (ICMR's "Acute Myeloid Leukemia" row serves
+            # the BSL-3 laboratory guideline).
+            words = {w for w in re.findall(r"[a-z]{5,}", d.title.lower()) if w not in TITLE_STOP}
+            head = " ".join(pdf[i].get_text().lower() for i in range(min(6, pdf.page_count)))
+            if d.type == "guideline" and words and not any(w in head for w in words):
+                first = re.sub(r"\s+", " ", pdf[0].get_text()).strip()[:90]
+                d.content_available, d.status = False, "unavailable"
+                d.error = f"link serves a different document; page 1 reads: {first!r}"
             # e.g. the 2022 antimicrobial link: one page with a QR code to a web app
             first = pdf[0].get_text().lower()
             if d.page_count <= 2 and "qr code" in first and "scan" in first:
@@ -431,6 +440,11 @@ def analyse(docs: list[Doc]) -> list[dict]:
                 d.error = "placeholder PDF (QR code only, no guideline text); dropped from corpus"
     return pages
 
+
+TITLE_STOP = {"guidelines", "guideline", "management", "consensus", "document", "national",
+              "treatment", "diagnosis", "standard", "india", "indian", "council", "medical",
+              "research", "common", "syndromes", "version", "advisory", "evidence", "based",
+              "infectious", "disease", "diseases", "program"}
 
 ROLE_RANK = {"individual": 0, "guideline": 0, "all": 1, "volume": 2}
 IMG_DUP_MAX = 0.03   # distinct STW pages are >= 0.30 apart; re-saved copies are ~0.0
@@ -679,6 +693,9 @@ def main() -> None:
         for p in pages:
             f.write(json.dumps({k: v for k, v in p.items() if not k.startswith("_")}) + "\n")
 
+    # remember post-analysis facts (placeholders, mislinked files) for --analyse reruns
+    CANDIDATES.write_text(json.dumps({"docs": [asdict(d) for d in docs], "skipped": skipped},
+                                     indent=1))
     text = report(docs, pages, stats, skipped)
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text(text + "\n")

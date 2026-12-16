@@ -12,10 +12,6 @@ gl-2018-antimicrobial-stewardship-program-guideline	p60	references	27 author-ini
 gl-2018-antimicrobial-stewardship-program-guideline	p61	references	22 author-initial patterns, 12 years
 gl-2017-hospital-infection-control-guidelines	p3	contents	heading: 'i CONTENTS Page no. i. List of abbreviations'
 gl-2017-candida-auris-advisory	p4	references	citation-dense page
-gl-acute-myeloid-leukemia	p1	cover	early page with no clinical content
-gl-acute-myeloid-leukemia	p2	front_matter	heading: '2 3 PREFACE Globally, there is a strong perception that stud'
-gl-acute-myeloid-leukemia	p3	front_matter	heading: '4 5 FOREWORD Biosafety and biosecurity are essential pillars'
-gl-acute-myeloid-leukemia	p4	front_matter	heading: '6 7 ACKNOWLEDGEMENTS We gratefully acknowledge the inputs fr'
 gl-consensus-document-for-management-of-pediatric-lymphoma	p2	cover	early page with no clinical content
 gl-consensus-document-for-management-of-pediatric-lymphoma	p3	front_matter	heading: 'Disclaimer This consensus document represents the current th'
 gl-consensus-document-for-management-of-pediatric-lymphoma	p4	front_matter	heading: 'Foreword I am glad to write this foreword for consensus docu'
@@ -352,7 +348,6 @@ gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p60	references	6
 gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p61	references	72 author-initial patterns, 21 years
 gl-icmr-guideline-on-diagnosis-and-management-of-celiac-disease	p62	references	58 author-initial patterns, 17 years
 gl-index-tb-guidelines	p1	cover	early page with no clinical content
-gl-index-tb-guidelines	p2	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
 gl-index-tb-guidelines	p3	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
 gl-index-tb-guidelines	p4	cover	title/divider page
 gl-index-tb-guidelines	p5	blank	10 words
@@ -363,128 +358,26 @@ gl-index-tb-guidelines	p9	blank	10 words
 gl-index-tb-guidelines	p10	blank	10 words
 gl-index-tb-guidelines	p11	blank	10 words
 gl-index-tb-guidelines	p12	blank	10 words
-gl-index-tb-guidelines	p13	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p14	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p15	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p16	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p17	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p13	front_matter	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p15	front_matter	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p16	abbreviations	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
 gl-index-tb-guidelines	p18	blank	10 words
-gl-index-tb-guidelines	p19	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p20	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p21	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p22	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p23	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p24	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p25	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p26	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p27	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p28	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p29	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p30	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p31	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p32	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p33	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p34	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p35	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p36	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p37	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p38	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p39	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p40	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p41	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p42	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p43	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p44	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p45	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p46	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p47	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p48	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p49	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p50	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p51	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p52	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p53	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p54	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p55	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p56	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p57	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p58	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p59	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p60	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p61	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p62	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p63	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p64	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p65	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p66	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p67	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p68	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p69	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p70	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p71	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p72	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p73	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p74	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p75	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p76	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p77	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p78	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p79	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p80	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p81	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p82	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p83	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p84	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p85	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p86	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p87	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p88	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p89	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p90	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p91	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p92	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p93	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p94	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p95	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p96	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p97	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p98	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p99	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p100	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p101	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p102	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p103	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p104	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p105	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p106	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p107	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p108	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p109	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p110	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p111	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p112	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p113	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p114	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p115	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p116	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p117	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p118	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p119	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p120	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p121	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p122	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p123	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p124	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p125	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p126	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p127	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p128	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p129	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p130	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p131	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p132	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p133	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
-gl-index-tb-guidelines	p134	contents	heading: 'INDEX-TB GUIDELINES - Guidelines on extra-pulmonary tubercul'
+gl-index-tb-guidelines	p59	references	35 author-initial patterns, 15 years
+gl-index-tb-guidelines	p60	references	27 author-initial patterns, 13 years
+gl-index-tb-guidelines	p119	committee	10 'Dr./Prof.' names, 1 clinical cues
+gl-index-tb-guidelines	p120	committee	16 'Dr./Prof.' names, 0 clinical cues
+gl-index-tb-guidelines	p121	committee	16 'Dr./Prof.' names, 0 clinical cues
+gl-index-tb-guidelines	p122	committee	16 'Dr./Prof.' names, 1 clinical cues
+gl-index-tb-guidelines	p123	committee	15 'Dr./Prof.' names, 4 clinical cues
+gl-index-tb-guidelines	p124	committee	19 'Dr./Prof.' names, 2 clinical cues
+gl-index-tb-guidelines	p125	committee	16 'Dr./Prof.' names, 1 clinical cues
+gl-index-tb-guidelines	p126	committee	20 'Dr./Prof.' names, 2 clinical cues
+gl-index-tb-guidelines	p127	committee	18 'Dr./Prof.' names, 0 clinical cues
+gl-index-tb-guidelines	p128	committee	19 'Dr./Prof.' names, 0 clinical cues
+gl-index-tb-guidelines	p130	committee	18 'Dr./Prof.' names, 0 clinical cues
+gl-index-tb-guidelines	p131	committee	16 'Dr./Prof.' names, 1 clinical cues
+gl-index-tb-guidelines	p132	committee	19 'Dr./Prof.' names, 1 clinical cues
+gl-index-tb-guidelines	p133	committee	14 'Dr./Prof.' names, 4 clinical cues
 gl-consensus-and-evidence-based-inosa-guidelines-2014	p1	cover	early page with no clinical content
 gl-consensus-and-evidence-based-inosa-guidelines-2014	p3	cover	early page with no clinical content
 gl-consensus-and-evidence-based-inosa-guidelines-2014	p6	abbreviations	heading: 'INOSA Guidelines Abbreviations AASM American Academy of Slee'
