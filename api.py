@@ -10,10 +10,11 @@ from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
+import hybrid
 import llm
 import qa
 
-app = FastAPI(title="ICMR Clinical Q&A", version="0.4")
+app = FastAPI(title="ICMR Clinical Q&A", version="3.0")
 
 
 class AskIn(BaseModel):
@@ -71,7 +72,7 @@ def ask(body: AskIn, request: Request) -> dict:
     if daily_quota_left() < 0:
         raise HTTPException(429, f"Daily question limit ({DAILY_LIMIT}) reached; try again tomorrow (UTC).")
     try:
-        r = qa.ask(body.question)
+        r = hybrid.ask(body.question)          # v3: vector-first, graph as second signal
     except llm.SpendLimit as e:
         raise HTTPException(503, str(e)) from e
     r.pop("evidence", None)

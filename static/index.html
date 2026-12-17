@@ -154,12 +154,18 @@ async function ask() {
     const r = await res.json();
     if (!res.ok) throw new Error(r.detail || res.statusText);
     renderAnswer(r);
-    $("guides").innerHTML = (r.guidelines || []).map(g => `
+    const rank = {}; (r.ranked_guidelines || []).forEach(x => rank[x.doc_id] = x);
+    const how = g => { const x = rank[g.doc_id]; if (!x) return "";
+      const parts = [x.vector_rank ? `vector rank ${x.vector_rank}` : "not in vector top 12",
+                     x.graph_rank ? `graph rank ${x.graph_rank}` : "no graph link"];
+      return parts.join(" · ") + (x.adjustments && x.adjustments.length ? ` · adjusted: ${x.adjustments.join(", ")}` : ""); };
+    $("guides").innerHTML = (r.vector_fallback ? '<p class="meta">Answered from the nearest statements across all guidelines (the top guideline\'s own evidence did not answer).</p>' : "") +
+      (r.guidelines || []).map(g => `
       <div class="card"><b><a class="cite" href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.title)}</a></b>
       <span class="tag">${esc(g.type)}</span><span class="tag">${esc(g.year)}</span>
       <span class="tag">${esc(POP[g.population] || g.population)}</span><span class="tag">${esc(g.publisher)}</span>
-      <div class="meta">Matched condition: ${esc(g.matched_condition)} · coverage: ${esc(g.coverage)}</div></div>`).join("")
-      || '<p class="meta">None: no guideline in the graph is about this topic.</p>';
+      <div class="meta">${g.matched_condition ? `Matched condition: ${esc(g.matched_condition)} · ` : ""}${esc(how(g))}</div></div>`).join("")
+      || '<p class="meta">None: the retrieved guideline text does not answer this question.</p>';
     $("cites").innerHTML = (r.citations || []).map(c =>
       `<div><a class="cite" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.document)}, ${esc(c.year)}, page ${esc(c.page)}</a></div>`).join("")
       || '<p class="meta">No citations.</p>';

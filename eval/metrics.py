@@ -48,26 +48,25 @@ def system(question: str) -> dict:
             "timings_ms": r.get("timings_ms"), "latency_s": round(time.time() - t0, 2)}
 
 
+def hybrid_runner(question: str) -> dict:
+    """v3 hybrid: scored on its fused document ranking, as the baseline is on its own."""
+    import hybrid
+    t0 = time.time()
+    r = hybrid.ask(question)
+    return {"abstained": r["abstained"], "answer": r["answer"], "citations": r["citations"],
+            "ranked": [g["doc_id"] for g in r.get("ranked_guidelines", [])],
+            "reason": r.get("reason"), "mode": r.get("mode", "condition"),
+            "timings_ms": r.get("timings_ms"), "latency_s": round(time.time() - t0, 2)}
+
+
 def baseline(question: str) -> dict:
     """Vector-only: nearest statements across all current documents -> same answer step
-    (same prompt, same validation). No graph, no question parsing, no guideline rules."""
+    (same prompt, same validation). No graph, no question parsing, no guideline rules.
+    Shared with the hybrid (hybrid.vector_answer), so both build identical prompts."""
+    import hybrid
     t0 = time.time()
     vec = llm.embed([question], "RETRIEVAL_QUERY")[0]
-    with qa.session() as s:
-        rows = s.run(
-            "CALL db.index.vector.queryNodes('statement_embedding', 12, $v) YIELD node AS s, score "
-            "MATCH (s)-[:ON_PAGE]->(:Page)<-[:HAS_PAGE]-(d:Document {status: 'current'}) "
-            f"RETURN {qa.STMT}, d.title AS dtitle, d.year AS year, d.url AS url, "
-            "d.population AS population, score ORDER BY score DESC", v=vec).data()
-    ranked = list(dict.fromkeys(r["doc"] for r in rows))
-    meta = {r["doc"]: r for r in rows}
-    docs = [{"doc": d, "title": meta[d]["dtitle"], "year": meta[d]["year"],
-             "population": meta[d]["population"], "url": meta[d]["url"]} for d in ranked]
-    ev = [{"eid": f"E{i}", **r, "title": r["dtitle"], "url": f"{r['url']}#page={r['page']}"}
-          for i, r in enumerate(rows, 1)]
-    q = qa.Understanding(is_clinical_question=True, conditions=[], population="unspecified",
-                         intent="general", care_level="unspecified")
-    ans, _, _, _ = qa.answer(question, q, ev, docs[:3])
+    ans, ev, ranked = hybrid.vector_answer(question, vec)
     out = {"abstained": ans is None, "ranked": ranked[:3], "citations": [],
            "answer": qa.NOT_COVERED, "mode": "condition"}
     if ans is not None:

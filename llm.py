@@ -28,8 +28,8 @@ EMBED_MODEL = os.getenv("EMBED_MODEL", "gemini-embedding-2")
 EMBED_DIM = 768
 # USD per 1M tokens (ai.google.dev pricing, checked 2026-12-16)
 PRICE_IN, PRICE_OUT, PRICE_EMBED = 1.50, 7.50, 0.20
-# Current round's cap (round 3: $0.80). Earlier rounds keep their own ledger files.
-SPEND_LEDGER = os.getenv("SPEND_LEDGER", "phase4-round3")
+# Current round's cap (round 4: $0.80). Earlier rounds keep their own ledger files.
+SPEND_LEDGER = os.getenv("SPEND_LEDGER", "phase4-round4")
 PHASE4_LIMIT = float(os.getenv("SPEND_LIMIT_USD", "0.80"))
 
 
