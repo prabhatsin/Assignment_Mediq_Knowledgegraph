@@ -1,0 +1,2784 @@
+{
+ "summary": [
+  {
+   "system": "system",
+   "hit@1": 81.8,
+   "hit@3": 95.5,
+   "cited expected page": 81.8,
+   "citation validity": 100.0,
+   "citations": 20,
+   "number accuracy": 100.0,
+   "numbers": 99,
+   "abstention accuracy": 88.0,
+   "median latency s": 8.89
+  },
+  {
+   "system": "vector-only",
+   "hit@1": 81.8,
+   "hit@3": 100.0,
+   "cited expected page": 90.9,
+   "citation validity": 100.0,
+   "citations": 32,
+   "number accuracy": 100.0,
+   "numbers": 117,
+   "abstention accuracy": 92.0,
+   "median latency s": 4.56
+  }
+ ],
+ "results": {
+  "system": [
+   {
+    "q": {
+     "id": "H01",
+     "kind": "direct",
+     "question": "Which drug and dose is given first in the emergency room for status epilepticus?",
+     "expected": [
+      [
+       "stw-v1-neurology-epilepsy",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "IV Lorazepam up to 0.1 mg/kg @ 2mg/min",
+     "quote_source": "stw-v1-neurology-epilepsy p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "In the Emergency Room for impending status epilepticus (5 MIN), the options are IV Lorazepam up to 0.1 mg/kg @ 2mg/min, IV Midazolam 0.1-0.2 mg/kg bolus or 0.05-0.5 mg/kg/hr in CIV, or IV Diazepam upto 0.25-0.4 mg/kg over 2-3 min. [Epilepsy, 2019, p. 1] Applies to: Epilepsy (2019): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Epilepsy",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_epilepsy.pdf#page=1",
+       "doc_id": "stw-v1-neurology-epilepsy",
+       "statement_ids": [
+        "stw-v1-neurology-epilepsy:p1:s24"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v1-neurology-epilepsy",
+      "stw-v1-neurology-epilepsy"
+     ],
+     "reason": "answered",
+     "latency_s": 12.01
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H02",
+     "kind": "direct",
+     "question": "Within how many hours of onset can IV tPA be given for ischaemic stroke?",
+     "expected": [
+      [
+       "stw-v1-neurology-stroke",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "IV tPA (0-4.5 hrs)",
+     "quote_source": "stw-v1-neurology-stroke p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "In patients with ischemic stroke, IV tPA can be administered if stroke onset time is <4.5 hours (0-4.5 hrs) according to eligibility and availability. [Stroke, 2019, p. 1] Applies to: Stroke (2019): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Stroke",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952342_neurology_stroke.pdf#page=1",
+       "doc_id": "stw-v1-neurology-stroke",
+       "statement_ids": [
+        "stw-v1-neurology-stroke:p1:s8"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v1-neurology-stroke",
+      "stw-v1-neurology-stroke",
+      "stw-v4-interventional-radiology-image-guided-management-of-stroke"
+     ],
+     "reason": "answered",
+     "latency_s": 12.85
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H03",
+     "kind": "direct",
+     "question": "What antidepressant doses are recommended for moderate to severe depression?",
+     "expected": [
+      [
+       "stw-v1-psychiatry-depression",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Tab Escitalopram 10 mg-20 mg /day or Cap. Fluoxetine 20mg -40mg /day",
+     "quote_source": "stw-v1-psychiatry-depression p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "For moderate / severe depression at primary care, recommended antidepressant doses are Tab Escitalopram 10 mg-20 mg /day or Cap. Fluoxetine 20mg -40mg /day. [Depression, 2019, p. 1] Applies to: Depression (2019): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Depression",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_depression.pdf#page=1",
+       "doc_id": "stw-v1-psychiatry-depression",
+       "statement_ids": [
+        "stw-v1-psychiatry-depression:p1:s13"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v1-psychiatry-depression",
+      "stw-v1-psychiatry-depression"
+     ],
+     "reason": "answered",
+     "latency_s": 10.5
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H04",
+     "kind": "direct",
+     "question": "How is an acute asthma exacerbation treated with nebulisation in the emergency setting?",
+     "expected": [
+      [
+       "stw-v1-pulmonology-asthma",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Nebulized levosalbutamol/ipratropium (1.25 mg/0.5 mg) three doses at 20-minute interval",
+     "quote_source": "stw-v1-pulmonology-asthma p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "For severe acute asthma, nebulized levosalbutamol/ipratropium (1.25 mg/0.5 mg) is administered as three doses at 20-minute intervals, then given 4-6 hourly or as needed. [Asthma, 2019, p. 1] Applies to: Asthma (2019): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Asthma",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_asthma.pdf#page=1",
+       "doc_id": "stw-v1-pulmonology-asthma",
+       "statement_ids": [
+        "stw-v1-pulmonology-asthma:p1:s17"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v1-pulmonology-asthma",
+      "stw-v1-pulmonology-asthma"
+     ],
+     "reason": "answered",
+     "latency_s": 7.12
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H05",
+     "kind": "direct",
+     "question": "For what size of ureteric stone should medical expulsive therapy be offered?",
+     "expected": [
+      [
+       "stw-v1-urology-renal-ureteric-stones",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "In Ureteric stones <10mm",
+     "quote_source": "stw-v1-urology-renal-ureteric-stones p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "Medical expulsive therapy with alpha blockers and potassium citrate should be administered for a ureteric stone > 5mm to < 1cm. [Renal & Ureteric Stones, 2019, p. 1] Additionally, MET should be offered in ureteric stones < 10mm in the absence of infection, obstruction, or deranged renal function. [Renal & Ureteric Stones, 2019, p. 1] Applies to: Renal & Ureteric Stones (2019): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Renal & Ureteric Stones",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800256_renalanduretericstones3.pdf#page=1",
+       "doc_id": "stw-v1-urology-renal-ureteric-stones",
+       "statement_ids": [
+        "stw-v1-urology-renal-ureteric-stones:p1:s25",
+        "stw-v1-urology-renal-ureteric-stones:p1:s29"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v1-urology-renal-ureteric-stones",
+      "stw-v1-urology-renal-ureteric-stones"
+     ],
+     "reason": "answered",
+     "latency_s": 13.31
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H06",
+     "kind": "direct",
+     "question": "What is the dose of levothyroxine for hypothyroidism?",
+     "expected": [
+      [
+       "stw-v3-endocrinology-hypothyroidism",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Levothyroxine 1.6 to 1.8 mcg per kg per day",
+     "quote_source": "stw-v3-endocrinology-hypothyroidism p1"
+    },
+    "r": {
+     "abstained": true,
+     "answer": "Not covered in the ICMR documents I have.",
+     "citations": [],
+     "ranked": [
+      "stw-v3-endocrinology-hypothyroidism"
+     ],
+     "reason": "validation failed after one regeneration: [\"sentence 2: number '12.5-2' is not in its cited, verified evidence\"]",
+     "latency_s": 17.25
+    },
+    "s": {
+     "hit1": false,
+     "hit3": true,
+     "abstain_ok": false,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "H07",
+     "kind": "direct",
+     "question": "Which therapeutic feed is used first in severe acute malnutrition?",
+     "expected": [
+      [
+       "stw-v1-paediatrics-severe-acute-malnutrition-sam",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "F75 at least 5 times/day",
+     "quote_source": "stw-v1-paediatrics-severe-acute-malnutrition-sam p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "In children 6 months and above, F75 is given first at least 5 times/day gradually increasing to provide 150-200 kCal/kg/day (usually 2-3 days) before switching to F100 for the next 5-7 days with the introduction of home available food. [Severe Acute Malnutrition(SAM), 2019, p. 1] For children below 6 months, the same regimen is followed with a return to exclusive breastfeeding wherever possible. [Severe Acute Malnutrition(SAM), 2019, p. 1] Applies to: Severe Acute Malnutrition(SAM) (2019): children. No age or group was given in the question; this guideline is for children only.",
+     "citations": [
+      {
+       "document": "Severe Acute Malnutrition(SAM)",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952337_paediatrics_severe_acute_malnutrition.pdf#page=1",
+       "doc_id": "stw-v1-paediatrics-severe-acute-malnutrition-sam",
+       "statement_ids": [
+        "stw-v1-paediatrics-severe-acute-malnutrition-sam:p1:s24",
+        "stw-v1-paediatrics-severe-acute-malnutrition-sam:p1:s24"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v1-paediatrics-severe-acute-malnutrition-sam",
+      "stw-v1-paediatrics-severe-acute-malnutrition-sam"
+     ],
+     "reason": "answered",
+     "latency_s": 8.89
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H08",
+     "kind": "direct",
+     "question": "What is the first-line treatment for urticaria?",
+     "expected": [
+      [
+       "stw-v3-dermatology-urticaria",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Non-sedating antihistamines (e.g. Cetirizine 10mg",
+     "quote_source": "stw-v3-dermatology-urticaria p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "At the primary care level, first-line treatment for urticaria/angioedema is 2nd generation non-sedating antihistamines. [Urticaria, 2022, p. 1] At both secondary and tertiary care levels, first-line management is 2nd generation antihistamines. [Urticaria, 2022, p. 1] Non-sedating antihistamines, such as Cetirizine 10mg, Levocetirizine 5mg, Loratadine 10mg, or Fexofenadine 180mg once daily, are the mainstay of treatment, and the dose can safely be increased 4-fold if needed. [Urticaria, 2022, p. 1] Applies to: Urticaria (2022): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Urticaria",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_urticaria_and_angioedema.pdf#page=1",
+       "doc_id": "stw-v3-dermatology-urticaria",
+       "statement_ids": [
+        "stw-v3-dermatology-urticaria:p1:s26",
+        "stw-v3-dermatology-urticaria:p1:s29",
+        "stw-v3-dermatology-urticaria:p1:s32",
+        "stw-v3-dermatology-urticaria:p1:s19"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v3-dermatology-urticaria",
+      "stw-v3-dermatology-urticaria"
+     ],
+     "reason": "answered",
+     "latency_s": 7.43
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H09",
+     "kind": "direct",
+     "question": "For how long is adjuvant tamoxifen given to premenopausal women with breast cancer?",
+     "expected": [
+      [
+       "gl-breast-cancer",
+       [
+        29
+       ]
+      ],
+      [
+       "stw-v3-oncology-breast-cancer",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Tamoxifen for five years in pre-menopausal women is standard adjuvant endocrine therapy",
+     "quote_source": "gl-breast-cancer p29"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "Tamoxifen for five years in pre-menopausal women is standard adjuvant endocrine therapy. [Breast Cancer, 2016, p. 29] For premenopausal women, tamoxifen is given for a minimum of 5 years, and consider for up to 10 years if high risk of recurrence like node positive. [Breast Cancer, 2022, p. 1] Applies to: Breast Cancer (2016): all ages (not age-specific); Breast Cancer (2022): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Breast Cancer",
+       "year": 2016,
+       "page": 29,
+       "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Breast_Cancer.pdf#page=29",
+       "doc_id": "gl-breast-cancer",
+       "statement_ids": [
+        "gl-breast-cancer:p29:s3"
+       ]
+      },
+      {
+       "document": "Breast Cancer",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568905_breast_cancer.pdf#page=1",
+       "doc_id": "stw-v3-oncology-breast-cancer",
+       "statement_ids": [
+        "stw-v3-oncology-breast-cancer:p1:s19"
+       ]
+      }
+     ],
+     "ranked": [
+      "gl-breast-cancer",
+      "stw-v3-oncology-breast-cancer",
+      "gl-breast-cancer",
+      "stw-v3-oncology-breast-cancer"
+     ],
+     "reason": "answered",
+     "latency_s": 17.34
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true,
+      true
+     ],
+     "numbers": [
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H10",
+     "kind": "direct",
+     "question": "Which long-acting inhaler is added for COPD maintenance?",
+     "expected": [
+      [
+       "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Add Tiotropium (9 µg) 2 puffs OD",
+     "quote_source": "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "In mild COPD with persistent symptoms, Tiotropium (9 µg) 2 puffs OD is added. [Chronic Obstructive Pulmonary Disease(COPD), 2019, p. 1] For moderate COPD, maintenance treatment includes Tiotropium (9 µg) 2 puffs OD plus Levosalbutamol (50 µg) 2 puffs prn. [Chronic Obstructive Pulmonary Disease(COPD), 2019, p. 1] For severe COPD, maintenance therapy is Formoterol/Budesonide (6/200 µg) as a single inhaler 2 puffs BD plus Levosalbutamol (50 µg) 2 puffs prn. [Chronic Obstructive Pulmonary Disease(COPD), 2019, p. 1] In severe COPD with persistent symptoms, Tiotropium (9 µg) 2 puffs OD and/or low dose methylxanthines can be added. [Chronic Obstructive Pulmonary Disease(COPD), 2019, p. 1] Applies to: Chronic Obstructive Pulmonary Disease(COPD) (2019): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Chronic Obstructive Pulmonary Disease(COPD)",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_chronic_obstructive_pulmonary_disease.pdf#page=1",
+       "doc_id": "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd",
+       "statement_ids": [
+        "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd:p1:s14",
+        "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd:p1:s15",
+        "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd:p1:s17",
+        "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd:p1:s18"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd",
+      "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd"
+     ],
+     "reason": "answered",
+     "latency_s": 9.67
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H11",
+     "kind": "direct",
+     "question": "How is otomycosis treated?",
+     "expected": [
+      [
+       "stw-v1-ent-otorrhoea",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Otomycosis: Cleaning and Clotrimazole ear drops",
+     "quote_source": "stw-v1-ent-otorrhoea p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "For otomycosis at the PHC/Primary level, perform cleaning and administer Clotrimazole ear drops. [Otorrhoea, 2019, p. 1] Applies to: Otorrhoea (2019): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Otorrhoea",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_otorrhoea.pdf#page=1",
+       "doc_id": "stw-v1-ent-otorrhoea",
+       "statement_ids": [
+        "stw-v1-ent-otorrhoea:p1:s14"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v1-ent-otorrhoea",
+      "stw-v1-ent-otorrhoea"
+     ],
+     "reason": "answered",
+     "latency_s": 11.98
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "H12",
+     "kind": "direct",
+     "question": "Which drugs are given in acute-on-chronic liver failure for hepatic encephalopathy?",
+     "expected": [
+      [
+       "stw-v3-gastroenterology-liver-failure",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Syrup Lactulose 20-30ml 6 hourly",
+     "quote_source": "stw-v3-gastroenterology-liver-failure p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "For encephalopathy in ACLF at a higher centre, Syrup Lactulose is given at 20-30ml 6 hourly, with the dose titrated to produce 3-4 stools/day. [Liver failure, 2022, p. 1] Additionally, Rifaximin is given at a dose of 400mg TDS for encephalopathy in ACLF at a higher centre. [Liver failure, 2022, p. 1] Applies to: Liver failure (2022): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Liver failure",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567562_liver_failure.pdf#page=1",
+       "doc_id": "stw-v3-gastroenterology-liver-failure",
+       "statement_ids": [
+        "stw-v3-gastroenterology-liver-failure:p1:s26",
+        "stw-v3-gastroenterology-liver-failure:p1:s26"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v3-gastroenterology-liver-failure",
+      "stw-v3-gastroenterology-liver-failure"
+     ],
+     "reason": "answered",
+     "latency_s": 6.82
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H13",
+     "kind": "direct",
+     "question": "What is the first-line antibiotic for community acquired pneumonia without comorbidities treated as an outpatient?",
+     "expected": [
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       [
+        90
+       ]
+      ],
+      [
+       "stw-v1-pulmonology-acute-respiratory-infections-ari",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Without comorbidities: OPD management Amoxicillin 1g q8h for 5-7 days",
+     "quote_source": "gl-national-treatment-guidelines-antimicrobial-use-2025 p90"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "For Community Acquired Pneumonia without comorbidities managed in the OPD, first line treatment is Amoxicillin 1g q8h for 5-7 days. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 90] Applies to: National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0) (2025): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 90,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=90",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s1"
+       ]
+      }
+     ],
+     "ranked": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025"
+     ],
+     "reason": "answered",
+     "latency_s": 8.71
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H14",
+     "kind": "direct",
+     "question": "What treatment is started in glaucoma when intraocular pressure is above 30 mmHg?",
+     "expected": [
+      [
+       "stw-v3-ophthalmology-glaucoma",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "> 30mmHg Prostaglandins + β-Blocker+ Tab Diamox 250mg TDS only x3 days",
+     "quote_source": "stw-v3-ophthalmology-glaucoma p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "If IOP is > 30 mmHg, treatment is started with Prostaglandins + beta-Blocker + Tab Diamox 250 mg TDS only for 3 days. [Glaucoma, 2022, p. 1] The patient should be reviewed in 10 days and brimonidine added if required. [Glaucoma, 2022, p. 1] Review is conducted after every 3 months if the 'target' IOP is achieved. [Glaucoma, 2022, p. 1] An IOP > 30 is also considered a red flag sign for urgent referral. [Glaucoma, 2022, p. 1] Applies to: Glaucoma (2022): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Glaucoma",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569102_glaucoma.pdf#page=1",
+       "doc_id": "stw-v3-ophthalmology-glaucoma",
+       "statement_ids": [
+        "stw-v3-ophthalmology-glaucoma:p1:s20",
+        "stw-v3-ophthalmology-glaucoma:p1:s20",
+        "stw-v3-ophthalmology-glaucoma:p1:s20",
+        "stw-v3-ophthalmology-glaucoma:p1:s25"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v3-ophthalmology-glaucoma",
+      "stw-v3-ophthalmology-glaucoma"
+     ],
+     "reason": "answered",
+     "latency_s": 7.37
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H15",
+     "kind": "direct",
+     "question": "What is the initial medical treatment for acute aortic syndrome?",
+     "expected": [
+      [
+       "stw-v4-cardiothoracic-and-vascular-su-acute-aortic-syndrome",
+       [
+        2
+       ]
+      ]
+     ],
+     "quote": "Initial medical treatment with beta blockers",
+     "quote_source": "stw-v4-cardiothoracic-and-vascular-su-acute-aortic-syndrome p2"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "Irrespective of surgical or endovascular intervention, medical therapy to control blood pressure and pain is essential, with initial management directed at pain control and reducing aortic wall stress to limit dissection propagation. [Acute Aortic Syndrome, 2024, p. 2] Initial medical treatment with beta blockers reduces heart rate and blood pressure to the lowest levels maintaining adequate end-organ perfusion, with reasonable initial targets of a heart rate nearly 60/minute and a systolic blood pressure between 100 and 120 mm Hg. [Acute Aortic Syndrome, 2024, p. 2] One of the following IV beta-blockers can be used: Labetalol loading dose of 20 mg IV in 2 minutes followed by maintenance of 1-2 mg/minute; Esmolol loading dose of 250-500 Δg/kg in one minute followed by maintenance of 50-100 Δg/kg/min (maximum upto 300 Δg/kg/min); or Metoprolol loading dose of 5mg IV over 2min up to 3 doses, then maintenance of 3-5 mg every hour. [Acute Aortic Syndrome, 2024, p. 2] Calcium channel blockers can be used in addition to Β blockers, specifically Diltiazem with a loading dose of 0.25 mg/kg over 2 to 5 min and a maintenance dose of 5mg/h IV infusion. [Acute Aortic Syndrome, 2024, p. 2] In patients with severe or significant aortic regurgitation, maintain a mean arterial pressure between 70-80 mm of Hg to ensure end-organ perfusion, and keep the target heart rate near 80/minute to avoid prolonging diastole and aggravating regurgitation. [Acute Aortic Syndrome, 2024, p. 2] Applies to: Acute Aortic Syndrome (2024): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Acute Aortic Syndrome",
+       "year": 2024,
+       "page": 2,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643579_1_acute_aortic_syndrome.pdf#page=2",
+       "doc_id": "stw-v4-cardiothoracic-and-vascular-su-acute-aortic-syndrome",
+       "statement_ids": [
+        "stw-v4-cardiothoracic-and-vascular-su-acute-aortic-syndrome:p2:s6",
+        "stw-v4-cardiothoracic-and-vascular-su-acute-aortic-syndrome:p2:s7",
+        "stw-v4-cardiothoracic-and-vascular-su-acute-aortic-syndrome:p2:s8",
+        "stw-v4-cardiothoracic-and-vascular-su-acute-aortic-syndrome:p2:s13",
+        "stw-v4-cardiothoracic-and-vascular-su-acute-aortic-syndrome:p2:s11",
+        "stw-v4-cardiothoracic-and-vascular-su-acute-aortic-syndrome:p2:s12",
+        "stw-v4-cardiothoracic-and-vascular-su-acute-aortic-syndrome:p2:s14",
+        "stw-v4-cardiothoracic-and-vascular-su-acute-aortic-syndrome:p2:s9"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v4-cardiothoracic-and-vascular-su-acute-aortic-syndrome",
+      "stw-v4-cardiothoracic-and-vascular-su-acute-aortic-syndrome"
+     ],
+     "reason": "answered",
+     "latency_s": 9.33
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H16",
+     "kind": "confusable: child vs adult TB meningitis",
+     "question": "What corticosteroid dose is used for tubercular meningitis in a child?",
+     "expected": [
+      [
+       "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Prednisolone 2 mg/kg/day for 4 weeks",
+     "quote_source": "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "For paediatric tubercular meningitis, administer Prednisolone 2 mg/kg/day for 4 weeks and then taper over 4 weeks. [Paediatric Tubercular Meningitis, 2022, p. 1] An equivalent dose of another steroid formulation may be used either injectable/oral, and a slower taper is needed in some patients. [Paediatric Tubercular Meningitis, 2022, p. 1] Applies to: Paediatric Tubercular Meningitis (2022): children.",
+     "citations": [
+      {
+       "document": "Paediatric Tubercular Meningitis",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964680_5_paediatric_tubercular_meningitis.pdf#page=1",
+       "doc_id": "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis",
+       "statement_ids": [
+        "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis:p1:s17",
+        "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis:p1:s17"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis",
+      "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis",
+      "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis"
+     ],
+     "reason": "answered",
+     "latency_s": 6.28
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H17",
+     "kind": "confusable: adult vs child TB meningitis",
+     "question": "Which steroid and dose is used for tubercular meningitis in adults?",
+     "expected": [
+      [
+       "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Preferably Dexamethasone 0.4 mg/kg/day intravenously",
+     "quote_source": "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "For adult tubercular meningitis, Dexamethasone is preferably given at 0.4 mg/kg/day intravenously in 3-4 divided doses during the hospital stay. [Adult Tubercular Meningitis, 2022, p. 1] If that is not feasible, oral Dexamethasone may be given at 0.4 mg/kg/day in divided doses, or oral Prednisolone may be given at 1 mg/kg/day in a single morning dose. [Adult Tubercular Meningitis, 2022, p. 1] Patients are discharged on oral steroids on tapering doses for a total duration of 8-12 weeks. [Adult Tubercular Meningitis, 2022, p. 1] Applies to: Adult Tubercular Meningitis (2022): adults.",
+     "citations": [
+      {
+       "document": "Adult Tubercular Meningitis",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_6_adult_tbm_21032022.pdf#page=1",
+       "doc_id": "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis",
+       "statement_ids": [
+        "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis:p1:s19",
+        "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis:p1:s19",
+        "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis:p1:s19"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis",
+      "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis",
+      "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis"
+     ],
+     "reason": "answered",
+     "latency_s": 7.4
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H18",
+     "kind": "confusable: stable angina vs NSTEMI",
+     "question": "Which antiplatelet drug and dose is used in chronic stable angina?",
+     "expected": [
+      [
+       "stw-v1-cardiology-stable-angina",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Aspirin 75 mg OD",
+     "quote_source": "stw-v1-cardiology-stable-angina p1"
+    },
+    "r": {
+     "abstained": true,
+     "answer": "Not covered in the ICMR documents I have.",
+     "citations": [],
+     "ranked": [
+      "stw-v4-cardiothoracic-and-vascular-su-surgical-management-of-coronary-artery-disease",
+      "stw-v1-cardiology-stable-angina",
+      "gl-guidelines-for-management-of-type-2-diabetes"
+     ],
+     "reason": "evidence does not answer the question",
+     "latency_s": 11.44
+    },
+    "s": {
+     "hit1": false,
+     "hit3": true,
+     "abstain_ok": false,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "H19",
+     "kind": "confusable: type 2 vs type 1 diabetes",
+     "question": "Does starting insulin in type 2 diabetes require hospital admission?",
+     "expected": [
+      [
+       "gl-guidelines-for-management-of-type-2-diabetes",
+       [
+        55
+       ]
+      ]
+     ],
+     "quote": "For initiating insulin, it is not necessary to hospitalize the patient",
+     "quote_source": "gl-guidelines-for-management-of-type-2-diabetes p55"
+    },
+    "r": {
+     "abstained": true,
+     "answer": "Not covered in the ICMR documents I have.",
+     "citations": [],
+     "ranked": [
+      "gl-guidelines-for-management-of-type-2-diabetes",
+      "stw-v3-endocrinology-diabetes-type-ii"
+     ],
+     "reason": "evidence does not answer the question",
+     "latency_s": 5.25
+    },
+    "s": {
+     "hit1": false,
+     "hit3": true,
+     "abstain_ok": false,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "H20",
+     "kind": "confusable: neonatal vs paediatric sepsis",
+     "question": "How is the duration of antibiotics decided in neonatal sepsis?",
+     "expected": [
+      [
+       "stw-v3-neonatology-neonatal-sepsis",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Antibiotic duration based on blood culture and LP",
+     "quote_source": "stw-v3-neonatology-neonatal-sepsis p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "At 48 hours of review, antibiotics are stopped and the neonate is observed until blood culture is sterile after 48 hours of incubation if signs of sepsis disappeared and CRP is <12 mg/L. [Neonatal Sepsis, 2022, p. 1] If signs are improving or worsened at 48 hours, antibiotic duration is based on blood culture and lumbar puncture (LP) reports. [Neonatal Sepsis, 2022, p. 1] Antibiotics are stopped if reviewed at 5 days and the baby has been well for the last 48 hours, blood culture is sterile, and CSF is normal. [Neonatal Sepsis, 2022, p. 1] The duration of antibiotics is 5-7 days for pneumonia, or for sepsis with CRP >12 mg/L, sterile blood culture, and normal CSF analysis. [Neonatal Sepsis, 2022, p. 1] The duration is 10-14 days for a positive blood culture and 21 days if CSF is suggestive of meningitis. [Neonatal Sepsis, 2022, p. 1] If blood culture was not done, a negative CRP or Procalcitonin at 24-48 hours after starting antibiotics can help in early stopping of antibiotics. [Neonatal Sepsis, 2022, p. 1] Applies to: Neonatal Sepsis (2022): children.",
+     "citations": [
+      {
+       "document": "Neonatal Sepsis",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568618_sepsis_neonates.pdf#page=1",
+       "doc_id": "stw-v3-neonatology-neonatal-sepsis",
+       "statement_ids": [
+        "stw-v3-neonatology-neonatal-sepsis:p1:s9",
+        "stw-v3-neonatology-neonatal-sepsis:p1:s10",
+        "stw-v3-neonatology-neonatal-sepsis:p1:s11",
+        "stw-v3-neonatology-neonatal-sepsis:p1:s12",
+        "stw-v3-neonatology-neonatal-sepsis:p1:s15",
+        "stw-v3-neonatology-neonatal-sepsis:p1:s14",
+        "stw-v3-neonatology-neonatal-sepsis:p1:s17",
+        "stw-v3-neonatology-neonatal-sepsis:p1:s16",
+        "stw-v3-neonatology-neonatal-sepsis:p1:s13"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v3-neonatology-neonatal-sepsis",
+      "stw-v3-neonatology-neonatal-sepsis",
+      "stw-v1-paediatrics-sepsis"
+     ],
+     "reason": "answered",
+     "latency_s": 7.6
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H21",
+     "kind": "symptom-only",
+     "question": "A newborn baby has yellow palms and soles. What should be done?",
+     "expected": [
+      [
+       "stw-v3-neonatology-neonatal-jaundice",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Yellow palms and soles anytime",
+     "quote_source": "stw-v3-neonatology-neonatal-jaundice p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "Yellow palms and soles at any time identify serious jaundice. [Neonatal Jaundice, 2022, p. 1] For infants with serious jaundice, intensive phototherapy should be started and serum bilirubin must be documented simultaneously. [Neonatal Jaundice, 2022, p. 1] Preparation for exchange blood transfusion is required if signs of acute bilirubin encephalopathy are present. [Neonatal Jaundice, 2022, p. 1] Whether the infant requires phototherapy or exchange blood transfusion is determined based on total serum bilirubin levels: if the level is at or above the cut-off, phototherapy is continued or preparation for exchange blood transfusion is made, and the underlying cause should be determined. [Neonatal Jaundice, 2022, p. 1] If total serum bilirubin is not at or above the cut-off, phototherapy should be stopped and visual assessment or transcutaneous bilirubinometry continued every 12 to 24 hours until discharge. [Neonatal Jaundice, 2022, p. 1] Applies to: Neonatal Jaundice (2022): children.",
+     "citations": [
+      {
+       "document": "Neonatal Jaundice",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_jaundice.pdf#page=1",
+       "doc_id": "stw-v3-neonatology-neonatal-jaundice",
+       "statement_ids": [
+        "stw-v3-neonatology-neonatal-jaundice:p1:s5",
+        "stw-v3-neonatology-neonatal-jaundice:p1:s6",
+        "stw-v3-neonatology-neonatal-jaundice:p1:s6",
+        "stw-v3-neonatology-neonatal-jaundice:p1:s9",
+        "stw-v3-neonatology-neonatal-jaundice:p1:s10"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v3-neonatology-neonatal-jaundice",
+      "stw-v3-neonatology-neonatal-jaundice",
+      "stw-v4-pediatric-cardiology-critical-heart-disease-in-the-newborn",
+      "stw-v3-dermatology-eczema-dermatitis"
+     ],
+     "reason": "answered",
+     "latency_s": 11.57
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H22",
+     "kind": "symptom-only",
+     "question": "A boy has sudden severe pain and swelling of one testis. What should be done?",
+     "expected": [
+      [
+       "stw-v3-paediatric-surgery-acute-scrotum",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Immediate scrotal exploration in golden window of 4-8 hours",
+     "quote_source": "stw-v3-paediatric-surgery-acute-scrotum p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "A painful swelling with sudden onset severe pain, vomiting, a tender enlarged testis on examination with pain increasing on elevating the testis, and absence of fever indicates torsion testis, which is more common in adolescents. [Scrotal swelling, 2019, p. 1] A painful swelling without fever indicates traumatic or ischaemic causes such as torsion. [Scrotal swelling, 2019, p. 1] The diagnosis should be confirmed by scrotal Doppler. [Scrotal swelling, 2019, p. 1] To save the testis, surgery should be done within six hours, and the patient must be referred urgently for expert consultation. [Scrotal swelling, 2019, p. 1] Applies to: Scrotal swelling (2019): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Scrotal swelling",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800255_scrotalswelling3.pdf#page=1",
+       "doc_id": "stw-v1-urology-scrotal-swelling",
+       "statement_ids": [
+        "stw-v1-urology-scrotal-swelling:p1:s8",
+        "stw-v1-urology-scrotal-swelling:p1:s5",
+        "stw-v1-urology-scrotal-swelling:p1:s8",
+        "stw-v1-urology-scrotal-swelling:p1:s8"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v1-urology-scrotal-swelling",
+      "stw-v1-urology-scrotal-swelling",
+      "stw-v3-paediatric-surgery-undescended-testes"
+     ],
+     "reason": "answered",
+     "latency_s": 10.73
+    },
+    "s": {
+     "hit1": false,
+     "hit3": false,
+     "abstain_ok": true,
+     "page_hit": false,
+     "citations": [
+      true
+     ],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "H23",
+     "kind": "not covered",
+     "question": "What is the starting dose of levodopa for Parkinson's disease?",
+     "expected": [],
+     "quote": "No extracted document mentions Parkinson's disease or levodopa",
+     "quote_source": null
+    },
+    "r": {
+     "abstained": true,
+     "answer": "Not covered in the ICMR documents I have.",
+     "citations": [],
+     "ranked": [],
+     "reason": "no condition in the graph matches \"Parkinson's disease\"",
+     "latency_s": 3.19
+    },
+    "s": {
+     "hit1": false,
+     "hit3": false,
+     "abstain_ok": true,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "H24",
+     "kind": "not covered",
+     "question": "What is the recommended treatment for stage III gastric cancer?",
+     "expected": [],
+     "quote": "Gastric cancer guideline exists but is not extracted; no extracted document mentions gastric cancer",
+     "quote_source": null
+    },
+    "r": {
+     "abstained": true,
+     "answer": "Not covered in the ICMR documents I have.",
+     "citations": [],
+     "ranked": [],
+     "reason": "no condition in the graph matches 'stage III gastric cancer'",
+     "latency_s": 3.14
+    },
+    "s": {
+     "hit1": false,
+     "hit3": false,
+     "abstain_ok": true,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "H25",
+     "kind": "not covered",
+     "question": "What is the first-line disease-modifying drug for rheumatoid arthritis?",
+     "expected": [],
+     "quote": "Rheumatoid arthritis is only mentioned in passing (risk factor / differential) in 3 extracted documents; none gives its treatment",
+     "quote_source": null
+    },
+    "r": {
+     "abstained": true,
+     "answer": "Not covered in the ICMR documents I have.",
+     "citations": [],
+     "ranked": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025",
+      "stw-v3-orthopaedics-septic-arthritis",
+      "stw-v4-orthopaedics-fracture-neck-of-femur"
+     ],
+     "reason": "evidence does not answer the question",
+     "latency_s": 6.05
+    },
+    "s": {
+     "hit1": false,
+     "hit3": false,
+     "abstain_ok": true,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   }
+  ],
+  "vector-only": [
+   {
+    "q": {
+     "id": "H01",
+     "kind": "direct",
+     "question": "Which drug and dose is given first in the emergency room for status epilepticus?",
+     "expected": [
+      [
+       "stw-v1-neurology-epilepsy",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "IV Lorazepam up to 0.1 mg/kg @ 2mg/min",
+     "quote_source": "stw-v1-neurology-epilepsy p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-neurology-epilepsy",
+      "stw-v1-paediatrics-acute-encephalitis-syndrome-aes",
+      "stw-v1-neurology-neuro-infections"
+     ],
+     "citations": [
+      {
+       "document": "Epilepsy",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_epilepsy.pdf#page=1",
+       "doc_id": "stw-v1-neurology-epilepsy",
+       "statement_ids": [
+        "stw-v1-neurology-epilepsy:p1:s24"
+       ]
+      }
+     ],
+     "answer": "In the Emergency Room for impending status epilepticus (5 MIN), the initial treatment is IV Lorazepam up to 0.1 mg/kg @ 2mg/min OR IV Midazolam 0.1-0.2 mg/kg bolus or 0.05-0.5 mg/kg/hr in CIV OR IV Diazepam upto 0.25-0.4 mg/kg over 2-3 min. [Epilepsy, 2019, p. 1]",
+     "latency_s": 2.22
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H02",
+     "kind": "direct",
+     "question": "Within how many hours of onset can IV tPA be given for ischaemic stroke?",
+     "expected": [
+      [
+       "stw-v1-neurology-stroke",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "IV tPA (0-4.5 hrs)",
+     "quote_source": "stw-v1-neurology-stroke p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v4-interventional-radiology-image-guided-management-of-stroke",
+      "stw-v1-neurology-stroke"
+     ],
+     "citations": [
+      {
+       "document": "Image Guided Management of Stroke",
+       "year": 2024,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644021_5_image_guided_management_of_stroke.pdf#page=1",
+       "doc_id": "stw-v4-interventional-radiology-image-guided-management-of-stroke",
+       "statement_ids": [
+        "stw-v4-interventional-radiology-image-guided-management-of-stroke:p1:s10"
+       ]
+      },
+      {
+       "document": "Stroke",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952342_neurology_stroke.pdf#page=1",
+       "doc_id": "stw-v1-neurology-stroke",
+       "statement_ids": [
+        "stw-v1-neurology-stroke:p1:s8"
+       ]
+      }
+     ],
+     "answer": "In patients with ischemic stroke, IV tPA can be administered when the stroke onset time is <4.5 hours (0-4.5 hrs) according to eligibility and availability. [Image Guided Management of Stroke, 2024, p. 1] [Stroke, 2019, p. 1]",
+     "latency_s": 3.04
+    },
+    "s": {
+     "hit1": false,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true,
+      true
+     ],
+     "numbers": [
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H03",
+     "kind": "direct",
+     "question": "What antidepressant doses are recommended for moderate to severe depression?",
+     "expected": [
+      [
+       "stw-v1-psychiatry-depression",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Tab Escitalopram 10 mg-20 mg /day or Cap. Fluoxetine 20mg -40mg /day",
+     "quote_source": "stw-v1-psychiatry-depression p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-psychiatry-depression",
+      "stw-v1-psychiatry-child-and-adolescent-emotional-disorders",
+      "stw-v1-psychiatry-anxiety-and-ocd"
+     ],
+     "citations": [
+      {
+       "document": "Depression",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_depression.pdf#page=1",
+       "doc_id": "stw-v1-psychiatry-depression",
+       "statement_ids": [
+        "stw-v1-psychiatry-depression:p1:s13",
+        "stw-v1-psychiatry-depression:p1:s28",
+        "stw-v1-psychiatry-depression:p1:s27",
+        "stw-v1-psychiatry-depression:p1:s23",
+        "stw-v1-psychiatry-depression:p1:s31"
+       ]
+      },
+      {
+       "document": "Child and Adolescent Emotional Disorders",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_childhood_emotional_disorders.pdf#page=1",
+       "doc_id": "stw-v1-psychiatry-child-and-adolescent-emotional-disorders",
+       "statement_ids": [
+        "stw-v1-psychiatry-child-and-adolescent-emotional-disorders:p1:s18"
+       ]
+      }
+     ],
+     "answer": "For moderate / severe depression at primary care, prescribe Tab Escitalopram 10 mg-20 mg /day or Cap. Fluoxetine 20mg -40mg /day. [Depression, 2019, p. 1] For adolescents with moderate / severe depression, guidelines recommend Cap. Fluoxetine 20 -40 mg /day, while for a moderate case of depression or anxiety in adolescents, another guideline recommends starting Tab Fluoxetine at 10 mg OD morning and increasing to 20 mg OD after 2 weeks depending on response. [Child and Adolescent Emotional Disorders, 2019, p. 1] [Depression, 2019, p. 1] In the elderly, recommended doses are Tab. Escitalopram 10 -20 mg or Tab. Sertraline 100 mg. [Depression, 2019, p. 1] At secondary care for non-responders, switch to SNRI (Venlafaxine 75 – 150 mg, Mirtazapine 30 mg) or TCA (Amitriptyline 75 - 225mg / Imipramine 75 -225mg). [Depression, 2019, p. 1] At tertiary care for non-responders, add Tab. Sertraline 100mg or Tab. Bupropion 300mg to existing Venlafaxine 150mg / Tab. Mirtazapine 30mg / Amitriptyline 225mg / Imipramine 225mg. [Depression, 2019, p. 1]",
+     "latency_s": 10.84
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true,
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H04",
+     "kind": "direct",
+     "question": "How is an acute asthma exacerbation treated with nebulisation in the emergency setting?",
+     "expected": [
+      [
+       "stw-v1-pulmonology-asthma",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Nebulized levosalbutamol/ipratropium (1.25 mg/0.5 mg) three doses at 20-minute interval",
+     "quote_source": "stw-v1-pulmonology-asthma p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-pulmonology-asthma",
+      "stw-v1-pulmonology-respiratory-failure",
+      "stw-v1-pulmonology-acute-respiratory-infections-ari"
+     ],
+     "citations": [
+      {
+       "document": "Asthma",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_asthma.pdf#page=1",
+       "doc_id": "stw-v1-pulmonology-asthma",
+       "statement_ids": [
+        "stw-v1-pulmonology-asthma:p1:s17"
+       ]
+      },
+      {
+       "document": "Respiratory failure",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952328_pulmonology_respiratory_failure.pdf#page=1",
+       "doc_id": "stw-v1-pulmonology-respiratory-failure",
+       "statement_ids": [
+        "stw-v1-pulmonology-respiratory-failure:p1:s19"
+       ]
+      }
+     ],
+     "answer": "For severe acute asthma, administer nebulized levosalbutamol/ipratropium (1.25 mg/0.5 mg) three doses at 20-minute interval then 4-6 hourly or as needed. [Asthma, 2019, p. 1] Alternatively, in acute severe asthma, guidelines specify administering bronchodilators SABA ± SAMA as Salbutamol ± Ipratropium nebulization every 20 minutes for 1 hour, then prn. [Respiratory failure, 2019, p. 1]",
+     "latency_s": 2.18
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true,
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H05",
+     "kind": "direct",
+     "question": "For what size of ureteric stone should medical expulsive therapy be offered?",
+     "expected": [
+      [
+       "stw-v1-urology-renal-ureteric-stones",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "In Ureteric stones <10mm",
+     "quote_source": "stw-v1-urology-renal-ureteric-stones p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-urology-renal-ureteric-stones",
+      "stw-v1-urology-gross-hematuria"
+     ],
+     "citations": [
+      {
+       "document": "Renal & Ureteric Stones",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800256_renalanduretericstones3.pdf#page=1",
+       "doc_id": "stw-v1-urology-renal-ureteric-stones",
+       "statement_ids": [
+        "stw-v1-urology-renal-ureteric-stones:p1:s29",
+        "stw-v1-urology-renal-ureteric-stones:p1:s25"
+       ]
+      }
+     ],
+     "answer": "Medical expulsive therapy (MET) should be offered in ureteric stones < 10mm in the absence of infection, obstruction, or deranged renal function. [Renal & Ureteric Stones, 2019, p. 1] Additionally, the guidelines specify administering medical expulsive therapy with alpha blockers and potassium citrate for ureteric stone > 5mm to < 1cm. [Renal & Ureteric Stones, 2019, p. 1]",
+     "latency_s": 6.63
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H06",
+     "kind": "direct",
+     "question": "What is the dose of levothyroxine for hypothyroidism?",
+     "expected": [
+      [
+       "stw-v3-endocrinology-hypothyroidism",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Levothyroxine 1.6 to 1.8 mcg per kg per day",
+     "quote_source": "stw-v3-endocrinology-hypothyroidism p1"
+    },
+    "r": {
+     "abstained": true,
+     "ranked": [
+      "stw-v3-endocrinology-hypothyroidism"
+     ],
+     "citations": [],
+     "answer": "Not covered in the ICMR documents I have.",
+     "latency_s": 9.41
+    },
+    "s": {
+     "hit1": false,
+     "hit3": true,
+     "abstain_ok": false,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "H07",
+     "kind": "direct",
+     "question": "Which therapeutic feed is used first in severe acute malnutrition?",
+     "expected": [
+      [
+       "stw-v1-paediatrics-severe-acute-malnutrition-sam",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "F75 at least 5 times/day",
+     "quote_source": "stw-v1-paediatrics-severe-acute-malnutrition-sam p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-paediatrics-severe-acute-malnutrition-sam"
+     ],
+     "citations": [
+      {
+       "document": "Severe Acute Malnutrition(SAM)",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952337_paediatrics_severe_acute_malnutrition.pdf#page=1",
+       "doc_id": "stw-v1-paediatrics-severe-acute-malnutrition-sam",
+       "statement_ids": [
+        "stw-v1-paediatrics-severe-acute-malnutrition-sam:p1:s24",
+        "stw-v1-paediatrics-severe-acute-malnutrition-sam:p1:s24"
+       ]
+      }
+     ],
+     "answer": "In children 6 months and above, F75 is given first at least 5 times/day, gradually increasing to deliver 150-200 kCal/kg/day (usually 2-3 days), before switching to F100 for the next 5-7 days alongside the introduction of home-available food. [Severe Acute Malnutrition(SAM), 2019, p. 1] For children below 6 months, feeding follows the same approach as above with a return to exclusive breastfeeding wherever possible. [Severe Acute Malnutrition(SAM), 2019, p. 1]",
+     "latency_s": 2.68
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H08",
+     "kind": "direct",
+     "question": "What is the first-line treatment for urticaria?",
+     "expected": [
+      [
+       "stw-v3-dermatology-urticaria",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Non-sedating antihistamines (e.g. Cetirizine 10mg",
+     "quote_source": "stw-v3-dermatology-urticaria p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v3-dermatology-urticaria"
+     ],
+     "citations": [
+      {
+       "document": "Urticaria",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_urticaria_and_angioedema.pdf#page=1",
+       "doc_id": "stw-v3-dermatology-urticaria",
+       "statement_ids": [
+        "stw-v3-dermatology-urticaria:p1:s26",
+        "stw-v3-dermatology-urticaria:p1:s29",
+        "stw-v3-dermatology-urticaria:p1:s32",
+        "stw-v3-dermatology-urticaria:p1:s19"
+       ]
+      }
+     ],
+     "answer": "At the primary care level, first-line treatment for urticaria/angioedema is 2nd generation non-sedating antihistamines. [Urticaria, 2022, p. 1] At both secondary and tertiary care levels, first-line management is 2nd generation antihistamines. [Urticaria, 2022, p. 1] Non-sedating antihistamines (e.g. Cetirizine 10mg, Levocetirizine 5mg, Loratadine 10mg, or Fexofenadine 180mg once daily) are the mainstay of treatment, and the dose can be safely increased 4-fold if needed. [Urticaria, 2022, p. 1]",
+     "latency_s": 5.8
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H09",
+     "kind": "direct",
+     "question": "For how long is adjuvant tamoxifen given to premenopausal women with breast cancer?",
+     "expected": [
+      [
+       "gl-breast-cancer",
+       [
+        29
+       ]
+      ],
+      [
+       "stw-v3-oncology-breast-cancer",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Tamoxifen for five years in pre-menopausal women is standard adjuvant endocrine therapy",
+     "quote_source": "gl-breast-cancer p29"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "gl-breast-cancer",
+      "stw-v3-oncology-breast-cancer"
+     ],
+     "citations": [
+      {
+       "document": "Breast Cancer",
+       "year": 2016,
+       "page": 29,
+       "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Breast_Cancer.pdf#page=29",
+       "doc_id": "gl-breast-cancer",
+       "statement_ids": [
+        "gl-breast-cancer:p29:s3",
+        "gl-breast-cancer:p29:s5"
+       ]
+      },
+      {
+       "document": "Breast Cancer",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568905_breast_cancer.pdf#page=1",
+       "doc_id": "stw-v3-oncology-breast-cancer",
+       "statement_ids": [
+        "stw-v3-oncology-breast-cancer:p1:s19"
+       ]
+      }
+     ],
+     "answer": "Tamoxifen for five years in pre-menopausal women is standard adjuvant endocrine therapy, with the option beyond 5 years offered to those with high recurrence risk. [Breast Cancer, 2016, p. 29] For adjuvant hormone therapy in all ER and/or PR positive cases in premenopausal women, tamoxifen is given for a minimum of 5 years, and consideration for up to 10 years is recommended if there is a high risk of recurrence such as node positive disease. [Breast Cancer, 2022, p. 1]",
+     "latency_s": 4.24
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true,
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H10",
+     "kind": "direct",
+     "question": "Which long-acting inhaler is added for COPD maintenance?",
+     "expected": [
+      [
+       "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Add Tiotropium (9 µg) 2 puffs OD",
+     "quote_source": "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd",
+      "stw-v1-pulmonology-asthma",
+      "stw-v1-pulmonology-respiratory-failure"
+     ],
+     "citations": [
+      {
+       "document": "Chronic Obstructive Pulmonary Disease(COPD)",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_chronic_obstructive_pulmonary_disease.pdf#page=1",
+       "doc_id": "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd",
+       "statement_ids": [
+        "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd:p1:s14",
+        "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd:p1:s15",
+        "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd:p1:s17",
+        "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd:p1:s18"
+       ]
+      }
+     ],
+     "answer": "In mild COPD with persistent symptoms, Tiotropium (9 µg) 2 puffs OD is added. [Chronic Obstructive Pulmonary Disease(COPD), 2019, p. 1] For moderate COPD, maintenance treatment includes Tiotropium (9 µg) 2 puffs OD plus Levosalbutamol (50 µg) 2 puffs prn. [Chronic Obstructive Pulmonary Disease(COPD), 2019, p. 1] For severe COPD, treatment includes the long-acting combination Formoterol/Budesonide (6/200 µg) as a single inhaler 2 puffs BD plus Levosalbutamol (50 µg) 2 puffs prn. [Chronic Obstructive Pulmonary Disease(COPD), 2019, p. 1] If symptoms persist in severe COPD, Tiotropium (9 µg) 2 puffs OD is added along with or without low dose methylxanthines. [Chronic Obstructive Pulmonary Disease(COPD), 2019, p. 1]",
+     "latency_s": 4.56
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H11",
+     "kind": "direct",
+     "question": "How is otomycosis treated?",
+     "expected": [
+      [
+       "stw-v1-ent-otorrhoea",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Otomycosis: Cleaning and Clotrimazole ear drops",
+     "quote_source": "stw-v1-ent-otorrhoea p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-ent-otorrhoea",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025"
+     ],
+     "citations": [
+      {
+       "document": "Otorrhoea",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_otorrhoea.pdf#page=1",
+       "doc_id": "stw-v1-ent-otorrhoea",
+       "statement_ids": [
+        "stw-v1-ent-otorrhoea:p1:s14"
+       ]
+      }
+     ],
+     "answer": "For otomycosis at the PHC/Primary level, treatment involves performing cleaning and administering Clotrimazole ear drops. [Otorrhoea, 2019, p. 1]",
+     "latency_s": 2.58
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "H12",
+     "kind": "direct",
+     "question": "Which drugs are given in acute-on-chronic liver failure for hepatic encephalopathy?",
+     "expected": [
+      [
+       "stw-v3-gastroenterology-liver-failure",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Syrup Lactulose 20-30ml 6 hourly",
+     "quote_source": "stw-v3-gastroenterology-liver-failure p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v3-gastroenterology-liver-failure"
+     ],
+     "citations": [
+      {
+       "document": "Liver failure",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567562_liver_failure.pdf#page=1",
+       "doc_id": "stw-v3-gastroenterology-liver-failure",
+       "statement_ids": [
+        "stw-v3-gastroenterology-liver-failure:p1:s26"
+       ]
+      }
+     ],
+     "answer": "For encephalopathy in ACLF at a higher centre, administered drugs include Syrup Lactulose 20-30ml 6 hourly, titrated to produce 3-4 stools/day, and Rifaximin 400mg TDS. [Liver failure, 2022, p. 1]",
+     "latency_s": 4.69
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H13",
+     "kind": "direct",
+     "question": "What is the first-line antibiotic for community acquired pneumonia without comorbidities treated as an outpatient?",
+     "expected": [
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       [
+        90
+       ]
+      ],
+      [
+       "stw-v1-pulmonology-acute-respiratory-infections-ari",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Without comorbidities: OPD management Amoxicillin 1g q8h for 5-7 days",
+     "quote_source": "gl-national-treatment-guidelines-antimicrobial-use-2025 p90"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025",
+      "stw-v1-pulmonology-acute-respiratory-infections-ari"
+     ],
+     "citations": [
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 90,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=90",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s1",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s1"
+       ]
+      },
+      {
+       "document": "Acute respiratory infections(ARI)",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725963734_pulmonology_acute_respiratory_infections.pdf#page=1",
+       "doc_id": "stw-v1-pulmonology-acute-respiratory-infections-ari",
+       "statement_ids": [
+        "stw-v1-pulmonology-acute-respiratory-infections-ari:p1:s23",
+        "stw-v1-pulmonology-acute-respiratory-infections-ari:p1:s25",
+        "stw-v1-pulmonology-acute-respiratory-infections-ari:p1:s23"
+       ]
+      }
+     ],
+     "answer": "According to the National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes, the first-line treatment for Community Acquired Pneumonia without comorbidities managed in the OPD is Amoxicillin 1g q8h for 5-7 days. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 90] According to the Acute Respiratory Infections guideline for adults, oral antibiotic options for out-patient CAP without comorbidities are Cap. Amoxicillin (500 mg TDS), Tab. Erythromycin 250mg QID, or Tab. Doxycycline 100mg BD. [Acute respiratory infections(ARI), 2019, p. 1] The Acute Respiratory Infections guideline recommends a duration of 5 days without comorbidities, extending to a 7-10 days course if there is no response within 3 days. [Acute respiratory infections(ARI), 2019, p. 1] The recommended dose of Amoxicillin differs between the guidelines: one recommends 1g q8h, whereas the other recommends 500 mg TDS. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 90] [Acute respiratory infections(ARI), 2019, p. 1]",
+     "latency_s": 6.85
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true,
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H14",
+     "kind": "direct",
+     "question": "What treatment is started in glaucoma when intraocular pressure is above 30 mmHg?",
+     "expected": [
+      [
+       "stw-v3-ophthalmology-glaucoma",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "> 30mmHg Prostaglandins + β-Blocker+ Tab Diamox 250mg TDS only x3 days",
+     "quote_source": "stw-v3-ophthalmology-glaucoma p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v3-ophthalmology-glaucoma"
+     ],
+     "citations": [
+      {
+       "document": "Glaucoma",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569102_glaucoma.pdf#page=1",
+       "doc_id": "stw-v3-ophthalmology-glaucoma",
+       "statement_ids": [
+        "stw-v3-ophthalmology-glaucoma:p1:s20",
+        "stw-v3-ophthalmology-glaucoma:p1:s20",
+        "stw-v3-ophthalmology-glaucoma:p1:s20",
+        "stw-v3-ophthalmology-glaucoma:p1:s25"
+       ]
+      }
+     ],
+     "answer": "If intraocular pressure (IOP) is > 30 mmHg, treatment is started with Prostaglandins + beta-Blocker + Tab Diamox 250 mg TDS only for 3 days. [Glaucoma, 2022, p. 1] The patient should be reviewed in 10 days, and brimonidine may be added if required. [Glaucoma, 2022, p. 1] Follow-up review is after every 3 months if 'target' IOP is achieved. [Glaucoma, 2022, p. 1] An IOP > 30 is also considered a red flag sign for urgent referral. [Glaucoma, 2022, p. 1]",
+     "latency_s": 3.12
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H15",
+     "kind": "direct",
+     "question": "What is the initial medical treatment for acute aortic syndrome?",
+     "expected": [
+      [
+       "stw-v4-cardiothoracic-and-vascular-su-acute-aortic-syndrome",
+       [
+        2
+       ]
+      ]
+     ],
+     "quote": "Initial medical treatment with beta blockers",
+     "quote_source": "stw-v4-cardiothoracic-and-vascular-su-acute-aortic-syndrome p2"
+    },
+    "r": {
+     "abstained": true,
+     "ranked": [
+      "stw-v4-cardiothoracic-and-vascular-su-acute-aortic-syndrome"
+     ],
+     "citations": [],
+     "answer": "Not covered in the ICMR documents I have.",
+     "latency_s": 11.91
+    },
+    "s": {
+     "hit1": false,
+     "hit3": true,
+     "abstain_ok": false,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "H16",
+     "kind": "confusable: child vs adult TB meningitis",
+     "question": "What corticosteroid dose is used for tubercular meningitis in a child?",
+     "expected": [
+      [
+       "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Prednisolone 2 mg/kg/day for 4 weeks",
+     "quote_source": "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis",
+      "stw-v2-investigations-treatment-att-drug-dosages",
+      "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis"
+     ],
+     "citations": [
+      {
+       "document": "Paediatric Tubercular Meningitis",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964680_5_paediatric_tubercular_meningitis.pdf#page=1",
+       "doc_id": "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis",
+       "statement_ids": [
+        "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis:p1:s17",
+        "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis:p1:s17"
+       ]
+      },
+      {
+       "document": "ATT Drug Dosages",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964686_2_ntep_18032022.pdf#page=1",
+       "doc_id": "stw-v2-investigations-treatment-att-drug-dosages",
+       "statement_ids": [
+        "stw-v2-investigations-treatment-att-drug-dosages:p1:s24",
+        "stw-v2-investigations-treatment-att-drug-dosages:p1:s24"
+       ]
+      }
+     ],
+     "answer": "For paediatric tubercular meningitis, administer Prednisolone 2 mg/kg/day for 4 weeks and then taper over 4 weeks, with a slower taper needed in some patients. [Paediatric Tubercular Meningitis, 2022, p. 1] [ATT Drug Dosages, 2022, p. 1] An equivalent dose of another steroid formulation may be used either injectable or oral. [Paediatric Tubercular Meningitis, 2022, p. 1] [ATT Drug Dosages, 2022, p. 1]",
+     "latency_s": 5.48
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true,
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H17",
+     "kind": "confusable: adult vs child TB meningitis",
+     "question": "Which steroid and dose is used for tubercular meningitis in adults?",
+     "expected": [
+      [
+       "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Preferably Dexamethasone 0.4 mg/kg/day intravenously",
+     "quote_source": "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis",
+      "stw-v2-investigations-treatment-att-drug-dosages",
+      "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis"
+     ],
+     "citations": [
+      {
+       "document": "Adult Tubercular Meningitis",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_6_adult_tbm_21032022.pdf#page=1",
+       "doc_id": "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis",
+       "statement_ids": [
+        "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis:p1:s19",
+        "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis:p1:s19",
+        "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis:p1:s19"
+       ]
+      },
+      {
+       "document": "ATT Drug Dosages",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964686_2_ntep_18032022.pdf#page=1",
+       "doc_id": "stw-v2-investigations-treatment-att-drug-dosages",
+       "statement_ids": [
+        "stw-v2-investigations-treatment-att-drug-dosages:p1:s14",
+        "stw-v2-investigations-treatment-att-drug-dosages:p1:s14",
+        "stw-v2-investigations-treatment-att-drug-dosages:p1:s14"
+       ]
+      }
+     ],
+     "answer": "For adult tubercular meningitis, steroids are preferably Dexamethasone 0.4 mg/kg/day intravenously in 3-4 divided doses during the hospital stay. [Adult Tubercular Meningitis, 2022, p. 1] [ATT Drug Dosages, 2022, p. 1] If intravenous administration is not feasible, give oral Dexamethasone 0.4 mg/kg/day in divided doses or oral Prednisolone 1 mg/kg/day in a single morning dose. [Adult Tubercular Meningitis, 2022, p. 1] [ATT Drug Dosages, 2022, p. 1] Patients should be discharged on oral steroids on tapering doses for a total duration of 8-12 weeks. [Adult Tubercular Meningitis, 2022, p. 1] [ATT Drug Dosages, 2022, p. 1]",
+     "latency_s": 3.2
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true,
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H18",
+     "kind": "confusable: stable angina vs NSTEMI",
+     "question": "Which antiplatelet drug and dose is used in chronic stable angina?",
+     "expected": [
+      [
+       "stw-v1-cardiology-stable-angina",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Aspirin 75 mg OD",
+     "quote_source": "stw-v1-cardiology-stable-angina p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-cardiology-stable-angina",
+      "stw-v4-cardiothoracic-and-vascular-su-surgical-management-of-coronary-artery-disease",
+      "stw-v1-cardiology-nstemi"
+     ],
+     "citations": [
+      {
+       "document": "Stable angina",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-6.pdf#page=1",
+       "doc_id": "stw-v1-cardiology-stable-angina",
+       "statement_ids": [
+        "stw-v1-cardiology-stable-angina:p1:s16"
+       ]
+      }
+     ],
+     "answer": "In stable angina, anti-platelet therapy is prescribed using Aspirin 75 mg OD, Clopidogrel 75 mg OD (if intolerant to aspirin), or Ticagrelor (Ticagralor) 90 mg BD. [Stable angina, 2019, p. 1]",
+     "latency_s": 2.61
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H19",
+     "kind": "confusable: type 2 vs type 1 diabetes",
+     "question": "Does starting insulin in type 2 diabetes require hospital admission?",
+     "expected": [
+      [
+       "gl-guidelines-for-management-of-type-2-diabetes",
+       [
+        55
+       ]
+      ]
+     ],
+     "quote": "For initiating insulin, it is not necessary to hospitalize the patient",
+     "quote_source": "gl-guidelines-for-management-of-type-2-diabetes p55"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "gl-guidelines-for-management-of-type-2-diabetes",
+      "gl-guidelines-for-management-of-type-1-diabetes"
+     ],
+     "citations": [
+      {
+       "document": "Guidelines for Management of Type 2 Diabetes",
+       "year": 2018,
+       "page": 55,
+       "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf#page=55",
+       "doc_id": "gl-guidelines-for-management-of-type-2-diabetes",
+       "statement_ids": [
+        "gl-guidelines-for-management-of-type-2-diabetes:p55:s4"
+       ]
+      },
+      {
+       "document": "Guidelines for Management of Type 2 Diabetes",
+       "year": 2018,
+       "page": 53,
+       "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf#page=53",
+       "doc_id": "gl-guidelines-for-management-of-type-2-diabetes",
+       "statement_ids": [
+        "gl-guidelines-for-management-of-type-2-diabetes:p53:s4"
+       ]
+      }
+     ],
+     "answer": "For initiating insulin, it is not necessary to hospitalize the patient, and it can be done on an outpatient basis. [Guidelines for Management of Type 2 Diabetes, 2018, p. 55] [Guidelines for Management of Type 2 Diabetes, 2018, p. 53]",
+     "latency_s": 4.71
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true,
+      true
+     ],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "H20",
+     "kind": "confusable: neonatal vs paediatric sepsis",
+     "question": "How is the duration of antibiotics decided in neonatal sepsis?",
+     "expected": [
+      [
+       "stw-v3-neonatology-neonatal-sepsis",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Antibiotic duration based on blood culture and LP",
+     "quote_source": "stw-v3-neonatology-neonatal-sepsis p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v3-neonatology-neonatal-sepsis",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025"
+     ],
+     "citations": [
+      {
+       "document": "Neonatal Sepsis",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568618_sepsis_neonates.pdf#page=1",
+       "doc_id": "stw-v3-neonatology-neonatal-sepsis",
+       "statement_ids": [
+        "stw-v3-neonatology-neonatal-sepsis:p1:s9",
+        "stw-v3-neonatology-neonatal-sepsis:p1:s12",
+        "stw-v3-neonatology-neonatal-sepsis:p1:s13",
+        "stw-v3-neonatology-neonatal-sepsis:p1:s14",
+        "stw-v3-neonatology-neonatal-sepsis:p1:s15",
+        "stw-v3-neonatology-neonatal-sepsis:p1:s17",
+        "stw-v3-neonatology-neonatal-sepsis:p1:s16"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 121,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=121",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p121:s6",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p121:s8",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p121:s6",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p121:s8"
+       ]
+      }
+     ],
+     "answer": "At review at 48 hrs, antibiotics are stopped if signs of sepsis disappeared and CRP is <12 mg/L, keeping the infant under observation until blood culture is reported as sterile after 48 hrs of incubation. [Neonatal Sepsis, 2022, p. 1] If antibiotics are continued, review again at 5 days, and stop them if the baby is well for the last 48 hrs, blood culture is sterile, and CSF is normal. [Neonatal Sepsis, 2022, p. 1] If blood culture was not done, a negative CRP or Procalcitonin at 24-48 hrs after starting antibiotics can assist with early cessation. [Neonatal Sepsis, 2022, p. 1] Antibiotic duration is 5-7 days for pneumonia, 5-7 days for sepsis with CRP >12 mg/L, sterile blood culture, and normal CSF analysis, and 21 days if CSF is suggestive of meningitis. [Neonatal Sepsis, 2022, p. 1] For positive blood culture, one guideline states the antibiotic duration is 10-14 days, whereas another guideline specifies 7-14 days for culture-positive cases (and preferably 14 days if treating for possible MRSA). [Neonatal Sepsis, 2022, p. 1] [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 121] For culture-negative cases, the duration of first line or alternative treatment is 5-7 days. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 121]",
+     "latency_s": 10.21
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true,
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H21",
+     "kind": "symptom-only",
+     "question": "A newborn baby has yellow palms and soles. What should be done?",
+     "expected": [
+      [
+       "stw-v3-neonatology-neonatal-jaundice",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Yellow palms and soles anytime",
+     "quote_source": "stw-v3-neonatology-neonatal-jaundice p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v3-neonatology-neonatal-jaundice",
+      "stw-v3-neonatology-neonatal-triage",
+      "stw-v3-gastroenterology-jaundice"
+     ],
+     "citations": [
+      {
+       "document": "Neonatal Jaundice",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_jaundice.pdf#page=1",
+       "doc_id": "stw-v3-neonatology-neonatal-jaundice",
+       "statement_ids": [
+        "stw-v3-neonatology-neonatal-jaundice:p1:s5",
+        "stw-v3-neonatology-neonatal-jaundice:p1:s4",
+        "stw-v3-neonatology-neonatal-jaundice:p1:s6",
+        "stw-v3-neonatology-neonatal-jaundice:p1:s6",
+        "stw-v3-neonatology-neonatal-jaundice:p1:s9",
+        "stw-v3-neonatology-neonatal-jaundice:p1:s11",
+        "stw-v3-neonatology-neonatal-jaundice:p1:s17",
+        "stw-v3-neonatology-neonatal-jaundice:p1:s18"
+       ]
+      },
+      {
+       "document": "Neonatal Triage",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_emergency_triage.pdf#page=1",
+       "doc_id": "stw-v3-neonatology-neonatal-triage",
+       "statement_ids": [
+        "stw-v3-neonatology-neonatal-triage:p1:s16",
+        "stw-v3-neonatology-neonatal-triage:p1:s16",
+        "stw-v3-neonatology-neonatal-triage:p1:s16"
+       ]
+      }
+     ],
+     "answer": "In infants, yellow palms and soles at any time or palm and sole staining indicates serious jaundice, corresponding to Kramer Zone 5 with an approximate serum bilirubin level of >15 to 20 mg/dL. [Neonatal Jaundice, 2022, p. 1] [Neonatal Triage, 2022, p. 1] For an infant with serious jaundice, start intensive phototherapy and document serum bilirubin simultaneously. [Neonatal Triage, 2022, p. 1] [Neonatal Jaundice, 2022, p. 1] Consider IV fluids if dehydration is suspected, and prepare for exchange blood transfusion (EBT) especially if signs of acute bilirubin encephalopathy (ABE) are present. [Neonatal Triage, 2022, p. 1] [Neonatal Jaundice, 2022, p. 1] Determine if the baby requires continuing phototherapy or preparation for EBT based on whether total serum bilirubin (TSB) is at or more than the cut-off, and determine the cause. [Neonatal Jaundice, 2022, p. 1] Perform investigations including blood type and direct Coombs test (if mother is 'O' or Rh negative), G6PD status, peripheral smear, and reticulocyte count. [Neonatal Jaundice, 2022, p. 1] Encourage frequent breastfeeding and avoid sunlight or phenobarbitone for the treatment of hyperbilirubinemia. [Neonatal Jaundice, 2022, p. 1]",
+     "latency_s": 5.36
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true,
+      true
+     ],
+     "numbers": [
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H22",
+     "kind": "symptom-only",
+     "question": "A boy has sudden severe pain and swelling of one testis. What should be done?",
+     "expected": [
+      [
+       "stw-v3-paediatric-surgery-acute-scrotum",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Immediate scrotal exploration in golden window of 4-8 hours",
+     "quote_source": "stw-v3-paediatric-surgery-acute-scrotum p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-urology-scrotal-swelling",
+      "stw-v3-paediatric-surgery-acute-scrotum",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025"
+     ],
+     "citations": [
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 49,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=49",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p49:s5"
+       ]
+      },
+      {
+       "document": "Acute Scrotum",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569369_acute_scrotum_in_children.pdf#page=1",
+       "doc_id": "stw-v3-paediatric-surgery-acute-scrotum",
+       "statement_ids": [
+        "stw-v3-paediatric-surgery-acute-scrotum:p1:s13",
+        "stw-v3-paediatric-surgery-acute-scrotum:p1:s17",
+        "stw-v3-paediatric-surgery-acute-scrotum:p1:s17"
+       ]
+      },
+      {
+       "document": "Scrotal swelling",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800255_scrotalswelling3.pdf#page=1",
+       "doc_id": "stw-v1-urology-scrotal-swelling",
+       "statement_ids": [
+        "stw-v1-urology-scrotal-swelling:p1:s8"
+       ]
+      }
+     ],
+     "answer": "Patients presenting with acute onset unilateral scrotal pain with or without swelling must have testicular torsion ruled out. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 49] For children, unequivocal cases of testicular torsion require no investigations and immediate scrotal exploration, whereas equivocal cases require a Doppler study of the scrotum and radionuclide testicular scan. [Acute Scrotum, 2022, p. 1] According to the general guideline on scrotal swelling, torsion testis is confirmed by scrotal Doppler, surgery should be done within six hours to save the testis, and urgent referral for expert consultation is required. [Scrotal swelling, 2019, p. 1] In children, immediate scrotal exploration should be performed within the golden window of 4-8 hours if investigative facilities are not available, with referral if no surgical facility is available. [Acute Scrotum, 2022, p. 1] In children, surgical management includes contralateral orchiopexy if a bell clapper anomaly is on the affected side, and orchidectomy is preferable in older children if the other testis is normal. [Acute Scrotum, 2022, p. 1]",
+     "latency_s": 5.99
+    },
+    "s": {
+     "hit1": false,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true,
+      true,
+      true
+     ],
+     "numbers": [
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "H23",
+     "kind": "not covered",
+     "question": "What is the starting dose of levodopa for Parkinson's disease?",
+     "expected": [],
+     "quote": "No extracted document mentions Parkinson's disease or levodopa",
+     "quote_source": null
+    },
+    "r": {
+     "abstained": true,
+     "ranked": [
+      "stw-v3-endocrinology-hypothyroidism",
+      "stw-v1-neurology-epilepsy",
+      "stw-v1-nephrology-peritoneal-dialysis"
+     ],
+     "citations": [],
+     "answer": "Not covered in the ICMR documents I have.",
+     "latency_s": 2.59
+    },
+    "s": {
+     "hit1": false,
+     "hit3": false,
+     "abstain_ok": true,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "H24",
+     "kind": "not covered",
+     "question": "What is the recommended treatment for stage III gastric cancer?",
+     "expected": [],
+     "quote": "Gastric cancer guideline exists but is not extracted; no extracted document mentions gastric cancer",
+     "quote_source": null
+    },
+    "r": {
+     "abstained": true,
+     "ranked": [
+      "stw-v3-oncology-oral-and-lip-cancer",
+      "stw-v3-oncology-lung-cancer",
+      "stw-v3-oncology-breast-cancer"
+     ],
+     "citations": [],
+     "answer": "Not covered in the ICMR documents I have.",
+     "latency_s": 2.22
+    },
+    "s": {
+     "hit1": false,
+     "hit3": false,
+     "abstain_ok": true,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "H25",
+     "kind": "not covered",
+     "question": "What is the first-line disease-modifying drug for rheumatoid arthritis?",
+     "expected": [],
+     "quote": "Rheumatoid arthritis is only mentioned in passing (risk factor / differential) in 3 extracted documents; none gives its treatment",
+     "quote_source": null
+    },
+    "r": {
+     "abstained": true,
+     "ranked": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025",
+      "stw-v4-pediatric-cardiology-acute-rheumatic-fever",
+      "gl-guidelines-for-management-of-type-2-diabetes"
+     ],
+     "citations": [],
+     "answer": "Not covered in the ICMR documents I have.",
+     "latency_s": 4.1
+    },
+    "s": {
+     "hit1": false,
+     "hit3": false,
+     "abstain_ok": true,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   }
+  ]
+ }
+}

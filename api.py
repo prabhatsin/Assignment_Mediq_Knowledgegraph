@@ -2,7 +2,12 @@
 
 from __future__ import annotations
 
-from fastapi import FastAPI, HTTPException
+import time
+from collections import defaultdict, deque
+from pathlib import Path
+
+from fastapi import FastAPI, HTTPException, Request
+from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
 import llm
@@ -15,8 +20,30 @@ class AskIn(BaseModel):
     question: str = Field(min_length=3, max_length=500)
 
 
+STATIC = Path(__file__).parent / "static"
+RATE = (10, 60.0)                      # at most 10 questions per minute per client IP
+_hits: dict[str, deque] = defaultdict(deque)
+
+
+def rate_limited(ip: str) -> bool:
+    now, q = time.time(), _hits[ip]
+    while q and now - q[0] > RATE[1]:
+        q.popleft()
+    if len(q) >= RATE[0]:
+        return True
+    q.append(now)
+    return False
+
+
+@app.get("/")
+def index() -> FileResponse:
+    return FileResponse(STATIC / "index.html")
+
+
 @app.post("/ask")
-def ask(body: AskIn) -> dict:
+def ask(body: AskIn, request: Request) -> dict:
+    if rate_limited(request.client.host if request.client else "unknown"):
+        raise HTTPException(429, "Too many questions: limit is 10 per minute.")
     try:
         r = qa.ask(body.question)
     except llm.SpendLimit as e:

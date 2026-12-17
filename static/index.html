@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICMR Clinical Q&amp;A</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --panel: #ffffff; --text: #17202a; --muted: #5d6b7a; --line: #dfe4ea;
+    --accent: #1f5f99; --accent-soft: #e8f1fa; --warn-bg: #fff4dd; --warn-text: #7a4b00;
+    --ok: #1d7a46; --chip: #eef1f4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #12161b; --panel: #1b2128; --text: #e6eaee; --muted: #9aa7b4; --line: #2c343d;
+      --accent: #7fb6ea; --accent-soft: #1d2c3b; --warn-bg: #3a2e12; --warn-text: #f2cf86;
+      --ok: #6fd19a; --chip: #252d36;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 880px; margin: 0 auto; padding: 28px 16px 48px; }
+  header h1 { font-size: 1.45rem; margin: 0 0 4px; }
+  header p { margin: 0; color: var(--muted); font-size: .92rem; }
+  .disclaimer { margin: 14px 0 20px; padding: 10px 14px; border-left: 4px solid var(--accent);
+                background: var(--accent-soft); border-radius: 6px; font-size: .92rem; }
+  form { display: flex; gap: 8px; }
+  textarea { flex: 1; min-height: 52px; resize: vertical; padding: 12px; font: inherit;
+             color: var(--text); background: var(--panel); border: 1px solid var(--line);
+             border-radius: 8px; }
+  button { padding: 0 18px; font: inherit; font-weight: 600; color: #fff; background: var(--accent);
+           border: 0; border-radius: 8px; cursor: pointer; }
+  button:disabled { opacity: .55; cursor: wait; }
+  .examples { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 22px; }
+  .examples button { background: var(--chip); color: var(--text); font-weight: 400;
+                     font-size: .86rem; padding: 6px 10px; border-radius: 999px; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+           padding: 16px 18px; margin-bottom: 14px; }
+  .panel h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em;
+              color: var(--muted); margin: 0 0 8px; }
+  #answer p { margin: 0 0 8px; }
+  .cite { color: var(--accent); text-decoration: none; font-size: .88rem; white-space: nowrap; }
+  .cite:hover { text-decoration: underline; }
+  .warn { display: block; margin: 4px 0 8px; padding: 6px 10px; border-radius: 6px;
+          background: var(--warn-bg); color: var(--warn-text); font-size: .9rem; }
+  .applies { color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line);
+             padding-top: 8px; margin-top: 8px; }
+  .abstain { font-weight: 600; }
+  .card { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin-bottom: 8px; }
+  .card b { display: block; }
+  .meta { color: var(--muted); font-size: .86rem; }
+  .tag { display: inline-block; background: var(--chip); border-radius: 4px; padding: 1px 6px;
+         font-size: .78rem; margin-right: 4px; }
+  ol.path { margin: 0; padding-left: 20px; font-size: .86rem; color: var(--muted); }
+  .footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px;
+            color: var(--muted); font-size: .84rem; margin-top: 18px; }
+  .conf { font-weight: 600; }
+  .hidden { display: none; }
+  @media (max-width: 560px) { form { flex-direction: column; } button[type=submit] { padding: 10px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>ICMR Clinical Q&amp;A</h1>
+    <p>Answers grounded only in ICMR Standard Treatment Workflows and ICMR / NCDC guidelines, with page citations.</p>
+  </header>
+  <div class="disclaimer">For clinicians and education. Based on ICMR documents. Not a substitute for clinical judgement.</div>
+
+  <form id="ask">
+    <textarea id="q" maxlength="500" placeholder="Ask a clinical question, e.g. What dose of aspirin is given in suspected STEMI?" required></textarea>
+    <button type="submit" id="go">Ask</button>
+  </form>
+  <div class="examples" id="examples"></div>
+
+  <section class="panel hidden" id="answer-panel">
+    <h2>Answer <span class="conf" id="conf"></span></h2>
+    <div id="answer"></div>
+  </section>
+  <section class="panel hidden" id="guide-panel">
+    <h2>Guideline used</h2>
+    <div id="guides"></div>
+  </section>
+  <section class="panel hidden" id="cite-panel">
+    <h2>Citations (open the PDF page)</h2>
+    <div id="cites"></div>
+  </section>
+  <section class="panel hidden" id="path-panel">
+    <h2>Graph path</h2>
+    <ol class="path" id="path"></ol>
+  </section>
+
+  <div class="footer">
+    <span id="nodes">Graph: loading…</span>
+    <span id="timing"></span>
+  </div>
+</main>
+<script>
+const EXAMPLES = [
+  "What dose of aspirin is given in suspected STEMI?",
+  "What inotrope doses are advised for heart failure in a child?",
+  "What dietary advice is given for hyperkalemia in chronic kidney disease?",
+  "What HbA1c target is recommended for children with type 1 diabetes?",
+  "A 6-year-old has fever with rash, retro-orbital pain and myalgia. What should be done?",
+  "What is the first-line chemotherapy for advanced ovarian cancer?"
+];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const POP = {child: "children", adult: "adults", pregnant: "pregnant women", any: "all ages"};
+
+EXAMPLES.forEach(t => {
+  const b = document.createElement("button");
+  b.type = "button"; b.textContent = t;
+  b.onclick = () => { $("q").value = t; ask(); };
+  $("examples").appendChild(b);
+});
+
+async function stats() {
+  try {
+    const s = await (await fetch("/stats")).json();
+    $("nodes").textContent = `Graph: ${s.nodes.toLocaleString()} nodes · ${s.relationships.toLocaleString()} relationships · ${s.nodes_per_label.Document} documents`;
+  } catch { $("nodes").textContent = "Graph: unavailable"; }
+}
+
+function renderAnswer(r) {
+  const cites = r.citations || [];
+  const link = (title, year, page) => {
+    const c = cites.find(c => c.document === title && String(c.page) === String(page));
+    const label = `[${esc(title)}, ${esc(year)}, p. ${esc(page)}]`;
+    return c ? `<a class="cite" href="${esc(c.url)}" target="_blank" rel="noopener">${label}</a>` : label;
+  };
+  let text = esc(r.answer);
+  let applies = "";
+  const i = text.indexOf("Applies to:");
+  if (i >= 0) { applies = text.slice(i); text = text.slice(0, i); }
+  // citations -> links; warnings -> highlighted blocks
+  text = text.replace(/\[([^\[\]]+?), (\d{4}), p\. (\d+)\]/g, (m, t, y, p) => link(t.replace(/&amp;/g, "&"), y, p));
+  text = text.replace(/⚠\s*([^⚠]*?verify before use\.)/g, '<span class="warn">⚠ $1</span>');
+  $("answer").innerHTML = r.abstained
+    ? `<p class="abstain">${esc(r.answer)}</p><p class="meta">${esc(r.reason || "")}</p>`
+    : `<p>${text}</p>` + (applies ? `<div class="applies">${applies}</div>` : "");
+  $("conf").textContent = r.abstained ? "" : `· confidence ${Math.round((r.confidence || 0) * 100)}%`;
+}
+
+async function ask() {
+  const q = $("q").value.trim();
+  if (q.length < 3) return;
+  $("go").disabled = true; $("go").textContent = "Asking…";
+  $("timing").textContent = "";
+  try {
+    const res = await fetch("/ask", {method: "POST", headers: {"Content-Type": "application/json"},
+                                      body: JSON.stringify({question: q})});
+    const r = await res.json();
+    if (!res.ok) throw new Error(r.detail || res.statusText);
+    renderAnswer(r);
+    $("guides").innerHTML = (r.guidelines || []).map(g => `
+      <div class="card"><b><a class="cite" href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.title)}</a></b>
+      <span class="tag">${esc(g.type)}</span><span class="tag">${esc(g.year)}</span>
+      <span class="tag">${esc(POP[g.population] || g.population)}</span><span class="tag">${esc(g.publisher)}</span>
+      <div class="meta">Matched condition: ${esc(g.matched_condition)} · coverage: ${esc(g.coverage)}</div></div>`).join("")
+      || '<p class="meta">None: no guideline in the graph is about this topic.</p>';
+    $("cites").innerHTML = (r.citations || []).map(c =>
+      `<div><a class="cite" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.document)}, ${esc(c.year)}, page ${esc(c.page)}</a></div>`).join("")
+      || '<p class="meta">No citations.</p>';
+    $("path").innerHTML = (r.graph_path || []).map(p => `<li>${esc(p)}</li>`).join("");
+    ["answer-panel", "guide-panel", "cite-panel", "path-panel"].forEach(id => $(id).classList.remove("hidden"));
+    $("timing").textContent = `${(r.latency_ms / 1000).toFixed(1)} s`;
+  } catch (e) {
+    $("answer").innerHTML = `<p class="abstain">Error: ${esc(e.message)}</p>`;
+    $("answer-panel").classList.remove("hidden");
+  } finally {
+    $("go").disabled = false; $("go").textContent = "Ask";
+  }
+}
+$("ask").addEventListener("submit", e => { e.preventDefault(); ask(); });
+$("q").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); ask(); } });
+stats();
+</script>
+</body>
+</html>
