@@ -29,6 +29,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 import extract as E
+from download import encode_url
 from normalize import Merger, base_key, discriminators, is_abbreviation
 
 ROOT = Path(__file__).parent
@@ -149,7 +150,8 @@ class Graph:
         self.nodes: dict[str, dict[str, dict]] = defaultdict(dict)        # label -> id -> props
         self.rels: dict[tuple, dict] = {}                                # key -> row
         self.page_statements: dict[str, list[str]] = defaultdict(list)   # page id -> stmt ids
-        self.names: dict[str, set[str]] = defaultdict(set)               # condition -> names
+        self.names: dict[str, set[str]] = defaultdict(set)     # condition -> names + listed aliases
+        self.used: dict[str, set[str]] = defaultdict(set)      # condition -> names actually used
 
     def node(self, label: str, nid: str, **props) -> str:
         cur = self.nodes[label].setdefault(nid, {"id": nid})
@@ -177,7 +179,7 @@ def build(records: list[dict], docs: dict, pages: dict) -> tuple[Graph, Merger]:
     for doc_id in sorted(loaded):
         d = docs[doc_id]
         g.node("Document", doc_id, title=d["title"], type=d["type"], year=d["year"],
-               status=d["status"], url=d["url"], publisher=d.get("publisher", "ICMR"),
+               status=d["status"], url=encode_url(d["url"]),           # official URL, encoded publisher=d.get("publisher", "ICMR"),
                specialty=d["specialty"])
         g.node("Specialty", "spec:" + slug(d["specialty"]), name=d["specialty"])
         g.rel("Document", doc_id, "IN_SPECIALTY", "Specialty", "spec:" + slug(d["specialty"]))
@@ -188,7 +190,7 @@ def build(records: list[dict], docs: dict, pages: dict) -> tuple[Graph, Merger]:
         d, p = docs[r["doc_id"]], pages[(r["doc_id"], r["page"])]
         pid = f"{r['doc_id']}:p{r['page']}"
         g.node("Page", pid, doc_id=r["doc_id"], number=r["page"],
-               url=f"{d['url']}#page={r['page']}", has_text=p["has_text"])
+               url=f"{encode_url(d['url'])}#page={r['page']}", has_text=p["has_text"])
         g.rel("Document", r["doc_id"], "HAS_PAGE", "Page", pid)
     for v in POPULATIONS:
         g.node("Population", f"pop:{v}", name=v)
@@ -218,6 +220,7 @@ def build(records: list[dict], docs: dict, pages: dict) -> tuple[Graph, Merger]:
             cid = f"cond:{ck}"
             g.node("Condition", cid, name=c["name"].strip(), icd_code=c.get("icd_code"))
             g.names[cid].update([c["name"].strip(), *[a.strip() for a in c.get("aliases", [])]])
+            g.used[cid].add(c["name"].strip())
             page_conds.append(cid)
             covers[r["doc_id"]][cid] += 0           # a candidate for title/section match
             if c.get("subtype_of"):
@@ -243,6 +246,7 @@ def build(records: list[dict], docs: dict, pages: dict) -> tuple[Graph, Merger]:
                 cid = f"cond:{m.key('Condition', c)}"
                 g.node("Condition", cid, name=c.strip())
                 g.names[cid].add(c.strip())
+                g.used[cid].add(c.strip())
                 conds.append(cid)
             for cid in conds:
                 g.rel("Statement", sid, "ABOUT", "Condition", cid, prov)
@@ -324,9 +328,13 @@ def build(records: list[dict], docs: dict, pages: dict) -> tuple[Graph, Merger]:
                        "section": cid in section and cid not in primary,
                        "level": "title" if cid in primary else
                                 ("section" if cid in section else "mentions")})
+    # aliases: everything a page listed (unverified; used only to FIND candidates in
+    # full-text search). names: what the guidelines actually call this condition (used
+    # to ACCEPT a link). A page once listed "chronic stable angina" as an alias of CAD.
     for cid, names in g.names.items():
         if cid in g.nodes["Condition"]:
             g.nodes["Condition"][cid]["aliases"] = " | ".join(sorted(names))
+            g.nodes["Condition"][cid]["names"] = " | ".join(sorted(g.used[cid] or names))
 
     # no empty nodes: an entity that only appeared in a page's condition list, with no
     # statement or relationship behind it, is not created

@@ -155,27 +155,35 @@ def user_prompt(doc: dict, page_no: int, text: str | None) -> str:
 
 # ----------------------------------------------------------------------------- number guard
 
+# A unit may follow a digit directly ("25mcg"), so units start at (?<![a-z]), not \b.
+_U = r"(?<![a-z])"
 _UNITS = [
-    (r"\bmicrograms?\b|\bmcg\b|[µμ]g", "ug"), (r"\bmilligrams?\b", "mg"),
-    (r"\bkilograms?\b|\bkgs\b", "kg"), (r"\bgrams?\b|\bgms?\b", "g"),
-    (r"\bmillilit(?:re|er)s?\b", "ml"), (r"\blit(?:re|er)s?\b", "l"),
-    (r"\bmillimoles?\b", "mmol"), (r"\binternational units?\b|\bi\.u\.?|\biu\b", "iu"),
-    (r"\bhours?\b|\bhrs?\b", "h"), (r"\bminutes?\b|\bmins?\b", "min"),
-    (r"\bseconds?\b|\bsecs?\b", "s"), (r"\bdays?\b", "d"), (r"\bweeks?\b|\bwks?\b", "wk"),
-    (r"\bmonths?\b|\bmos?\b", "mo"), (r"\byears?\b|\byrs?\b", "y"),
+    (rf"{_U}(?:micrograms?|mcg)\b|[µμ]g\b", "ug"), (rf"{_U}milligrams?\b", "mg"),
+    (rf"{_U}(?:kilograms?|kgs)\b", "kg"), (rf"{_U}(?:grams?|gms?)\b", "g"),
+    (rf"{_U}millilit(?:re|er)s?\b", "ml"), (rf"{_U}lit(?:re|er)s?\b", "l"),
+    (rf"{_U}millimoles?\b", "mmol"), (rf"{_U}(?:international units?|i\.u\.?|iu)(?![a-z])", "iu"),
+    (rf"{_U}(?:hours?|hrs?)\b", "h"), (rf"{_U}(?:minutes?|mins?)\b", "min"),
+    (rf"{_U}(?:seconds?|secs?)\b", "s"), (rf"{_U}days?\b", "d"), (rf"{_U}(?:weeks?|wks?)\b", "wk"),
+    (rf"{_U}(?:months?|mos?)\b", "mo"), (rf"{_U}(?:years?|yrs?)\b", "y"),
     (r"\bper\b", "/"), (r"\bpercent\b", "%"),
 ]
 NUM = r"\d+(?:\.\d+)?"
 UNIT = (r"(?:%|mg|ug|ng|g|kg|ml|dl|l|mmol|meq|mosm|mmhg|iu|u|units?|h|min|s|d|wk|mo|y|"
         r"cm|mm|m2|m|bpm|gy|cgy|drops?|tabs?|puffs?)")
-QTY = re.compile(rf"(?<![\d.])({NUM})(?:\s*-\s*({NUM}))?\s*({UNIT}(?:\s*/\s*{UNIT})*)?(?![a-z])")
+# Numbers are never cut short ("25" must not become "2"); a unit is taken only when it is
+# a whole known unit, otherwise the number is kept without one.
+QTY = re.compile(rf"(?<![a-z\d.])({NUM})(?![\d])(?:\s*-\s*({NUM})(?![\d]))?"
+                 rf"(?:\s*({UNIT}(?:\s*/\s*{UNIT})*)(?![a-z]))?")
+# 1,000 / 1,000,000 (international) and 1,00,000 / 12,00,000 (Indian) -> plain digits;
+# a list such as "10,20,30" is left alone.
+THOUSANDS = re.compile(r"(?<![\d,])(?:\d{1,3}(?:,\d{3})+|\d{1,2}(?:,\d{2})+,\d{3})(?![\d,])")
 
 
 def norm_ws(s: str) -> str:
     """Lowercase, unify dashes, units and number formats; keep single spaces."""
     s = unicodedata.normalize("NFKC", s).lower()
     s = re.sub(r"[\u2010-\u2015\u2212~]", "-", s)
-    s = re.sub(r"(\d),(\d{3})\b", r"\1\2", s)                 # 1,000 -> 1000
+    s = THOUSANDS.sub(lambda m: m.group(0).replace(",", ""), s)
     s = re.sub(rf"({NUM})\s*(?:to|-)\s*({NUM})", r"\1-\2", s)  # 10 to 20 -> 10-20
     for pat, rep in _UNITS:
         s = re.sub(pat, rep, s)

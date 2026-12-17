@@ -21,3 +21,6 @@ data/*.log
 
 # AuraDB credential downloads
 Neo4j-*.txt
+
+# runtime state
+data/ask_counter.json

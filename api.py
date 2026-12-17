@@ -20,7 +20,31 @@ class AskIn(BaseModel):
     question: str = Field(min_length=3, max_length=500)
 
 
+import json
+import os
+import threading
+from datetime import datetime, timezone
+
 STATIC = Path(__file__).parent / "static"
+# Total /ask calls allowed per UTC day (all clients together), from .env. The count is
+# kept in a small file so a restart does not reset it.
+DAILY_LIMIT = int(os.getenv("ASK_DAILY_LIMIT", "200"))
+COUNTER = Path(os.getenv("ASK_COUNTER_FILE", str(Path(__file__).parent / "data" / "ask_counter.json")))
+_count_lock = threading.Lock()
+
+
+def daily_quota_left() -> int:
+    """Count this call against today's quota; return calls left (negative = over)."""
+    today = datetime.now(timezone.utc).date().isoformat()
+    with _count_lock:
+        try:
+            c = json.loads(COUNTER.read_text())
+        except (OSError, ValueError):
+            c = {}
+        n = c.get(today, 0) + 1
+        COUNTER.parent.mkdir(parents=True, exist_ok=True)
+        COUNTER.write_text(json.dumps({today: n}))
+    return DAILY_LIMIT - n
 RATE = (10, 60.0)                      # at most 10 questions per minute per client IP
 _hits: dict[str, deque] = defaultdict(deque)
 
@@ -44,6 +68,8 @@ def index() -> FileResponse:
 def ask(body: AskIn, request: Request) -> dict:
     if rate_limited(request.client.host if request.client else "unknown"):
         raise HTTPException(429, "Too many questions: limit is 10 per minute.")
+    if daily_quota_left() < 0:
+        raise HTTPException(429, f"Daily question limit ({DAILY_LIMIT}) reached; try again tomorrow (UTC).")
     try:
         r = qa.ask(body.question)
     except llm.SpendLimit as e:

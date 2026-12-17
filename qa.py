@@ -22,6 +22,7 @@ from __future__ import annotations
 import logging
 import re
 import time
+from concurrent.futures import ThreadPoolExecutor
 from typing import Literal
 
 from pydantic import BaseModel, Field
@@ -31,11 +32,14 @@ from dose_check import WARN, unit_issues
 from extract import page_norm, present, quantities
 from graph_stats import connect
 from load import core_tokens, topic_match
+from normalize import drug_key, is_abbreviation
 
 # db.index.*.queryNodes still works on AuraDB; it is only deprecated in favour of SEARCH
 logging.getLogger("neo4j.notifications").setLevel(logging.ERROR)
 NOT_COVERED = "Not covered in the ICMR documents I have."
-VERSION = "qa-v2"
+VERSION = "qa-v3"            # answer prompt / evidence
+UNDERSTAND_VERSION = "qa-v2"  # question parsing (unchanged, so its cache stays valid)
+POOL = ThreadPoolExecutor(8)
 _driver = _db = None
 
 
@@ -89,10 +93,10 @@ def link_condition(name: str) -> list[dict]:
     with session() as s:
         ft = s.run("CALL db.index.fulltext.queryNodes('condition_name', $q, {limit: 15}) "
                    "YIELD node, score RETURN node.id AS id, node.name AS name, "
-                   "node.aliases AS aliases, score", q=lucene(name)).data()
+                   "node.aliases AS aliases, node.names AS names, score", q=lucene(name)).data()
         vs = s.run("CALL db.index.vector.queryNodes('condition_embedding', 15, $v) "
                    "YIELD node, score RETURN node.id AS id, node.name AS name, "
-                   "node.aliases AS aliases, score", v=vec).data()
+                   "node.aliases AS aliases, node.names AS names, score", v=vec).data()
     cands = {}
     for r in ft + vs:
         cands.setdefault(r["id"], r)
@@ -100,8 +104,11 @@ def link_condition(name: str) -> list[dict]:
     topic = core_tokens(name)
     out = []
     for cid, r in cands.items():
-        names = [cid[5:], *[n for n in (r["aliases"] or "").split(" | ") if n]]
+        # accept on names the guidelines actually use, not on page-listed aliases
+        names = [cid[5:], *[n for n in (r.get("names") or "").split(" | ") if n]]
         words = max(topic_match(topic, n.lower()) for n in names)
+        if words < 1.0 and any(is_abbreviation(name, n) for n in names):
+            words = 1.0                    # "NSTEMI" spells "Non-ST Elevation Myocardial Infarction"
         if words < 0.67:
             # a broader condition: all its words are in the question, minus qualifiers
             # ("acute appendicitis" -> "appendicitis"), and it keeps a specific word
@@ -118,9 +125,8 @@ def link_condition(name: str) -> list[dict]:
     return sorted(out, key=lambda x: -x["score"])[:5]
 
 
-def conditions_from_symptoms(q: Understanding, question: str) -> list[dict]:
+def conditions_from_symptoms(q: Understanding, question: str, vec: list[float]) -> list[dict]:
     """No condition named: find conditions whose statements and symptom lists match."""
-    vec = llm.embed([question], "RETRIEVAL_QUERY")[0]
     with session() as s:
         rows = s.run(
             "CALL db.index.vector.queryNodes('statement_embedding', 40, $v) YIELD node, score "
@@ -235,7 +241,16 @@ def choose_documents(links: list[dict], q: Understanding) -> tuple[list[dict], l
         ranked = statement_level_documents(links, q)
         return ranked[:1], ranked[:3]
     chosen = [ranked[0]]
+    if q.population == "unspecified":
+        # no age given: if a guideline for the other age group also covers it, use both
+        other = {"child": ("adult", "any"), "adult": ("child",), "any": ("child",)}
+        opp = next((r for r in ranked[1:] if r["population"] in other.get(ranked[0]["population"], ())
+                    and r["score"] >= 0.6 * ranked[0]["score"]), None)
+        if opp:
+            chosen.append(opp)
     for r in ranked[1:3]:
+        if r in chosen:
+            continue
         close = r["score"] >= 0.85 * ranked[0]["score"]
         other_pop = {r["population"], ranked[0]["population"]} == {"adult", "child"} or \
             ({r["population"], ranked[0]["population"]} >= {"child"} and q.population == "unspecified")
@@ -267,45 +282,65 @@ def rrf(*lists: list[str], k: int = 60) -> dict[str, float]:
     return out
 
 
-def collect_evidence(docs: list[dict], q: Understanding, question: str, top: int = 12):
+def collect_evidence(docs: list[dict], q: Understanding, question: str, vec: list[float],
+                     per_doc_vector: int = 8, per_doc_text: int = 4, extra_graph: int = 6):
+    """Evidence from the chosen guideline(s). For every chosen document the top 8 vector
+    and top 4 full-text matches inside it are ALWAYS kept; statements selected by the
+    graph (about the linked condition, on intent, for the population) are added and
+    boosted, but the graph never removes a vector/full-text match. Deduplicated, then
+    reranked."""
     doc_ids = [d["doc"] for d in docs]
     cond_ids = [d["cond"] for d in docs]
-    vec = llm.embed([question], "RETRIEVAL_QUERY")[0]
-    with session() as s:
-        graph = s.run(
-            "MATCH (d:Document)-[:HAS_PAGE]->(:Page)<-[:ON_PAGE]-(s:Statement) "
-            "WHERE d.id IN $docs "
-            "OPTIONAL MATCH (s)-[a:ABOUT]->(k:Condition) WHERE k.id IN $conds "
-            "WITH s, d, count(a) AS about "
-            "WHERE about > 0 OR d.type = 'STW' OR s.id IN $anchors "
-            f"RETURN {STMT}, about", docs=doc_ids, conds=cond_ids,
-            anchors=[d["anchor"] for d in docs if d.get("anchor")]).data()
-        vector = s.run(
-            "CALL db.index.vector.queryNodes('statement_embedding', 300, $v) YIELD node AS s, score "
-            f"WHERE s.doc_id IN $docs RETURN {STMT}, score ORDER BY score DESC LIMIT 40",
-            v=vec, docs=doc_ids).data()
-        text = s.run(
-            "CALL db.index.fulltext.queryNodes('statement_text', $q, {limit: 300}) "
-            f"YIELD node AS s, score WHERE s.doc_id IN $docs RETURN {STMT}, score "
-            "ORDER BY score DESC LIMIT 40", q=lucene(question), docs=doc_ids).data()
+
+    def q_graph():
+        with session() as s:
+            return s.run(
+                "MATCH (d:Document)-[:HAS_PAGE]->(:Page)<-[:ON_PAGE]-(s:Statement) "
+                "WHERE d.id IN $docs "
+                "OPTIONAL MATCH (s)-[a:ABOUT]->(k:Condition) WHERE k.id IN $conds "
+                "WITH s, d, count(a) AS about "
+                "WHERE about > 0 OR d.type = 'STW' OR s.id IN $anchors "
+                f"RETURN {STMT}, about", docs=doc_ids, conds=cond_ids,
+                anchors=[d["anchor"] for d in docs if d.get("anchor")]).data()
+
+    def q_vector():
+        with session() as s:
+            return s.run(
+                "CALL db.index.vector.queryNodes('statement_embedding', 400, $v) YIELD node AS s, score "
+                f"WHERE s.doc_id IN $docs RETURN {STMT}, score ORDER BY score DESC",
+                v=vec, docs=doc_ids).data()
+
+    def q_text():
+        with session() as s:
+            return s.run(
+                "CALL db.index.fulltext.queryNodes('statement_text', $q, {limit: 400}) "
+                f"YIELD node AS s, score WHERE s.doc_id IN $docs RETURN {STMT}, score "
+                "ORDER BY score DESC", q=lucene(question), docs=doc_ids).data()
+
+    fg, fv, ft = POOL.submit(q_graph), POOL.submit(q_vector), POOL.submit(q_text)
+    graph, vector, text = fg.result(), fv.result(), ft.result()
     want = INTENT_TYPES[q.intent]
     pop = q.population
 
     def graph_rank(r):
-        return ((r["type"] in want) * 2 + (pop in (r["pops"] or [])) + bool(r["about"])
+        return ((r["type"] in want) * 2 + (pop in (r["pops"] or [])) + bool(r.get("about"))
                 + (bool(r["regimens"]) and q.intent in ("dose", "treatment")) - 0.5 * r["needs_review"])
     graph.sort(key=lambda r: -graph_rank(r))
-    rows = {r["id"]: r for r in graph + vector + text}
+    rows = {r["id"]: r for r in text + vector + graph}
+    must = []                                         # never dropped
+    for d in doc_ids:
+        must += [r["id"] for r in vector if r["doc"] == d][:per_doc_vector]
+        must += [r["id"] for r in text if r["doc"] == d][:per_doc_text]
+    must = list(dict.fromkeys(must))
+    extra = [r["id"] for r in graph if r["id"] not in must][:extra_graph]
     fused = rrf([r["id"] for r in graph], [r["id"] for r in vector], [r["id"] for r in text])
-    # rerank: fused rank plus the same intent/population signals
-    final = sorted(fused, key=lambda i: -(fused[i] + 0.004 * ((rows[i]["type"] in want)
-                                                              + (pop in (rows[i]["pops"] or [])))))
-    # every chosen document contributes evidence (at least 4 items each), so two
-    # guidelines can be compared instead of one silently dominating
-    picked = final[:top]
-    for d in docs[1:]:
-        own = [i for i in final if rows[i]["doc"] == d["doc"]][:4]
-        picked = list(dict.fromkeys(picked[:top - len(own)] + own))
+    in_graph = {r["id"] for r in graph}
+
+    def rerank(i):                                    # graph membership boosts, never filters
+        r = rows[i]
+        return (fused.get(i, 0) + 0.006 * (i in in_graph) + 0.004 * (r["type"] in want)
+                + 0.004 * (pop in (r["pops"] or [])))
+    picked = sorted(set(must + extra), key=lambda i: -rerank(i))
     titles = {d["doc"]: d for d in docs}
     ev = []
     for n, sid in enumerate(picked, 1):
@@ -313,7 +348,9 @@ def collect_evidence(docs: list[dict], q: Understanding, question: str, top: int
         d = titles[r["doc"]]
         ev.append({"eid": f"E{n}", **r, "title": d["title"], "year": d["year"],
                    "url": f"{d['url']}#page={r['page']}"})
-    stats = {"graph": len(graph), "vector": len(vector), "fulltext": len(text)}
+    stats = {"graph": len(graph), "vector_kept": sum(1 for i in must if i in {r['id'] for r in vector}),
+             "fulltext_kept": len(must) - sum(1 for i in must if i in {r['id'] for r in vector}),
+             "graph_added": len(extra), "evidence": len(ev)}
     return ev, stats
 
 
@@ -336,8 +373,9 @@ Indian (ICMR / NCDC) guidelines. Rules:
 2. Quote doses, routes, frequencies, durations and thresholds exactly as written.
 3. Evidence marked UNVERIFIED-NUMBERS: do not state its numbers; say the dose is given on
    that page instead.
-4. If guidelines for different populations (e.g. adult and child) are given, say which
-   applies to whom.
+4. If guidelines for different populations (e.g. adult and child) are given, answer from
+   each and start those sentences with the group they apply to ("In adults: ...",
+   "In children: ...").
 5. If two documents give different values for the same thing, state both values, each
    with its own citation, and say that they differ. Do not pick one.
 6. Never correct a dose, unit or number, even if it looks like a misprint: copy it exactly.
@@ -443,7 +481,10 @@ def population_note(q: Understanding, docs: list[dict]) -> str:
              for d in docs]
     note = "Applies to: " + "; ".join(parts) + "."
     specific = [d for d in docs if d["population"] in ("child", "adult", "pregnant")]
-    if q.population == "unspecified" and specific and len(docs) == 1:
+    pops = {d["population"] for d in docs}
+    if q.population == "unspecified" and len(docs) > 1 and "child" in pops and pops & {"adult", "any"}:
+        note += " No age was given; the answer covers both the adult and the child guideline."
+    elif q.population == "unspecified" and specific and len(docs) == 1:
         note += (f" No age or group was given in the question; this guideline is for "
                  f"{POP_LABEL[specific[0]['population']]} only.")
     elif q.population not in ("unspecified",) and docs[0]["population"] not in ("any", q.population) \
@@ -453,41 +494,163 @@ def population_note(q: Understanding, docs: list[dict]) -> str:
     return note
 
 
+# ----------------------------------------------------------------------------- drugs
+
+# Fixed templates for questions about one drug across guidelines.
+DRUG_INDICATIONS = (
+    "MATCH (dr:Drug) WHERE dr.id IN $ids "
+    "MATCH (dr)<-[:USES_DRUG]-(g:Regimen)<-[:RECOMMENDS]-(s:Statement)-[:ON_PAGE]->(p:Page)"
+    "<-[:HAS_PAGE]-(d:Document {status: 'current'}) "
+    "OPTIONAL MATCH (s)-[:ABOUT]->(k:Condition) "
+    "WITH d, p, s, g, collect(k.name)[0] AS cond "
+    "RETURN coalesce(cond, s.section, d.title) AS condition, d.id AS doc, d.title AS title, "
+    "d.year AS year, d.url AS url, d.population AS population, p.number AS page, s.id AS sid, "
+    "s.needs_review AS needs_review, g.drug AS drug, g.dose AS dose, g.route AS route, "
+    "g.frequency AS frequency, g.duration AS duration "
+    "ORDER BY condition, d.title, p.number")
+DRUG_CONTRAINDICATIONS = (
+    "MATCH (dr:Drug) WHERE dr.id IN $ids "
+    "MATCH (dr)<-[:CONTRAINDICATES]-(s:Statement)-[:ON_PAGE]->(p:Page)"
+    "<-[:HAS_PAGE]-(d:Document {status: 'current'}) "
+    "OPTIONAL MATCH (s)-[:ABOUT]->(k:Condition) "
+    "WITH d, p, s, collect(k.name)[0] AS cond "
+    "RETURN coalesce(cond, s.section, d.title) AS condition, d.id AS doc, d.title AS title, "
+    "d.year AS year, d.url AS url, d.population AS population, p.number AS page, s.id AS sid, "
+    "s.needs_review AS needs_review, s.text AS text "
+    "ORDER BY condition, d.title, p.number")
+
+
+def link_drugs(names: list[str]) -> list[dict]:
+    """Drug nodes for drug names: same canonical key (synonyms, dose-form prefixes), or a
+    full-text hit whose key contains the name's key."""
+    out = {}
+    with session() as s:
+        for name in names:
+            key = drug_key(name)
+            rows = s.run("CALL db.index.fulltext.queryNodes('entity_name', $q, {limit: 40}) "
+                         "YIELD node, score WHERE node:Drug RETURN node.id AS id, node.name AS name",
+                         q=lucene(name)).data()
+            exact = s.run("MATCH (d:Drug {id: $id}) RETURN d.id AS id, d.name AS name",
+                          id=f"drug:{key}").data()
+            for r in exact + rows:
+                k = r["id"][5:]
+                if k == key or re.search(rf"(^| ){re.escape(key)}( |$)", k):
+                    out[r["id"]] = r["name"]
+    return [{"id": i, "name": n} for i, n in out.items()]
+
+
+def drug_question(question: str, q: Understanding, t0: float, timings: dict) -> dict:
+    """'Which conditions is X recommended for?' / 'When is X contraindicated?'"""
+    t = time.time()
+    drugs = link_drugs(q.drugs[:2])
+    contra = q.intent == "contraindication" or bool(re.search(r"contraindicat|avoid", question, re.I))
+    rows = []
+    if drugs:
+        with session() as s:
+            rows = s.run(DRUG_CONTRAINDICATIONS if contra else DRUG_INDICATIONS,
+                         ids=[d["id"] for d in drugs]).data()
+    timings["drug_query"] = round((time.time() - t) * 1000)
+    name = q.drugs[0]
+    if not rows:
+        return {"abstained": True, "answer": NOT_COVERED, "mode": "drug",
+                "reason": f"no current document {'contraindicates' if contra else 'recommends'} {name!r}"
+                          + ("" if drugs else " (drug not in the graph)")}
+    groups: dict[str, list[dict]] = {}
+    for r in rows:
+        groups.setdefault(r["condition"].strip(), []).append(r)
+    lines, cites = [], {}
+    for cond, rs in list(groups.items())[:30]:
+        refs = []
+        for r in rs:
+            cites.setdefault((r["doc"], r["page"]), {
+                "document": r["title"], "year": r["year"], "page": r["page"], "doc_id": r["doc"],
+                "url": f"{r['url']}#page={r['page']}", "statement_ids": []})["statement_ids"].append(r["sid"])
+            refs.append(f"[{r['title']}, {r['year']}, p. {r['page']}]")
+        if contra:
+            detail = rs[0]["text"]
+        else:
+            regs = list(dict.fromkeys(" ".join(dict.fromkeys(
+                x.strip() for x in (r["dose"], r["route"], r["frequency"], r["duration"]) if x))
+                for r in rs))
+            detail = "; ".join(x for x in regs if x)[:200]
+        warn = " ⚠ Dose not verified against the page text; check the source page." \
+            if any(r["needs_review"] for r in rs) and not contra else ""
+        lines.append(f"• {cond}" + (f": {detail}" if detail else "") + f" {' '.join(dict.fromkeys(refs))}{warn}")
+    head = (f"Situations where {name} is contraindicated or to be avoided"
+            if contra else f"Conditions for which {name} is recommended") + \
+        f", from the current ICMR/NCDC documents ({len(groups)} found):"
+    more = f" (first 30 of {len(groups)} shown)" if len(groups) > 30 else ""
+    return {"abstained": False, "mode": "drug", "answer": head + more + "\n" + "\n".join(lines),
+            "citations": list(cites.values()), "reason": "answered",
+            "guidelines": [{"doc_id": d, "title": t_, "year": y, "type": None, "population": p_,
+                            "publisher": None, "url": u, "matched_condition": None,
+                            "coverage": "drug", "score": None}
+                           for d, t_, y, p_, u in dict.fromkeys(
+                               (r["doc"], r["title"], r["year"], r["population"], r["url"]) for r in rows)],
+            "graph_path": [f"Question -> Drug {[d['name'] for d in drugs]} "
+                           + ("<-CONTRAINDICATES- Statement" if contra else
+                              "<-USES_DRUG- Regimen <-RECOMMENDS- Statement")
+                           + f" -ABOUT-> Condition; Statement -ON_PAGE-> Page ({len(rows)} rows)"],
+            "confidence": 1.0, "drug_rows": len(rows)}
+
+
+# ----------------------------------------------------------------------------- ask
+
 def ask(question: str) -> dict:
     t0 = time.time()
     spend0 = llm.LEDGER.spent
+    timings: dict[str, int] = {}
     result = {"question": question, "answer": NOT_COVERED, "abstained": True,
-              "guidelines": [], "citations": [], "graph_path": [], "confidence": 0.0}
+              "guidelines": [], "citations": [], "graph_path": [], "confidence": 0.0,
+              "timings_ms": timings}
 
     def done(reason: str, **extra):
-        result.update(extra, reason=reason, latency_ms=round((time.time() - t0) * 1000),
+        timings["total"] = round((time.time() - t0) * 1000)
+        result.update(extra, reason=reason, latency_ms=timings["total"],
                       cost_usd=round(llm.LEDGER.spent - spend0, 5))
         return result
 
-    q, _ = llm.generate_json("understand", UNDERSTAND, f"Question: {question}", Understanding,
-                             VERSION, max_out_tokens=1500)
+    def timed(name, fn, *args):
+        t = time.time()
+        out = fn(*args)
+        timings[name] = round((time.time() - t) * 1000)
+        return out
+
+    # step 1: parse the question and embed it at the same time
+    f_q = POOL.submit(timed, "understand", lambda: llm.generate_json(
+        "understand", UNDERSTAND, f"Question: {question}", Understanding, UNDERSTAND_VERSION,
+        max_out_tokens=1500)[0])
+    f_v = POOL.submit(timed, "embed_question", lambda: llm.embed([question], "RETRIEVAL_QUERY")[0])
+    q, vec = f_q.result(), f_v.result()
     result["understanding"] = q.model_dump()
     if not q.is_clinical_question:
         return done("not a clinical question")
+    if q.drugs and not q.conditions and not q.symptoms:
+        r = drug_question(question, q, t0, timings)
+        return done(r.pop("reason"), **r)
 
-    links = []
-    for name in q.conditions[:2]:
-        links += link_condition(name)
+    # step 2: link named conditions in parallel
+    t = time.time()
+    links = [l for ls in POOL.map(link_condition, q.conditions[:2]) for l in ls]
     if not links and q.conditions:
+        timings["link"] = round((time.time() - t) * 1000)
         return done(f"no condition in the graph matches {q.conditions[0]!r}")
     if not links:
-        links = conditions_from_symptoms(q, question)
-    docs, ranked = choose_documents(links, q)
+        links = conditions_from_symptoms(q, question, vec)
+    timings["link"] = round((time.time() - t) * 1000)
+
+    docs, ranked = timed("choose_guideline", choose_documents, links, q)
     result["ranked_guidelines"] = [{"doc_id": d["doc"], "title": d["title"],
                                     "coverage": d["level"], "score": d["score"]} for d in ranked]
     if not docs:
         return done("no guideline is about the linked condition, and no statement names it "
                     "with a treatment or recommendation (only mentions)")
 
-    ev, ev_stats = collect_evidence(docs, q, question)
+    ev, ev_stats = timed("evidence", collect_evidence, docs, q, question, vec)
     if not ev:
         return done("no evidence found in the chosen guideline")
-    ans, errors, usage, attempt = answer(question, q, ev, docs)
+    ans, errors, usage, attempt = timed("answer_and_validate", answer, question, q, ev, docs)
+
     def make_path(ds):
         return [f"Question -> Condition '{d['link']['name']}' (link {d['link']['score']}"
                 f"{', from symptoms' if d['link'].get('from_symptoms') else ''}) "
