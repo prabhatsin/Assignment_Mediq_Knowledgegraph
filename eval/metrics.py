@@ -161,7 +161,7 @@ def summarise_drugs(name: str, rows: list[dict]) -> dict | None:
             "median latency s": statistics.median(x["r"]["latency_s"] for x in d)}
 
 
-def run(questions: list[dict], runners: dict) -> dict:
+def run(questions: list[dict], runners: dict, partial_out: Path | None = None) -> dict:
     results = {name: [] for name in runners}
     for q in questions:
         line = [f"{q['id']:4} {q.get('kind', '')[:28]:28}"]
@@ -169,6 +169,10 @@ def run(questions: list[dict], runners: dict) -> dict:
             try:
                 r = fn(q["question"])
             except llm.SpendLimit as e:
+                if partial_out is not None:      # keep what ran; mark it incomplete
+                    partial_out.with_suffix(".PARTIAL.json").write_text(json.dumps(
+                        {"incomplete": str(e), "results": results}, indent=1,
+                        ensure_ascii=False, default=str))
                 sys.exit(f"STOP: {e}")
             s = score(q, r)
             results[name].append({"q": q, "r": r, "s": s})

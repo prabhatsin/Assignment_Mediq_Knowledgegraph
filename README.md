@@ -32,23 +32,25 @@ flowchart LR
     C --> D[load.py + normalize.py<br/>synonym merge, COVERS levels,<br/>MERGE / UNWIND into Neo4j]
     D --> E[index.py<br/>embeddings + vector &<br/>full-text indexes]
   end
-  subgraph Ask["POST /ask (qa.py)"]
+  subgraph Ask["POST /ask (hybrid.py, v3)"]
     Q[question] --> U[understand<br/>Gemini JSON] & V[embed question]
-    U --> L[link condition<br/>full-text + vector,<br/>words must match]
-    L --> G[choose guideline<br/>title >> section,<br/>population-aware]
-    G --> EV[evidence<br/>graph + top-8 vector +<br/>top-4 full-text, RRF rerank]
-    V --> EV
-    EV --> AN[answer<br/>cites evidence ids]
-    AN --> VAL{validate in code<br/>citations, numbers}
-    VAL -- ok --> R[answer + citations<br/>+ graph path + population]
-    VAL -- fail twice --> X[abstain]
-    U -- drug, no condition --> DR[fixed Cypher drug templates]
+    V --> VR[vector path: 12 nearest statements<br/>-> document ranking<br/>MAIN SIGNAL]
+    U --> L[graph path: link condition<br/>-> COVERS title / section<br/>SECOND SIGNAL]
+    VR & L --> F[reciprocal rank fusion<br/>+ adult/child, similar-condition<br/>adjustments; current editions only]
+    F --> EV[evidence: chosen guideline(s)<br/>+ vector + full-text + graph<br/>regimens / red flags / referral]
+    EV --> AN[answer, cites evidence ids]
+    AN --> VAL{validate in code<br/>citations, numbers, misprints}
+    VAL -- ok --> R[answer + citations + graph path<br/>+ population + timings]
+    VAL -- no answer --> FB[try the vector path's<br/>own evidence]
+    FB -- answers --> R
+    FB -- no answer --> X[refuse]
+    U -- drug named, no condition --> DR[fixed Cypher drug templates]
   end
   E --> Ask
   Neo[(Neo4j AuraDB)] --- D & L & G & EV & DR
 ```
 
-All Cypher is fixed and parameterised; the LLM never writes queries.
+All Cypher is fixed and parameterised; the LLM never writes queries. The graph can add a candidate, re-order candidates and add evidence, but a failed graph step never removes a candidate or causes a refusal.
 
 ## Graph schema
 
@@ -100,58 +102,67 @@ empty `Page` or `Document` nodes, and nothing was split or duplicated to raise t
 
 ## Evaluation
 
-Expected guideline, page and an exact supporting quote were taken **from the PDFs** (every
-quote verified verbatim by code), not from the pipeline. Each held-out set was run **once**
-on frozen code (git tags) against a **vector-only baseline**. The baseline uses the same
-embeddings, the same answer prompt and the same validation, but no graph, no question parsing
-and no guideline rules. Number accuracy is checked against the **raw PDF text** of the cited
-pages.
+Expected guideline, page and an exact supporting quote come **from the PDFs** (every quote
+verified verbatim by code), not from the pipeline. Each held-out set was run **once** on frozen
+code (git tags), against a **vector-only baseline** (same embeddings, same answer prompt and
+checks; no graph, no question parsing, no guideline rules). Number accuracy is checked against
+the **raw PDF text** of the cited pages. After each round the held-out set became development
+data. Full tables: [round 1](docs/eval_round1.md), [round 2](docs/eval_round2.md),
+[round 3](docs/eval_round3.md).
 
-**Round 1** (`retrieval-frozen-v1`, 25 questions; details in [docs/eval_round1.md](docs/eval_round1.md)):
+| Held-out, first run | R1 graph-first (v1) | R1 vector-only | R2 graph-first (v2.1) | R2 vector-only | **R3 hybrid (v3)** | **R3 vector-only** |
+|---|---|---|---|---|---|---|
+| guideline hit@1 | 81.8% | 81.8% | 77.3% | 95.5% | **86.4%** | **86.4%** |
+| guideline hit@3 | 95.5% | 100% | 77.3% | 100% | **100%** | **100%** |
+| answer-or-refuse accuracy | 88% | 92% | 80% | 100% | **92%** | **92%** |
+| citation validity | 100% | 100% | 100% | 100% | 100% | 100% |
+| number accuracy | 100% | 100% | 100% | 100% | 100% | 100% |
+| median latency | 8.9 s | 4.6 s | 5.9 s | 3.1 s | 7.3 s | 4.0 s |
+| drug questions: recall of expected pages | – | – | 67.7% | 40.3% | **52.2%** | 33.3% |
+| drug questions: precision | – | – | 100% | 100% | 94.5% | 96.9% |
 
-| | System | Vector-only |
-|---|---|---|
-| guideline hit@1 | 81.8% | 81.8% |
-| guideline hit@3 | 95.5% | **100%** |
-| citation validity | 100% | 100% |
-| number accuracy | 100% | 100% |
-| abstention accuracy | 88% | **92%** |
-| median latency | 8.9 s | **4.6 s** |
+Round 3 has 25 new condition questions, 11 of them in everyday words ("white patches on the
+skin" for vitiligo, "coughing up blood" for haemoptysis), plus 5 new drug questions.
 
-**Round 2** (`retrieval-frozen-v2.1`, 25 new questions + 5 drug questions; details in [docs/eval_round2.md](docs/eval_round2.md)):
+**Where the baseline wins.**
+- In rounds 1 and 2 the graph-first design lost to vector search, decisively in round 2.
+- In round 3 the hybrid only **ties** it on condition questions, and is about 3 s slower.
+- On drug questions the baseline was more precise, and it answered a drug-class question
+  ("beta blockers") that the drug templates could not link.
 
-| | System | Vector-only |
-|---|---|---|
-| guideline hit@1 | 77.3% | **95.5%** |
-| guideline hit@3 | 77.3% | **100%** |
-| cited expected page | 77.3% | **100%** |
-| citation validity | 100% | 100% |
-| number accuracy | 100% | 100% |
-| abstention accuracy | 80% | **100%** |
-| median latency | 5.9 s | **3.1 s** |
-| *drug questions:* precision of cited pages | 100% | 100% |
-| *drug questions:* recall of expected pages | **67.7%** | 40.3% |
+**Where the graph wins.** Cross-guideline drug questions (recall 52% vs 33% in round 3, 68% vs
+40% in round 2). On the 70 development questions, the hybrid also reaches hit@3 of 100% vs
+98.3%, and it can choose adult vs child guidelines, separate similar conditions, and label each
+answer with its population.
 
-**Where the baseline wins, and why.** In round 2 the baseline was clearly better on condition
-questions. The system refuses when its strict condition linking finds no match: it accepts a
-condition only when the words match or the question uses a proven abbreviation, and it has no
-knowledge of lay synonyms. For example:
+### Why the design changed
 
-- "chickenpox" vs the STW's "varicella"
-- "alcohol withdrawal" vs "alcohol use disorder"
-- "upper GI bleeding" vs "GI bleed"
+1. **v1/v2.1 (graph-first).** The graph decided which guideline could answer. A condition had to
+   be linked by matching words (or a proven abbreviation), and only a guideline whose title or a
+   section covered it could answer. This kept wrong answers out (100% citation and number
+   accuracy, every not-covered question refused). But lay wording broke it: "chickenpox" never
+   linked to "varicella", so the system refused questions that vector search answered (round 2:
+   77% vs 95% hit@1).
+2. **v3 (hybrid).** Vector retrieval became the main path, and the graph became a second signal
+   merged by reciprocal rank fusion. A failed link can no longer refuse or remove a candidate.
+   The graph is still used where it adds structure:
+   - adult vs child guidelines
+   - superseded editions excluded
+   - similar conditions separated (Type 1/2, STEMI/NSTEMI, acute/chronic,
+     pulmonary/extrapulmonary)
+   - conflicting values from two guidelines shown side by side
+   - graph evidence (regimens, red flags, referral criteria)
+   - the drug templates
 
-The same strictness keeps wrong merges and wrong answers out. Every not-covered question was
-refused, citation validity was 100%, and number accuracy was 100%. On these sets, though, it
-cost more than it saved.
+   Refusal now uses the baseline's own decision: refuse only when the evidence does not answer.
+3. **Development check before freezing v3** (70 questions): hit@1 93.1% for both hybrid and
+   vector-only, against 89.7% for v2.1. The hybrid's hit@3 was 100% vs 98.3%, and its
+   answer-or-refuse accuracy 98.5%, equal to vector-only. Each graph step was tested on its own:
+   fusion improved hit@3, while the population and similar-condition steps changed no ranking
+   (kept, as they did no harm).
 
-The graph wins on cross-guideline drug questions (recall 67.7% vs 40.3%). It also wins on
-confusable pairs and guideline choice in round 1, where the baseline picked the
-interventional-radiology stroke STW over the neurology one.
-
-**Development set** (40 questions: the original 15 plus round 1's 25, used for fixing): 39/40
-before freezing v2. The remaining miss is a symptom-only question whose answer sits in a
-document where the matched condition is only a mention.
+**Development set** (questions used for fixing): 70 questions from the original set and rounds
+1 and 2 (`eval/dev_compare_v3.json`).
 
 ## What is and is not covered
 
@@ -192,7 +203,7 @@ python graph_stats.py           # -> docs/graph_stats.txt
 
 uvicorn api:app --port 8000     # UI at http://127.0.0.1:8000
 pytest -q tests/                # number-guard unit tests
-python eval/run_dev.py          # development set
+python eval/run_compare.py      # development set: vector-only vs v2.1 vs v3
 ```
 
 **Docker** (no PDFs in the image; secrets passed at run time):
@@ -213,18 +224,21 @@ docker run --env-file .env -p 8000:8000 icmr-qa
 
 ## Limitations
 
-- **No synonym knowledge** beyond spelling variants, curated drug synonyms and abbreviations
-  the documents define. This is the main cause of false refusals (round 2).
-- **Partial coverage.** 30 current guidelines are not yet extracted.
-- **Extraction is from an LLM.** Doses are checked against the page's text layer: 0.9–1.2% of
-  numbers are flagged `needs_review` and never quoted as verified. Numbers that exist only
-  inside images cannot be verified this way.
-- **Symptom-only questions** depend on statements linked to the right condition. If the right
-  guideline only mentions that condition, it cannot be chosen.
-- **Two documents disagree.** When they give different values, both are shown with citations,
-  but the model does not always say explicitly that they differ.
-- **Source misprints are not corrected,** only flagged (e.g. `< 15 mcg/g/min`).
-- **Latency** is 3–9 s, dominated by the two Gemini calls.
+- **The graph adds little to guideline choice.** On held-out condition questions the hybrid ties
+  vector search, and is about 3 s slower (question parsing, graph linking, larger evidence). Its
+  value is in drug questions, age-group and similar-condition handling, and auditable paths.
+- **Everyday wording still fails sometimes.** Both systems refused "thinning hair on the crown"
+  and "low sugar in a newborn" in round 3.
+- **Symptom-only questions.** These can rank a general guideline ("Fever in children") above
+  the specific one ("Acute encephalitis syndrome").
+- **Drug templates need a specific drug.** A drug class ("beta blockers") is not linked.
+- **Partial coverage.** 30 current guidelines, mostly oncology, are not yet extracted.
+- **Extraction is from an LLM.** Doses are checked against the page text layer (about 1% are
+  flagged and never quoted as verified). Numbers that exist only inside images cannot be
+  checked this way.
+- **Conflicting values.** When two documents disagree, both are shown, but the model does not
+  always say they differ.
+- **Misprints.** Source misprints are flagged, not corrected (e.g. `< 15 mcg/g/min`).
 
 ## What changes at 10 million nodes
 
@@ -252,6 +266,6 @@ docker run --env-file .env -p 8000:8000 icmr-qa
 | `classify_pages.py`, `docs/nonclinical_pages.txt` | page filter |
 | `extract.py` | Gemini extraction, number guard |
 | `normalize.py`, `load.py`, `index.py`, `graph_stats.py` | graph |
-| `qa.py`, `llm.py`, `dose_check.py`, `api.py`, `static/index.html` | question answering, API, UI |
+| `hybrid.py` (v3, served), `qa.py` (v2.1 path, helpers), `llm.py`, `dose_check.py`, `api.py`, `static/index.html` | question answering, API, UI |
 | `eval/`, `docs/eval_round*.md` | test sets, runners, results |
 | `docs/dose_flags.tsv`, `docs/merges.tsv`, `docs/merge_review.tsv` | audits for human review |
