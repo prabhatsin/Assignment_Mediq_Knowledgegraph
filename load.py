@@ -29,7 +29,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 import extract as E
-from normalize import Merger, base_key, discriminators
+from normalize import Merger, base_key, discriminators, is_abbreviation
 
 ROOT = Path(__file__).parent
 REVIEW = ROOT / "docs" / "merge_review.tsv"
@@ -107,6 +107,8 @@ def title_topics(title: str) -> list[list[str]]:
 
 def doc_population(d: dict) -> str:
     words = set(base_key(d["title"]).split())
+    if re.search(r"antenatal|post ?partum|pregnan|\bpph\b", d["title"], re.I):
+        return "pregnant"
     if d["specialty"] in CHILD_SPECIALTIES or words & {"child", "children", "paediatric",
                                                        "pediatric", "neonatal", "newborn"}:
         return "child"
@@ -292,6 +294,14 @@ def build(records: list[dict], docs: dict, pages: dict) -> tuple[Graph, Merger]:
             scored = sorted(((topic_match(topic, cid[5:]), cid) for cid in cnt), reverse=True)
             if scored and scored[0][0] >= 0.5:
                 primary |= {cid for sc, cid in scored if sc >= scored[0][0] - 0.1}
+        # a title naming two conditions ("Anxiety and OCD"): each part that is an
+        # abbreviation is matched to the condition it spells out
+        parts = re.split(r"\s+(?:and|&)\s+|/", re.sub(r"[(][^)]*[)]", "", title), flags=re.I)
+        for part in parts if len(parts) > 1 else []:
+            part = part.strip()
+            if 1 < len(part) <= 8 and part.isupper():
+                primary |= {cid for cid in cnt
+                            if any(is_abbreviation(part, n) for n in g.names[cid] | {cid[5:]})}
         if not primary:                       # no extracted condition matches the title:
             name = TITLE_TOPIC.get(doc_id) or re.sub(r"\s*\(all\)\s*", "", d["title"], flags=re.I)
             cid = f"cond:{m.key('Condition', name)}"

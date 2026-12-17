@@ -1,43 +1,43 @@
-Graph stats  2026-12-16 20:31 UTC
+Graph stats  2026-12-17 08:48 UTC
 
-total nodes             22,851   target > 14,000: PASS   AuraDB Free cap 200,000: OK
-total relationships     67,106   AuraDB Free cap 400,000: OK
+total nodes             23,133   target > 14,000: PASS   AuraDB Free cap 200,000: OK
+total relationships     68,068   AuraDB Free cap 400,000: OK
 
 nodes per label
-  Statement                7,470
-  Regimen                  3,209
-  Symptom                  2,598
-  Investigation            2,170
-  Procedure                1,818
-  RedFlag                  1,254
-  Condition                1,245
-  Drug                     1,117
-  ReferralCriterion          854
-  Page                       518
-  Section                    395
+  Statement                7,630
+  Regimen                  3,258
+  Symptom                  2,600
+  Investigation            2,184
+  Procedure                1,832
+  RedFlag                  1,260
+  Condition                1,246
+  Drug                     1,134
+  ReferralCriterion          858
+  Page                       531
+  Section                    397
   Document                   164
   Specialty                   28
   Population                   7
   CareLevel                    4
 
 relationships per type
-  MENTIONS                14,425
-  ABOUT                    8,814
-  HAS_STATEMENT            7,470
-  ON_PAGE                  7,470
-  HAS_SYMPTOM              5,586
-  INVESTIGATED_BY          5,141
-  APPLIES_TO               4,463
-  RECOMMENDS               3,378
-  USES_DRUG                3,378
-  HAS_RED_FLAG             2,030
-  REFER_WHEN               1,206
+  MENTIONS                14,527
+  ABOUT                    8,996
+  HAS_STATEMENT            7,630
+  ON_PAGE                  7,630
+  HAS_SYMPTOM              5,602
+  INVESTIGATED_BY          5,198
+  APPLIES_TO               4,593
+  RECOMMENDS               3,435
+  USES_DRUG                3,435
+  HAS_RED_FLAG             2,043
+  REFER_WHEN               1,210
   AT_LEVEL                 1,042
-  SUBTYPE_OF                 703
-  COVERS                     702
-  HAS_PAGE                   518
-  HAS_SECTION                395
-  CONTRAINDICATES            221
+  SUBTYPE_OF                 706
+  COVERS                     704
+  HAS_PAGE                   531
+  HAS_SECTION                397
+  CONTRAINDICATES            225
   IN_SPECIALTY               164
 
 orphan nodes (no relationships)             0   target 0: PASS
@@ -45,4 +45,4 @@ statements with no page link                0   target 0: PASS
 duplicate ids                               0   target 0: PASS
 nodes without an id                         0
 clinical relationships missing doc_id/page/statement_id    0   target 0: PASS
-statements flagged needs_review            57 of 7,470
+statements flagged needs_review            57 of 7,630

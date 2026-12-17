@@ -1,0 +1,22 @@
+kind	drug	dose_as_printed	issue	statement_id
+implausible	dobutamine	< 15 mcg/g/min	'15 ug/g/min': dose per gram (ug/g/min)	stw-v4-pediatric-cardiology-pediatric-heart-failure:p2:s25
+implausible	dopamine	< 15 mcg/g/min	'15 ug/g/min': dose per gram (ug/g/min)	stw-v4-pediatric-cardiology-pediatric-heart-failure:p2:s25
+missing	Amox/Clav	625	'625' has no unit	stw-v1-nephrology-urinary-tract-infection-uti:p1:s14
+missing	Ceftriaxone	500	'500' has no unit	gl-national-treatment-guidelines-antimicrobial-use-2025:p50:s1
+missing	Cefurixime	500	'500' has no unit	stw-v1-nephrology-urinary-tract-infection-uti:p1:s13
+missing	Ciprofloxacin	500	'500' has no unit	stw-v1-nephrology-urinary-tract-infection-uti:p1:s13
+missing	Clindamycin	600	'600' has no unit	gl-national-treatment-guidelines-antimicrobial-use-2025:p48:s2
+missing	Clindamycin	600	'600' has no unit	gl-national-treatment-guidelines-antimicrobial-use-2025:p51:s5
+missing	Imipenem-cilastatin	500	'500' has no unit	gl-national-treatment-guidelines-antimicrobial-use-2025:p65:s10
+missing	Inj Piperacillin-tazobactam	4.5	'4.5' has no unit	gl-national-treatment-guidelines-antimicrobial-use-2025:p65:s7
+missing	Levofloxacin	250	'250' has no unit	stw-v1-nephrology-urinary-tract-infection-uti:p1:s8
+missing	Norfloxacin	400	'400' has no unit	stw-v1-nephrology-urinary-tract-infection-uti:p1:s8
+missing	Penicillin V	250-500	'250-500' has no unit	gl-national-treatment-guidelines-antimicrobial-use-2025:p60:s1
+missing	Piperacillin-tazobactam	3.375	'3.375' has no unit	gl-national-treatment-guidelines-antimicrobial-use-2025:p81:s5
+missing	Polymyxin B	15,00,000 units loading and then 7,50,000	'750000' has no unit	gl-national-treatment-guidelines-antimicrobial-use-2025:p32:s3
+missing	Polymyxin B	7,50,000	'750000' has no unit	gl-national-treatment-guidelines-antimicrobial-use-2025:p75:s12
+missing	adrenaline	< 0.1	'0.1' has no unit	stw-v4-pediatric-cardiology-pediatric-heart-failure:p2:s25
+missing	cephalexin	250	'250' has no unit	stw-v1-nephrology-urinary-tract-infection-uti:p1:s17
+missing	colistin	10 mg of CMS or colistimethate sodium (about 125 000 IU CMS; 3.75 mg CBA)	'125' has no unit	gl-national-treatment-guidelines-antimicrobial-use-2025:p29:s4
+missing	rapid/short acting insulin	20″%	'20' has no unit	gl-guidelines-for-management-of-type-1-diabetes:p136:s12
+missing	rapid/short acting insulin	20″%	'20' has no unit	gl-guidelines-for-management-of-type-1-diabetes:p136:s13

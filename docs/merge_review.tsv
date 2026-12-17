@@ -74,6 +74,7 @@ Condition	CCHD	critical heart disease in the newborn	page lists it as an alias b
 Condition	CHD	critical heart disease in the newborn	page lists it as an alias but it is not an abbreviation; not merged
 Condition	CHF	heart failure	page lists it as an alias but it is not an abbreviation; not merged
 Condition	CIDP	chronic inflammatory demyelinating neuropathy	page lists it as an alias but it is not an abbreviation; not merged
+Condition	CKD	diabetic nephropathy	page lists it as an alias but it is not an abbreviation; not merged
 Condition	CLABSI	central line associated bloodstream infection	page lists it as an alias but it is not an abbreviation; not merged
 Condition	CMV	cmv infection	page lists it as an alias but it is not an abbreviation; not merged
 Condition	CMV	cmv retinitis	page lists it as an alias but it is not an abbreviation; not merged
@@ -107,6 +108,7 @@ Condition	Chronic spontaneous	chronic spontaneous urticaria	page lists it as an 
 Condition	Cirrhosis	chronic liver disease	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Clean incised wounds	clean incised wounds stroke cuts sharp cuts involving only skin	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Clinical Diabetes	diabetes	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Clostridium difficile	clostridium difficile infection	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Common Infectious Disease Syndromes	infectious disease syndromes	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Common cold	rhinitis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Common cold	rhinitis common cold	page lists it as an alias but it is not an abbreviation; not merged
@@ -149,6 +151,7 @@ Condition	Dermatitis	eczema dermatitis	page lists it as an alias but it is not a
 Condition	Diabetes	type 1 diabetes	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Diabetes	type 2 diabetes	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Diabetes Retinopathy	diabetic retinopathy	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Diabetic Neuropathy	autonomic neuropathy	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Diabetic dyslipidemia	dyslipidemia	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Diabetic kidney disease	diabetic nephropathy	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Diabetic peripheral neuropathy with loss of protective sensation	neuropathy loss of protective sensation	page lists it as an alias but it is not an abbreviation; not merged
@@ -253,6 +256,7 @@ Condition	Impaired Fasting Glucose	prediabetes	page lists it as an alias but it 
 Condition	Impaired Glucose tolerance	prediabetes	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Impaired fasting glucose	prediabetes	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Impaired glucose tolerance	prediabetes	page lists it as an alias but it is not an abbreviation; not merged
+Condition	Impaired hypoglycemia awareness	hypoglycemia unawareness	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Impetigo – extensive skin involvement, bullous disease and/or lymphadenopathy	impetigo	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Impetigo – localised skin involvement	impetigo	page lists it as an alias but it is not an abbreviation; not merged
 Condition	Implant-related infections	orthopedic implant associated infection	page lists it as an alias but it is not an abbreviation; not merged
@@ -424,6 +428,7 @@ Condition	T1	type 1 diabetes	page lists it as an alias but it is not an abbrevia
 Condition	T1 diabetes	diabetes type 1	page lists it as an alias but it is not an abbreviation; not merged
 Condition	T1, T2, N0, N1, M0	early breast cancer	page lists it as an alias but it is not an abbreviation; not merged
 Condition	T1DM	complications associated with type 1 diabetes	page lists it as an alias but it is not an abbreviation; not merged
+Condition	T1DM	diabetes	page lists it as an alias but it is not an abbreviation; not merged
 Condition	T1DM	type 1 diabetes	page lists it as an alias but it is not an abbreviation; not merged
 Condition	T1DM	youth onset t1dm	page lists it as an alias but it is not an abbreviation; not merged
 Condition	T1DN	diabetic nephropathy in type 1 diabetes	page lists it as an alias but it is not an abbreviation; not merged
@@ -505,6 +510,8 @@ Condition	brittle diabetes	type 1 diabetes	page lists it as an alias but it is n
 Condition	bullous (BI)	impetigo	page lists it as an alias but it is not an abbreviation; not merged
 Condition	burn	burn wound	page lists it as an alias but it is not an abbreviation; not merged
 Condition	cHCC-CC	combined hepatocellular cholangiocarcinoma	page lists it as an alias but it is not an abbreviation; not merged
+Condition	cad	coronary artery disease | cardiovascular disease	abbreviation of two different conditions; not merged
+Condition	can	cardiac autonomic neuropathy | cardiovascular autonomic neuropathy	abbreviation of two different conditions; not merged
 Condition	candidemia	invasive candidiasis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	candiduria	urinary tract candidiasis	page lists it as an alias but it is not an abbreviation; not merged
 Condition	carcinoma of the breast	breast cancer	page lists it as an alias but it is not an abbreviation; not merged
@@ -517,6 +524,7 @@ Condition	chorio amnionitis	chorioamnionitis	similar spelling: needs review
 Condition	chronic Charcot foot	charcot neuroarthropathy	page lists it as an alias but it is not an abbreviation; not merged
 Condition	chronic Chlamydia conjunctivitis	trachoma	page lists it as an alias but it is not an abbreviation; not merged
 Condition	chronic hypertension	hypertension in pregnancy	page lists it as an alias but it is not an abbreviation; not merged
+Condition	chronic kidney disease	diabetic nephropathy	page lists it as an alias but it is not an abbreviation; not merged
 Condition	chronic sinusitis with nasal polypi	chronic sinusitis without nasal polypi	similar spelling: needs review
 Condition	claw toes	toe deformities	page lists it as an alias but it is not an abbreviation; not merged
 Condition	clinical depression	depression	page lists it as an alias but it is not an abbreviation; not merged
@@ -628,14 +636,17 @@ Condition	prediabetes stage	prediabetes	page lists it as an alias but it is not 
 Condition	preeclampsia	hypertension in pregnancy	page lists it as an alias but it is not an abbreviation; not merged
 Condition	primarily small-fiber neuropathy	small fiber neuropathy	page lists it as an alias but it is not an abbreviation; not merged
 Condition	proliferative diabetic retinopathy	diabetic retinopathy	page lists it as an alias but it is not an abbreviation; not merged
+Condition	proliferative retinopathy	diabetic retinopathy	page lists it as an alias but it is not an abbreviation; not merged
 Condition	renal insufficiency	renal impairment	page lists it as an alias but it is not an abbreviation; not merged
 Condition	retinitis	cmv reactivation or disease	page lists it as an alias but it is not an abbreviation; not merged
+Condition	retinopathy	diabetic retinopathy	page lists it as an alias but it is not an abbreviation; not merged
 Condition	retropharyngeal abscess	head and neck abscesses	page lists it as an alias but it is not an abbreviation; not merged
 Condition	roadside wounds	contused lacerated wounds contaminated wound	page lists it as an alias but it is not an abbreviation; not merged
 Condition	second degree superficial	second degree burn	page lists it as an alias but it is not an abbreviation; not merged
 Condition	secondary hypothyroidism	central hypothyroidism	page lists it as an alias but it is not an abbreviation; not merged
 Condition	sepsis	septicemia	page lists it as an alias but it is not an abbreviation; not merged
 Condition	severe hypoglycemia	hypoglycemia	page lists it as an alias but it is not an abbreviation; not merged
+Condition	severe non-proliferative retinopathy	diabetic retinopathy	page lists it as an alias but it is not an abbreviation; not merged
 Condition	severe osteoporosis	fragility fractures	page lists it as an alias but it is not an abbreviation; not merged
 Condition	sharp cuts involving only skin	clean incised wounds stroke cuts sharp cuts involving only skin	page lists it as an alias but it is not an abbreviation; not merged
 Condition	shunt infection	csf shunt infection	page lists it as an alias but it is not an abbreviation; not merged

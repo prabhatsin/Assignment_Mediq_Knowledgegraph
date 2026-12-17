@@ -28,7 +28,9 @@ EMBED_MODEL = os.getenv("EMBED_MODEL", "gemini-embedding-2")
 EMBED_DIM = 768
 # USD per 1M tokens (ai.google.dev pricing, checked 2026-12-16)
 PRICE_IN, PRICE_OUT, PRICE_EMBED = 1.50, 7.50, 0.20
-PHASE4_LIMIT = float(os.getenv("PHASE4_BUDGET_USD", "2.0"))
+# Current round's cap (round 2 of Phase 4: $1.50 for fixes, evaluation and extraction)
+SPEND_LEDGER = os.getenv("SPEND_LEDGER", "phase4-round2")
+PHASE4_LIMIT = float(os.getenv("SPEND_LIMIT_USD", "1.50"))
 
 
 class SpendLimit(RuntimeError):
@@ -65,7 +67,7 @@ class Ledger:
             self.path.write_text(json.dumps(d, indent=1))
 
 
-LEDGER = Ledger("phase4", PHASE4_LIMIT)
+LEDGER = Ledger(SPEND_LEDGER, PHASE4_LIMIT)
 _client = None
 
 

@@ -387,7 +387,6 @@ gl-consensus-and-evidence-based-inosa-guidelines-2014	p25	references	49 author-i
 gl-consensus-and-evidence-based-inosa-guidelines-2014	p30	references	heading: 'INOSA Guidelines 3.8 References: 1. Young T, Finn L, Peppard'
 gl-consensus-and-evidence-based-inosa-guidelines-2014	p31	references	75 author-initial patterns, 18 years
 gl-consensus-and-evidence-based-inosa-guidelines-2014	p32	references	68 author-initial patterns, 16 years
-gl-consensus-and-evidence-based-inosa-guidelines-2014	p49	references	53 author-initial patterns, 19 years
 gl-consensus-and-evidence-based-inosa-guidelines-2014	p50	references	76 author-initial patterns, 17 years
 gl-consensus-and-evidence-based-inosa-guidelines-2014	p51	references	49 author-initial patterns, 17 years
 gl-consensus-and-evidence-based-inosa-guidelines-2014	p63	references	heading: 'First Edition-2014 53 | P a g e 5.6 References'
@@ -459,4 +458,3 @@ gl-national-treatment-guidelines-antimicrobial-use-2025	p72	references	heading: 
 gl-national-treatment-guidelines-antimicrobial-use-2025	p95	references	heading: '88 For etiological agent of Diphtheria, see Annexure B.13.2 '
 gl-national-treatment-guidelines-antimicrobial-use-2025	p103	references	heading: '96 References: 1. Tahmasebi, E.; Keshvad, A.; Alam, M.; Abba'
 gl-national-treatment-guidelines-antimicrobial-use-2025	p114	references	heading: '107 References: 1. Mehta Y (2024) Challenges in the Diagnosi'
-gl-national-treatment-guidelines-antimicrobial-use-2025	p117	references	70 author-initial patterns, 12 years

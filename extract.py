@@ -475,6 +475,7 @@ def main() -> None:
     g.add_argument("--all", action="store_true")
     g.add_argument("--docs", nargs="+")
     ap.add_argument("--type", choices=["STW", "guideline"], help="only this document type")
+    ap.add_argument("--pages", type=int, nargs="+", help="only these page numbers (with --docs)")
     ap.add_argument("--budget", type=float, help="stop before spending more than this (USD)")
     ap.add_argument("--name", help="output name (default: pilot/all/docs)")
     ap.add_argument("--dry-run", action="store_true")
@@ -484,6 +485,8 @@ def main() -> None:
     docs, targets = load_targets(ids)
     if args.type:
         targets = [t for t in targets if docs[t["doc_id"]]["type"] == args.type]
+    if args.pages:
+        targets = [t for t in targets if t["page"] in set(args.pages)]
     todo = Counter()
     for t in targets:
         d = docs[t["doc_id"]]

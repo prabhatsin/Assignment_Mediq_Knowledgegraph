@@ -80,6 +80,12 @@ def classify(text: str, page_no: int, has_text: bool, quality: float, page) -> t
             and len(re.findall(r"et al", text, re.I)) >= 4:
         return "references", "citation-dense page"
     authors, years = len(AUTHOR.findall(text)), len(re.findall(r"\b(19|20)\d{2}\b", text))
+    # a page that starts a new numbered section with clinical text after the heading
+    # stays clinical even if it opens with the previous section's references
+    heads = [m.end() for m in re.finditer(r"(?m)^\s*\d{1,2}(?:\.\d{1,2}){1,3}\.?\s+[A-Z][^\n]{2,90}$", text)]
+    if heads and len(CLINICAL_CUES.findall(text[heads[-1]:])) >= 3 and \
+            not re.search(r"(?i)^\W*references", text[heads[-1]:].strip()[:30]):
+        return "clinical", "new numbered section with clinical text after the heading"
     # pure citation pages only: a page that opens with clinical text and ends with the
     # chapter's references stays clinical
     if authors >= 12 and years >= 12 and authors / max(len(words), 1) > 0.03 \
