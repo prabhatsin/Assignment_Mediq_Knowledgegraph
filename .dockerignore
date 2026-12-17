@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+.git/
+__pycache__/
+*.pyc
+data/pdfs/
+data/cache/
+data/*.log
+data/candidates.json
+data/ask_counter.json
+*.pdf
+Neo4j-*.txt
+eval/*results*.json

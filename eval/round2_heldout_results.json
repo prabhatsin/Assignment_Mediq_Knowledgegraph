@@ -1,0 +1,4725 @@
+{
+ "summary": [
+  {
+   "system": "system",
+   "questions": 25,
+   "hit@1": 77.3,
+   "hit@3": 77.3,
+   "cited expected page": 77.3,
+   "citation validity": 100.0,
+   "citations": 18,
+   "number accuracy": 100.0,
+   "numbers": 48,
+   "abstention accuracy": 80.0,
+   "median latency s": 5.88
+  },
+  {
+   "system": "vector-only",
+   "questions": 25,
+   "hit@1": 95.5,
+   "hit@3": 100.0,
+   "cited expected page": 100.0,
+   "citation validity": 100.0,
+   "citations": 30,
+   "number accuracy": 100.0,
+   "numbers": 72,
+   "abstention accuracy": 100.0,
+   "median latency s": 3.09
+  }
+ ],
+ "drug_summary": [
+  {
+   "system": "system",
+   "questions": 5,
+   "precision (cited page mentions the drug)": 100.0,
+   "cited pages": 52,
+   "recall of expected pages": 67.7,
+   "citation validity": 100.0,
+   "answered": 5,
+   "median latency s": 2.44
+  },
+  {
+   "system": "vector-only",
+   "questions": 5,
+   "precision (cited page mentions the drug)": 100.0,
+   "cited pages": 28,
+   "recall of expected pages": 40.3,
+   "citation validity": 100.0,
+   "answered": 5,
+   "median latency s": 3.89
+  }
+ ],
+ "results": {
+  "system": [
+   {
+    "q": {
+     "id": "N01",
+     "kind": "direct",
+     "question": "How is acute severe hyponatraemia corrected?",
+     "expected": [
+      [
+       "stw-v3-endocrinology-hyponatremia",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Emergency correction with hypertonic 3% saline 1-2 ml/kg/hr",
+     "quote_source": "stw-v3-endocrinology-hyponatremia p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "For severe hyponatremia (< 125 mmol/L) that is acute (< 48 hours) with severe symptoms, emergency correction is initiated with hypertonic 3% saline at 1-2 ml/kg/hr until a safe Na target to a total of 4-6 mM is reached, which is sufficient to alleviate severe symptoms. [Hyponatremia, 2022, p. 1] Severe symptoms to assess for include vomiting, seizures, obtundation, coma, respiratory distress, and unstable gait/falls. [Hyponatremia, 2022, p. 1] After this initial increase, corrective guidelines for chronic hyponatremia are appropriate. [Hyponatremia, 2022, p. 1] Rapid correction of sodium is not advisable because it may lead to central pontine myelinosis. [Hyponatremia, 2022, p. 1] Applies to: Hyponatremia (2022): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Hyponatremia",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567243_approach_to_hyponatremia.pdf#page=1",
+       "doc_id": "stw-v3-endocrinology-hyponatremia",
+       "statement_ids": [
+        "stw-v3-endocrinology-hyponatremia:p1:s13",
+        "stw-v3-endocrinology-hyponatremia:p1:s11",
+        "stw-v3-endocrinology-hyponatremia:p1:s12",
+        "stw-v3-endocrinology-hyponatremia:p1:s13",
+        "stw-v3-endocrinology-hyponatremia:p1:s18"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v3-endocrinology-hyponatremia",
+      "stw-v3-endocrinology-hyponatremia"
+     ],
+     "reason": "answered",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 661,
+      "understand": 3102,
+      "link": 1972,
+      "choose_guideline": 97,
+      "evidence": 445,
+      "answer_and_validate": 3473,
+      "total": 9096
+     },
+     "latency_s": 9.1
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N02",
+     "kind": "direct",
+     "question": "What blood pressure target is advised for adults with hypertension who also have diabetes or established cardiovascular disease?",
+     "expected": [
+      [
+       "stw-v1-cardiology-hypertension-in-adults",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Diabetes mellitus, CKD, or established CVD: SBP <130 and DBP <80 mmHg",
+     "quote_source": "stw-v1-cardiology-hypertension-in-adults p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "In adults, the blood pressure control target for patients with diabetes mellitus, CKD, or established CVD is SBP <130 and DBP <80 mmHg (optimal target if tolerated). [Hypertension in Adults, 2019, p. 1] Applies to: Hypertension in Adults (2019): adults.",
+     "citations": [
+      {
+       "document": "Hypertension in Adults",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1778941063_hypertensioninadults_final.pdf#page=1",
+       "doc_id": "stw-v1-cardiology-hypertension-in-adults",
+       "statement_ids": [
+        "stw-v1-cardiology-hypertension-in-adults:p1:s11"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v1-cardiology-hypertension-in-adults",
+      "stw-v1-cardiology-hypertension-in-adults",
+      "gl-guidelines-for-management-of-type-2-diabetes"
+     ],
+     "reason": "answered",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 483,
+      "understand": 2020,
+      "link": 1157,
+      "choose_guideline": 77,
+      "evidence": 238,
+      "answer_and_validate": 2391,
+      "total": 5889
+     },
+     "latency_s": 5.89
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N03",
+     "kind": "direct",
+     "question": "Which anticoagulants are preferred in atrial fibrillation?",
+     "expected": [
+      [
+       "stw-v1-cardiology-atrial-fibrillation",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Direct oral anticoagulants (DOAC)",
+     "quote_source": "stw-v1-cardiology-atrial-fibrillation p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "For anti-coagulation in atrial fibrillation, choose Direct oral anticoagulants (DOAC). [Atrial Fibrillation, 2019, p. 1] At a tertiary centre, start NOAC (Non-Vitamin K antagonist Oral Anticoagulants). [Atrial Fibrillation, 2019, p. 1] Use VKA only if severe M.S or metallic valve is present. [Atrial Fibrillation, 2019, p. 1] Applies to: Atrial Fibrillation (2019): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Atrial Fibrillation",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823343_cardiology_1-1.pdf#page=1",
+       "doc_id": "stw-v1-cardiology-atrial-fibrillation",
+       "statement_ids": [
+        "stw-v1-cardiology-atrial-fibrillation:p1:s10",
+        "stw-v1-cardiology-atrial-fibrillation:p1:s18",
+        "stw-v1-cardiology-atrial-fibrillation:p1:s10"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v1-cardiology-atrial-fibrillation",
+      "stw-v1-cardiology-atrial-fibrillation"
+     ],
+     "reason": "answered",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 501,
+      "understand": 2367,
+      "link": 693,
+      "choose_guideline": 91,
+      "evidence": 194,
+      "answer_and_validate": 2323,
+      "total": 5670
+     },
+     "latency_s": 5.67
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "N04",
+     "kind": "direct",
+     "question": "Which vitamin is given during alcohol withdrawal management and at what dose?",
+     "expected": [
+      [
+       "stw-v1-psychiatry-alcohol-use-disorder",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Thiamine 100 mg OD",
+     "quote_source": "stw-v1-psychiatry-alcohol-use-disorder p1"
+    },
+    "r": {
+     "abstained": true,
+     "answer": "Not covered in the ICMR documents I have.",
+     "citations": [],
+     "ranked": [],
+     "reason": "no condition in the graph matches 'alcohol withdrawal'",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 481,
+      "understand": 2268,
+      "link": 685,
+      "total": 2954
+     },
+     "latency_s": 2.95
+    },
+    "s": {
+     "hit1": false,
+     "hit3": false,
+     "abstain_ok": false,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "N05",
+     "kind": "direct",
+     "question": "What is the terbinafine regimen for fungal nail infection?",
+     "expected": [
+      [
+       "stw-v3-dermatology-dermatophytosis",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Tab Terbinafine 250mg BD (6 weeks for fingernails and 12 weeks for toenails)",
+     "quote_source": "stw-v3-dermatology-dermatophytosis p1"
+    },
+    "r": {
+     "abstained": true,
+     "answer": "Not covered in the ICMR documents I have.",
+     "citations": [],
+     "ranked": [],
+     "reason": "no guideline is about the linked condition, and no statement names it with a treatment or recommendation (only mentions)",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 512,
+      "understand": 2179,
+      "link": 772,
+      "choose_guideline": 199,
+      "total": 3151
+     },
+     "latency_s": 3.15
+    },
+    "s": {
+     "hit1": false,
+     "hit3": false,
+     "abstain_ok": false,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "N06",
+     "kind": "direct",
+     "question": "How often should people with diabetes be screened for diabetic retinopathy?",
+     "expected": [
+      [
+       "stw-v3-ophthalmology-diabetic-retinopathy",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "thereafter annually or more frequently as required by the retinopathy grade",
+     "quote_source": "stw-v3-ophthalmology-diabetic-retinopathy p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "Every newly diagnosed diabetic should be screened for retinopathy at the point of detection of diabetes and thereafter annually or more frequently as required by the retinopathy grade. [Diabetic Retinopathy, 2022, p. 1] If diabetic macular edema is absent, review should be conducted in 1 year. [Diabetic Retinopathy, 2022, p. 1] Applies to: Diabetic Retinopathy (2022): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Diabetic Retinopathy",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569102_diabetic_retinopathy.pdf#page=1",
+       "doc_id": "stw-v3-ophthalmology-diabetic-retinopathy",
+       "statement_ids": [
+        "stw-v3-ophthalmology-diabetic-retinopathy:p1:s2",
+        "stw-v3-ophthalmology-diabetic-retinopathy:p1:s14"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v3-ophthalmology-diabetic-retinopathy",
+      "stw-v3-ophthalmology-diabetic-retinopathy",
+      "gl-guidelines-for-management-of-type-2-diabetes"
+     ],
+     "reason": "answered",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 467,
+      "understand": 1902,
+      "link": 641,
+      "choose_guideline": 154,
+      "evidence": 207,
+      "answer_and_validate": 3073,
+      "total": 5982
+     },
+     "latency_s": 5.98
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N07",
+     "kind": "direct",
+     "question": "How soon after injury should antibiotics be given for an open fracture?",
+     "expected": [
+      [
+       "stw-v4-orthopaedics-open-fractures",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "ideally within 1 hour of injury",
+     "quote_source": "stw-v4-orthopaedics-open-fractures p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "Early administration of antibiotics is ideally within 1 hour of injury. [Open Fractures, 2024, p. 1] Applies to: Open Fractures (2024): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Open Fractures",
+       "year": 2024,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_9_open_fracture.pdf#page=1",
+       "doc_id": "stw-v4-orthopaedics-open-fractures",
+       "statement_ids": [
+        "stw-v4-orthopaedics-open-fractures:p1:s6"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v4-orthopaedics-open-fractures",
+      "stw-v4-orthopaedics-open-fractures"
+     ],
+     "reason": "answered",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 517,
+      "understand": 1818,
+      "link": 677,
+      "choose_guideline": 76,
+      "evidence": 202,
+      "answer_and_validate": 1883,
+      "total": 4659
+     },
+     "latency_s": 4.66
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N08",
+     "kind": "direct",
+     "question": "What is the oral acyclovir dose for chickenpox in adults?",
+     "expected": [
+      [
+       "stw-v3-dermatology-varicella-and-herpes",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Oral Acyclovir- 800mg, 5 times a day for 5-7 days",
+     "quote_source": "stw-v3-dermatology-varicella-and-herpes p1"
+    },
+    "r": {
+     "abstained": true,
+     "answer": "Not covered in the ICMR documents I have.",
+     "citations": [],
+     "ranked": [],
+     "reason": "no condition in the graph matches 'chickenpox'",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 479,
+      "understand": 1518,
+      "link": 786,
+      "total": 2304
+     },
+     "latency_s": 2.31
+    },
+    "s": {
+     "hit1": false,
+     "hit3": false,
+     "abstain_ok": false,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "N09",
+     "kind": "direct",
+     "question": "What proton pump inhibitor regimen is given in acute upper gastrointestinal bleeding?",
+     "expected": [
+      [
+       "stw-v3-gastroenterology-gastrointestinal-bleed-part-a",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Inj. Pantoprazole or Esomeprazole 80 mg I.V. stat, followed by 40 mg 12 hourly",
+     "quote_source": "stw-v3-gastroenterology-gastrointestinal-bleed-part-a p1"
+    },
+    "r": {
+     "abstained": true,
+     "answer": "Not covered in the ICMR documents I have.",
+     "citations": [],
+     "ranked": [],
+     "reason": "no condition in the graph matches 'acute upper gastrointestinal bleeding'",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 500,
+      "understand": 3443,
+      "link": 702,
+      "total": 4146
+     },
+     "latency_s": 4.15
+    },
+    "s": {
+     "hit1": false,
+     "hit3": false,
+     "abstain_ok": false,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "N10",
+     "kind": "direct",
+     "question": "What is the starting dose of donepezil in dementia?",
+     "expected": [
+      [
+       "stw-v1-neurology-dementia",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Donepezil: 5 mg once after breakfast x 1 month, then 10 mg",
+     "quote_source": "stw-v1-neurology-dementia p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "For cognition in Alzheimers dementia, Donepezil is administered at a starting dose of 5 mg once after breakfast for 1 month, followed by 10 mg after breakfast. [Dementia, 2019, p. 1] Applies to: Dementia (2019): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Dementia",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_dementia.pdf#page=1",
+       "doc_id": "stw-v1-neurology-dementia",
+       "statement_ids": [
+        "stw-v1-neurology-dementia:p1:s28"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v1-neurology-dementia",
+      "stw-v1-neurology-dementia"
+     ],
+     "reason": "answered",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 845,
+      "understand": 2626,
+      "link": 825,
+      "choose_guideline": 78,
+      "evidence": 178,
+      "answer_and_validate": 2165,
+      "total": 5877
+     },
+     "latency_s": 5.88
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N11",
+     "kind": "direct",
+     "question": "Which IV antibiotics are given for severe pneumonia in children aged 2 to 59 months?",
+     "expected": [
+      [
+       "stw-v1-paediatrics-severe-pneumonia",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Ampicillin 100-200mg/kg in four divided doses + Gentamicin 5-7.5 mg/kg",
+     "quote_source": "stw-v1-paediatrics-severe-pneumonia p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "In children: For children 2-59 months with severe pneumonia, give IV Ampicillin 100-200mg/kg in four divided doses plus Gentamicin 5-7.5 mg/kg as single dose daily. [Severe pneumonia, 2019, p. 1] In children: If Staphylococcal pneumonia is suspected at any age, add IV Cloxacillin or IV Amoxiclavulanic acid. [Severe pneumonia, 2019, p. 1] Applies to: Severe pneumonia (2019): children.",
+     "citations": [
+      {
+       "document": "Severe pneumonia",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952336_paediatrics_severe_pneumonia.pdf#page=1",
+       "doc_id": "stw-v1-paediatrics-severe-pneumonia",
+       "statement_ids": [
+        "stw-v1-paediatrics-severe-pneumonia:p1:s22",
+        "stw-v1-paediatrics-severe-pneumonia:p1:s24"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v1-paediatrics-severe-pneumonia",
+      "stw-v1-paediatrics-severe-pneumonia"
+     ],
+     "reason": "answered",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 827,
+      "understand": 3154,
+      "link": 610,
+      "choose_guideline": 95,
+      "evidence": 217,
+      "answer_and_validate": 2705,
+      "total": 6783
+     },
+     "latency_s": 6.78
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N12",
+     "kind": "direct",
+     "question": "When should IVIG be started in Kawasaki disease?",
+     "expected": [
+      [
+       "stw-v4-pediatric-cardiology-kawasaki-disease",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "ideally within 10 days of fever onset",
+     "quote_source": "stw-v4-pediatric-cardiology-kawasaki-disease p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "In children: IVIG should be started as soon as possible (ideally within 10 days of fever onset) in those who meet diagnostic criteria. [Kawasaki Disease, 2024, p. 1] In children: IVIG is also indicated even after 10 days of illness if evidence of systemic inflammation is present (elevated ESR/ CRP) with fever. [Kawasaki Disease, 2024, p. 1] In children: IVIG should be started in recurrent KD (repeat episode after complete resolution of previous episode). [Kawasaki Disease, 2024, p. 1] In children: Unavailability of ECHO should not delay IVIG if diagnostic criteria are met. [Kawasaki Disease, 2024, p. 1] Applies to: Kawasaki Disease (2024): children. No age or group was given in the question; this guideline is for children only.",
+     "citations": [
+      {
+       "document": "Kawasaki Disease",
+       "year": 2024,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651146_4_kawasaki_disease_new.pdf#page=1",
+       "doc_id": "stw-v4-pediatric-cardiology-kawasaki-disease",
+       "statement_ids": [
+        "stw-v4-pediatric-cardiology-kawasaki-disease:p1:s16",
+        "stw-v4-pediatric-cardiology-kawasaki-disease:p1:s16",
+        "stw-v4-pediatric-cardiology-kawasaki-disease:p1:s16",
+        "stw-v4-pediatric-cardiology-kawasaki-disease:p1:s16"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v4-pediatric-cardiology-kawasaki-disease",
+      "stw-v4-pediatric-cardiology-kawasaki-disease"
+     ],
+     "reason": "answered",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 455,
+      "understand": 2913,
+      "link": 749,
+      "choose_guideline": 78,
+      "evidence": 200,
+      "answer_and_validate": 2819,
+      "total": 6771
+     },
+     "latency_s": 6.77
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N13",
+     "kind": "direct",
+     "question": "What is the dose of benzathine penicillin for secondary prophylaxis of rheumatic fever?",
+     "expected": [
+      [
+       "stw-v4-pediatric-cardiology-acute-rheumatic-fever",
+       [
+        2
+       ]
+      ]
+     ],
+     "quote": "≤27kg 6,00,000U",
+     "quote_source": "stw-v4-pediatric-cardiology-acute-rheumatic-fever p2"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "In children: for secondary prophylaxis, the intramuscular dose of Benzathine penicillin (Penicillin G) is 6,00,000U for weight ≤27kg, and 12,00,000U for weight >27kg. [Acute Rheumatic Fever, 2024, p. 2] According to the national antimicrobial guidelines: for secondary prophylaxis of Rheumatic fever, the recommended regimen is an injection of 0.6-1.2 million units of Benzathine penicillin G intramuscularly every 3 weeks. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 24] Applies to: Acute Rheumatic Fever (2024): children; National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0) (2025): all ages (not age-specific). No age was given; the answer covers both the adult and the child guideline.",
+     "citations": [
+      {
+       "document": "Acute Rheumatic Fever",
+       "year": 2024,
+       "page": 2,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_1_acute_rheumatic_fever.pdf#page=2",
+       "doc_id": "stw-v4-pediatric-cardiology-acute-rheumatic-fever",
+       "statement_ids": [
+        "stw-v4-pediatric-cardiology-acute-rheumatic-fever:p2:s16"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 24,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=24",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p24:s5"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v4-pediatric-cardiology-acute-rheumatic-fever",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025",
+      "stw-v4-pediatric-cardiology-acute-rheumatic-fever",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025"
+     ],
+     "reason": "answered",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 518,
+      "understand": 2159,
+      "link": 709,
+      "choose_guideline": 89,
+      "evidence": 503,
+      "answer_and_validate": 2706,
+      "total": 6173
+     },
+     "latency_s": 6.17
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true,
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N14",
+     "kind": "direct",
+     "question": "How much ORS should a child under 2 years get after each loose stool?",
+     "expected": [
+      [
+       "stw-v1-paediatrics-diarrhea",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Upto 2 yrs → 50 -100 ml",
+     "quote_source": "stw-v1-paediatrics-diarrhea p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "In children up to 2 years with no dehydration (Plan A), administer 50-100 ml of WHO ORS after each loose stool. [Diarrhea, 2019, p. 1] This should be given in frequent small sips using a spoon or cup. [Diarrhea, 2019, p. 1] If the child vomits, wait 10 minutes and then continue slowly. [Diarrhea, 2019, p. 1] Applies to: Diarrhea (2019): children.",
+     "citations": [
+      {
+       "document": "Diarrhea",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_diarrhea.pdf#page=1",
+       "doc_id": "stw-v1-paediatrics-diarrhea",
+       "statement_ids": [
+        "stw-v1-paediatrics-diarrhea:p1:s9",
+        "stw-v1-paediatrics-diarrhea:p1:s9",
+        "stw-v1-paediatrics-diarrhea:p1:s9"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v1-paediatrics-diarrhea",
+      "stw-v1-paediatrics-diarrhea",
+      "stw-v1-paediatrics-severe-acute-malnutrition-sam"
+     ],
+     "reason": "answered",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 516,
+      "understand": 1845,
+      "link": 245,
+      "choose_guideline": 99,
+      "evidence": 220,
+      "answer_and_validate": 1892,
+      "total": 4311
+     },
+     "latency_s": 4.31
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N15",
+     "kind": "direct",
+     "question": "Which drug is used first to control neonatal seizures?",
+     "expected": [
+      [
+       "stw-v3-neonatology-neonatal-seizures",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "loading dose of phenobarbitone",
+     "quote_source": "stw-v3-neonatology-neonatal-seizures p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "In children: If blood glucose is not < 45 mg/dL, 2 mL/kg 10% calcium gluconate IV diluted 1:1 with D5, D10 or DW is administered over 10 min under cardiac monitoring. [Neonatal Seizures, 2022, p. 1] In children: If seizures persist after calcium administration, the first anti-epileptic drug given is Inj. Phenobarbitone 20 mg/kg IV over 15 mins. [Neonatal Seizures, 2022, p. 1] Applies to: Neonatal Seizures (2022): children.",
+     "citations": [
+      {
+       "document": "Neonatal Seizures",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_seizures.pdf#page=1",
+       "doc_id": "stw-v3-neonatology-neonatal-seizures",
+       "statement_ids": [
+        "stw-v3-neonatology-neonatal-seizures:p1:s10",
+        "stw-v3-neonatology-neonatal-seizures:p1:s12"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v3-neonatology-neonatal-seizures",
+      "stw-v3-neonatology-neonatal-seizures"
+     ],
+     "reason": "answered",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 504,
+      "understand": 1919,
+      "link": 704,
+      "choose_guideline": 93,
+      "evidence": 194,
+      "answer_and_validate": 6815,
+      "total": 9747
+     },
+     "latency_s": 9.75
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N16",
+     "kind": "confusable: acute vs chronic rhinosinusitis",
+     "question": "After how many weeks of symptoms is rhinosinusitis considered chronic?",
+     "expected": [
+      [
+       "stw-v1-ent-chronic-rhinosinusitis",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "If symptoms persist for more than 12 weeks",
+     "quote_source": "stw-v1-ent-chronic-rhinosinusitis p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "Chronic rhinosinusitis is suspected if symptoms persist for more than 12 weeks, with nasal obstruction/nasal discharge and facial pain/reduced sense of smell. [Chronic Rhinosinusitis, 2019, p. 1] Applies to: Chronic Rhinosinusitis (2019): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Chronic Rhinosinusitis",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952351_ent_chronic_rhinosinusitis.pdf#page=1",
+       "doc_id": "stw-v1-ent-chronic-rhinosinusitis",
+       "statement_ids": [
+        "stw-v1-ent-chronic-rhinosinusitis:p1:s1"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v1-ent-chronic-rhinosinusitis",
+      "stw-v1-ent-chronic-rhinosinusitis"
+     ],
+     "reason": "answered",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 543,
+      "understand": 2017,
+      "link": 812,
+      "choose_guideline": 74,
+      "evidence": 172,
+      "answer_and_validate": 1924,
+      "total": 5003
+     },
+     "latency_s": 5.0
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N17",
+     "kind": "confusable: chronic vs acute limb ischaemia",
+     "question": "What blood pressure and HbA1c targets are advised in chronic lower limb ischaemia?",
+     "expected": [
+      [
+       "stw-v4-cardiothoracic-and-vascular-su-chronic-lower-limb-ischemia-clli",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Control of HTN(BP< 140/90), Control of Diabetes Mellitus (HbA1c< 7.0)",
+     "quote_source": "stw-v4-cardiothoracic-and-vascular-su-chronic-lower-limb-ischemia-clli p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "In risk factor management for chronic lower limb ischemia, the advised target for hypertension control is a blood pressure of < 140/90. [Chronic Lower Limb Ischemia (CLLI), 2024, p. 1] For diabetes mellitus control, the advised target is an HbA1c of < 7.0. [Chronic Lower Limb Ischemia (CLLI), 2024, p. 1] Applies to: Chronic Lower Limb Ischemia (CLLI) (2024): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Chronic Lower Limb Ischemia (CLLI)",
+       "year": 2024,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643577_4_chronic_lower_limb_ischemia.pdf#page=1",
+       "doc_id": "stw-v4-cardiothoracic-and-vascular-su-chronic-lower-limb-ischemia-clli",
+       "statement_ids": [
+        "stw-v4-cardiothoracic-and-vascular-su-chronic-lower-limb-ischemia-clli:p1:s14",
+        "stw-v4-cardiothoracic-and-vascular-su-chronic-lower-limb-ischemia-clli:p1:s14"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v4-cardiothoracic-and-vascular-su-chronic-lower-limb-ischemia-clli",
+      "stw-v4-cardiothoracic-and-vascular-su-chronic-lower-limb-ischemia-clli"
+     ],
+     "reason": "answered",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 524,
+      "understand": 2052,
+      "link": 680,
+      "choose_guideline": 77,
+      "evidence": 204,
+      "answer_and_validate": 2105,
+      "total": 5124
+     },
+     "latency_s": 5.12
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N18",
+     "kind": "confusable: child vs adult lymph node TB",
+     "question": "In a child, what lymph node size suggests lymph node tuberculosis?",
+     "expected": [
+      [
+       "stw-v2-paediatric-tuberculosis-paediatric-lymph-node-tuberculosis",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Size > 2 cm or matted lymph nodes",
+     "quote_source": "stw-v2-paediatric-tuberculosis-paediatric-lymph-node-tuberculosis p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "In children, paediatric lymph node tuberculosis is suspected when there is persistent enlargement of lymph nodes for >2 weeks in one or more areas of cervical, axillary, or inguinal regions with a size > 2 cm or matted lymph nodes with or without chronic sinus. [Paediatric Lymph node Tuberculosis, 2022, p. 1] Conversely, tuberculosis is considered unlikely if the lymph nodes are small (< 2 cm) and persist for a long time (months to years) without any systemic symptoms. [Paediatric Lymph node Tuberculosis, 2022, p. 1] Applies to: Paediatric Lymph node Tuberculosis (2022): children.",
+     "citations": [
+      {
+       "document": "Paediatric Lymph node Tuberculosis",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964682_3_paediatric_ln_tb.pdf#page=1",
+       "doc_id": "stw-v2-paediatric-tuberculosis-paediatric-lymph-node-tuberculosis",
+       "statement_ids": [
+        "stw-v2-paediatric-tuberculosis-paediatric-lymph-node-tuberculosis:p1:s1",
+        "stw-v2-paediatric-tuberculosis-paediatric-lymph-node-tuberculosis:p1:s2"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v2-paediatric-tuberculosis-paediatric-lymph-node-tuberculosis",
+      "stw-v2-paediatric-tuberculosis-paediatric-lymph-node-tuberculosis",
+      "stw-v2-adult-extrapulmonary-tuberculo-adult-lymph-node-tuberculosis",
+      "gl-guidelines-for-management-of-type-2-diabetes"
+     ],
+     "reason": "answered",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 489,
+      "understand": 5997,
+      "link": 685,
+      "choose_guideline": 77,
+      "evidence": 171,
+      "answer_and_validate": 8176,
+      "total": 15117
+     },
+     "latency_s": 15.12
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N19",
+     "kind": "confusable: adult vs child lymph node TB",
+     "question": "In adults, what size of lymph node enlargement should prompt evaluation for lymph node tuberculosis?",
+     "expected": [
+      [
+       "stw-v2-adult-extrapulmonary-tuberculo-adult-lymph-node-tuberculosis",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Lymphnode enlargement > 1cm",
+     "quote_source": "stw-v2-adult-extrapulmonary-tuberculo-adult-lymph-node-tuberculosis p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "In adults: Lymph node tuberculosis should be suspected in the presence of swelling (>1 cm) in the neck, armpit, or groin (>2 cm) with or without redness, fluctuation, or sinus discharge. [Adult Lymph Node Tuberculosis, 2022, p. 1] In adults: Evaluation via FNAC / LN aspirate for NAAT should be performed for lymph node enlargement > 1cm with or without systemic symptoms in accessible sites. [Adult Lymph Node Tuberculosis, 2022, p. 1] In adults: Sputum or induced sputum should be collected for NAAT for abdominal or mediastinal (inaccessible) lymph node enlargement > 1cm with or without systemic symptoms. [Adult Lymph Node Tuberculosis, 2022, p. 1] Applies to: Adult Lymph Node Tuberculosis (2022): adults.",
+     "citations": [
+      {
+       "document": "Adult Lymph Node Tuberculosis",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964690_2_adult_lymphadenopathy_18032022.pdf#page=1",
+       "doc_id": "stw-v2-adult-extrapulmonary-tuberculo-adult-lymph-node-tuberculosis",
+       "statement_ids": [
+        "stw-v2-adult-extrapulmonary-tuberculo-adult-lymph-node-tuberculosis:p1:s1",
+        "stw-v2-adult-extrapulmonary-tuberculo-adult-lymph-node-tuberculosis:p1:s5",
+        "stw-v2-adult-extrapulmonary-tuberculo-adult-lymph-node-tuberculosis:p1:s8"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v2-adult-extrapulmonary-tuberculo-adult-lymph-node-tuberculosis",
+      "stw-v2-adult-extrapulmonary-tuberculo-adult-lymph-node-tuberculosis",
+      "gl-guidelines-for-management-of-type-2-diabetes",
+      "stw-v2-paediatric-tuberculosis-paediatric-lymph-node-tuberculosis"
+     ],
+     "reason": "answered",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 492,
+      "understand": 2906,
+      "link": 218,
+      "choose_guideline": 81,
+      "evidence": 179,
+      "answer_and_validate": 8811,
+      "total": 12200
+     },
+     "latency_s": 12.2
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N20",
+     "kind": "confusable: haemodialysis vs peritoneal dialysis",
+     "question": "Which vascular access is preferred for haemodialysis?",
+     "expected": [
+      [
+       "stw-v1-nephrology-hemodialysis",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Fistula First-refer for AVF when dialysis is fore-seeable",
+     "quote_source": "stw-v1-nephrology-hemodialysis p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "The preferred order of vascular access for haemodialysis is arteriovenous fistula (AVF) > AV graft > tunnelled catheter > temporary catheter (IJV; avoid subclavian). [Hemodialysis, 2019, p. 1] If kidney failure or AEIOU indication is not currently urgent, access should be planned early with a \"Fistula First\" approach by referring for an AVF when dialysis is foreseeable and preserving veins. [Hemodialysis, 2019, p. 1] Applies to: Hemodialysis (2019): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Hemodialysis",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807343_hemodialysis-new2.pdf#page=1",
+       "doc_id": "stw-v1-nephrology-hemodialysis",
+       "statement_ids": [
+        "stw-v1-nephrology-hemodialysis:p1:s13",
+        "stw-v1-nephrology-hemodialysis:p1:s12"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v1-nephrology-hemodialysis",
+      "stw-v1-nephrology-hemodialysis",
+      "stw-v1-nephrology-peritoneal-dialysis",
+      "stw-v1-nephrology-chronic-kidney-disease-ckd"
+     ],
+     "reason": "answered",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 522,
+      "understand": 2365,
+      "link": 266,
+      "choose_guideline": 81,
+      "evidence": 201,
+      "answer_and_validate": 2702,
+      "total": 5617
+     },
+     "latency_s": 5.62
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "N21",
+     "kind": "symptom-only",
+     "question": "A patient has recurrent headaches with visual aura, sensitivity to light and sound and nausea, relieved by sleep. What should be done?",
+     "expected": [
+      [
+       "stw-v1-neurology-headache",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Side alternating, associated visual aura, photo-phono phobia, nausea, relieved by sleep or analgesics",
+     "quote_source": "stw-v1-neurology-headache p1"
+    },
+    "r": {
+     "abstained": true,
+     "answer": "Not covered in the ICMR documents I have.",
+     "citations": [],
+     "ranked": [
+      "gl-guidelines-for-management-of-type-2-diabetes",
+      "stw-v3-endocrinology-diabetes-type-ii",
+      "stw-v1-neurology-epilepsy"
+     ],
+     "reason": "evidence does not answer the question",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 476,
+      "understand": 7733,
+      "link": 370,
+      "choose_guideline": 101,
+      "evidence": 668,
+      "answer_and_validate": 1849,
+      "total": 10722
+     },
+     "latency_s": 10.72
+    },
+    "s": {
+     "hit1": false,
+     "hit3": false,
+     "abstain_ok": false,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "N22",
+     "kind": "symptom-only",
+     "question": "An elderly man cannot pass urine and has a painful, distended lower abdomen. What should be done?",
+     "expected": [
+      [
+       "stw-v1-urology-acute-urinary-retention",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "ASEPTIC AND ATRAUMATIC CATHETERIZATION TO PREVENT LIFE LONG MISERY OF STRICTURE",
+     "quote_source": "stw-v1-urology-acute-urinary-retention p1"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "As acute urinary retention in men is an emergency condition, no investigation is required before catheterization to relieve symptoms, and the volume of urine drained should be documented. [Acute Urinary Retention, 2019, p. 1] Attempt gentle urethral catheterization using an aseptic technique with proper cleaning, adequate lubrication, and a 14 or 12 Fr Foley urethral catheter. [Acute Urinary Retention, 2019, p. 1] If catheterization is successful, keep the catheter for 1-3 days* and do not remove it earlier than a day. [Acute Urinary Retention, 2019, p. 1] If catheterization fails, perform a suprapubic cystostomy if adequately trained, or refer to a urologist. [Acute Urinary Retention, 2019, p. 1] Obtain a clinical history regarding prior urinary symptoms, associated symptoms, past retentions, risk factors, medications, and potential precipitating causes. [Acute Urinary Retention, 2019, p. 1] Perform a physical examination assessing for fever, an enlarged tender palpable bladder dull on percussion, local penile and urethral abnormalities, a DRE to evaluate the prostate and exclude fecal impaction, and a focused neurological examination. [Acute Urinary Retention, 2019, p. 1] Applies to: Acute Urinary Retention (2019): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "Acute Urinary Retention",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800257_acuteurinaryretentioninmen3.pdf#page=1",
+       "doc_id": "stw-v1-urology-acute-urinary-retention",
+       "statement_ids": [
+        "stw-v1-urology-acute-urinary-retention:p1:s1",
+        "stw-v1-urology-acute-urinary-retention:p1:s8",
+        "stw-v1-urology-acute-urinary-retention:p1:s12",
+        "stw-v1-urology-acute-urinary-retention:p1:s11",
+        "stw-v1-urology-acute-urinary-retention:p1:s11",
+        "stw-v1-urology-acute-urinary-retention:p1:s14",
+        "stw-v1-urology-acute-urinary-retention:p1:s13",
+        "stw-v1-urology-acute-urinary-retention:p1:s2",
+        "stw-v1-urology-acute-urinary-retention:p1:s3"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v1-urology-acute-urinary-retention",
+      "stw-v1-urology-acute-urinary-retention",
+      "stw-v1-urology-gross-hematuria",
+      "stw-v1-obstetrics-gynecology-fibroids-and-polyps"
+     ],
+     "reason": "answered",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 524,
+      "understand": 4912,
+      "link": 238,
+      "choose_guideline": 83,
+      "evidence": 199,
+      "answer_and_validate": 7793,
+      "total": 13232
+     },
+     "latency_s": 13.23
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N23",
+     "kind": "not covered",
+     "question": "What disease-modifying therapy is recommended for relapsing multiple sclerosis?",
+     "expected": [],
+     "quote": null,
+     "why_not_covered": "No extracted document mentions multiple sclerosis"
+    },
+    "r": {
+     "abstained": true,
+     "answer": "Not covered in the ICMR documents I have.",
+     "citations": [],
+     "ranked": [],
+     "reason": "no condition in the graph matches 'relapsing multiple sclerosis'",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 481,
+      "understand": 1818,
+      "link": 690,
+      "total": 2509
+     },
+     "latency_s": 2.51
+    },
+    "s": {
+     "hit1": false,
+     "hit3": false,
+     "abstain_ok": true,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "N24",
+     "kind": "not covered",
+     "question": "What is the pyridostigmine dose for myasthenia gravis?",
+     "expected": [],
+     "quote": null,
+     "why_not_covered": "Myasthenia gravis appears only as a differential in the acute paralysis STW; pyridostigmine appears nowhere"
+    },
+    "r": {
+     "abstained": true,
+     "answer": "Not covered in the ICMR documents I have.",
+     "citations": [],
+     "ranked": [],
+     "reason": "no guideline is about the linked condition, and no statement names it with a treatment or recommendation (only mentions)",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 515,
+      "understand": 5151,
+      "link": 755,
+      "choose_guideline": 200,
+      "total": 6108
+     },
+     "latency_s": 6.11
+    },
+    "s": {
+     "hit1": false,
+     "hit3": false,
+     "abstain_ok": true,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "N25",
+     "kind": "not covered",
+     "question": "What factor replacement is recommended for a bleeding episode in haemophilia A?",
+     "expected": [],
+     "quote": null,
+     "why_not_covered": "Haemophilia is mentioned once in passing (hip osteoarthritis STW); no treatment is given"
+    },
+    "r": {
+     "abstained": true,
+     "answer": "Not covered in the ICMR documents I have.",
+     "citations": [],
+     "ranked": [],
+     "reason": "no condition in the graph matches 'haemophilia A'",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 602,
+      "understand": 4173,
+      "link": 706,
+      "total": 4880
+     },
+     "latency_s": 4.88
+    },
+    "s": {
+     "hit1": false,
+     "hit3": false,
+     "abstain_ok": true,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "G1",
+     "kind": "drug",
+     "question": "Which conditions is azithromycin recommended for?",
+     "drug_pattern": "azithromycin",
+     "expected_pages": [
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       24
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       35
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       40
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       54
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       77
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       90
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       94
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       98
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       110
+      ],
+      [
+       "stw-v1-pulmonology-acute-respiratory-infections-ari",
+       1
+      ],
+      [
+       "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd",
+       1
+      ]
+     ],
+     "expected_rule": "extracted clinical pages whose PDF text matches /azithromycin[^.]{0,40}\\d+ ?mg/"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "Conditions for which azithromycin is recommended, from the current ICMR/NCDC documents (17 found):\n• ACUTE RHINOSINUSITIS: oral [Acute Rhinosinusitis, 2019, p. 1]\n• Acute Pharyngitis with high Centor score (≥3) [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 54]\n• Acute onset diarrhoea with danger signs: 500mg OD 3 days [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 40]\n• COPD: 500 mg OD 5 Days [Chronic Obstructive Pulmonary Disease(COPD), 2019, p. 1]\n• Community acquired pneumonia: 500 mg Oral OD; 500 mg PO OD; 500mg OD 5-7 days; 500mg daily 5-7 days; 500 mg daily 5-7 days; 500mg daily; 500 mg daily 7 days; 500 mg daily [Acute respiratory infections(ARI), 2019, p. 1] [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 90] [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 110]\n• Complicated Enteric fever: 20mg/kg/ day 7 days [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 35]\n• Complicated Laryngitis/Laryngopharyngitis/URTI: 500mg OD 3 days [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 54]\n• Diphtheria: 10 to 12 mg/kg OD 7 days [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 94]\n• Epididymo-orchitis of young sexually active men (likely due to N. gonorrhoeae, C. trachomatis): 1g stat [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 49]\n• Insect bite with possible subsequent secondary infection: 500mg OD 3-5 days [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 98]\n• Membranous pharyngitis: 500mg OD [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 54]\n• Ophthalmia neonatorum: 20 mg/kg OD 3 days [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 77]\n• Pneumonia/ LRTI: IV/PO [Respiratory failure, 2019, p. 1]\n• Rheumatic fever: 500 mg per oral q24h 5 days [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 24]\n• Streptococcal pharyngitis [Pharyngitis and Sore Throat, 2024, p. 1]\n• Trachoma: 20 mg/kg/dose; 1g single dose [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 77]\n• Uncomplicated Enteric fever: 20 mg /kg/ day (maximum 1g/day) 7 days [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 35]",
+     "citations": [
+      {
+       "document": "Acute Rhinosinusitis",
+       "year": 2019,
+       "page": 1,
+       "doc_id": "stw-v1-ent-acute-rhinosinusitis",
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952292_ent_acute_rhinosinusitis.pdf#page=1",
+       "statement_ids": [
+        "stw-v1-ent-acute-rhinosinusitis:p1:s15"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 54,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=54",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p54:s9",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p54:s3",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p54:s11"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 40,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=40",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p40:s2"
+       ]
+      },
+      {
+       "document": "Chronic Obstructive Pulmonary Disease(COPD)",
+       "year": 2019,
+       "page": 1,
+       "doc_id": "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd",
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_chronic_obstructive_pulmonary_disease.pdf#page=1",
+       "statement_ids": [
+        "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd:p1:s23"
+       ]
+      },
+      {
+       "document": "Acute respiratory infections(ARI)",
+       "year": 2019,
+       "page": 1,
+       "doc_id": "stw-v1-pulmonology-acute-respiratory-infections-ari",
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725963734_pulmonology_acute_respiratory_infections.pdf#page=1",
+       "statement_ids": [
+        "stw-v1-pulmonology-acute-respiratory-infections-ari:p1:s24",
+        "stw-v1-pulmonology-acute-respiratory-infections-ari:p1:s28"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 90,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=90",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s2",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s5",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s6",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s7",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s8",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s9",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s10",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s12",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s13"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 110,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=110",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p110:s1",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p110:s2"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 35,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=35",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p35:s10",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p35:s2"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 94,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=94",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p94:s9"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 49,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=49",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p49:s4"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 98,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=98",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p98:s4"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 77,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=77",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p77:s3",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p77:s6",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p77:s6"
+       ]
+      },
+      {
+       "document": "Respiratory failure",
+       "year": 2019,
+       "page": 1,
+       "doc_id": "stw-v1-pulmonology-respiratory-failure",
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952328_pulmonology_respiratory_failure.pdf#page=1",
+       "statement_ids": [
+        "stw-v1-pulmonology-respiratory-failure:p1:s29"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 24,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=24",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p24:s4"
+       ]
+      },
+      {
+       "document": "Pharyngitis and Sore Throat",
+       "year": 2024,
+       "page": 1,
+       "doc_id": "stw-v1-ent-pharyngitis-and-sore-throat",
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952349_ent_pharyngitis_and_sore_throat.pdf#page=1",
+       "statement_ids": [
+        "stw-v1-ent-pharyngitis-and-sore-throat:p1:s31"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v1-ent-acute-rhinosinusitis",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025",
+      "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd",
+      "stw-v1-pulmonology-acute-respiratory-infections-ari",
+      "stw-v1-pulmonology-respiratory-failure",
+      "stw-v1-ent-pharyngitis-and-sore-throat"
+     ],
+     "reason": "answered",
+     "mode": "drug",
+     "timings_ms": {
+      "embed_question": 495,
+      "understand": 1440,
+      "drug_query": 517,
+      "total": 1961
+     },
+     "latency_s": 1.96
+    },
+    "s": {
+     "precision": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "recall_hits": 11,
+     "recall_total": 11,
+     "citations": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "abstained": false
+    }
+   },
+   {
+    "q": {
+     "id": "G2",
+     "kind": "drug",
+     "question": "For which infections is ceftriaxone recommended?",
+     "drug_pattern": "ceftriaxone",
+     "expected_pages": [
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       26
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       27
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       31
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       35
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       40
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       41
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       42
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       49
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       50
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       57
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       69
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       75
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       77
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       86
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       88
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       90
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       92
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       106
+      ],
+      [
+       "stw-v1-neurology-neuro-infections",
+       1
+      ],
+      [
+       "stw-v1-paediatrics-acute-encephalitis-syndrome-aes",
+       1
+      ],
+      [
+       "stw-v1-paediatrics-sepsis",
+       1
+      ],
+      [
+       "stw-v1-paediatrics-severe-acute-malnutrition-sam",
+       1
+      ],
+      [
+       "stw-v3-dermatology-bacterial-skin-infections",
+       1
+      ],
+      [
+       "stw-v3-gastroenterology-gastrointestinal-bleed-part-a",
+       1
+      ],
+      [
+       "stw-v3-gastroenterology-liver-failure",
+       1
+      ]
+     ],
+     "expected_rule": "extracted clinical pages whose PDF text matches /ceftriaxone[^.]{0,40}\\d+ ?(mg|g)\\b/"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "In adults and paediatric patients, Ceftriaxone is used in CNS infections and Musculoskeletal infections. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 31] [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 75] For complicated enteric fever with persistent high fever or complications in inpatients, Ceftriaxone 2g IV OD for 10-14 days is a first line regimen. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 35] Inj Ceftriaxone 2g IV OD is an alternative therapy for cholecystitis & cholangitis (without signs of sepsis) for 5-7 days, and an alternative regimen (plus Inj Metronidazole 500 mg IV q8h) for appendicitis without any abscess. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 41] [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 42] For ophthalmia neonatorum, Ceftriaxone 50 mg/kg IM single dose is administered. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 77] For acute onset undifferentiated fever in infections in asplenia, the first-line treatment is Ceftriaxone 2g IV q 12h for 7 days. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 106] Applies to: National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0) (2025): all ages (not age-specific).",
+     "citations": [
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 31,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=31",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p31:s15",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p31:s14"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 75,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=75",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p75:s6"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 35,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=35",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p35:s10"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 41,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=41",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p41:s8"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 42,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=42",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p42:s3"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 77,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=77",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p77:s2"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 106,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=106",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p106:s1"
+       ]
+      }
+     ],
+     "ranked": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025"
+     ],
+     "reason": "answered",
+     "mode": "condition",
+     "timings_ms": {
+      "embed_question": 497,
+      "understand": 2364,
+      "link": 836,
+      "choose_guideline": 103,
+      "evidence": 544,
+      "answer_and_validate": 6670,
+      "total": 10543
+     },
+     "latency_s": 10.54
+    },
+    "s": {
+     "precision": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "recall_hits": 7,
+     "recall_total": 25,
+     "citations": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "abstained": false
+    }
+   },
+   {
+    "q": {
+     "id": "G3",
+     "kind": "drug",
+     "question": "In which conditions is metronidazole recommended?",
+     "drug_pattern": "metronidazole",
+     "expected_pages": [
+      [
+       "gl-guidelines-for-management-of-type-1-diabetes",
+       116
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       25
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       32
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       40
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       41
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       42
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       48
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       51
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       57
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       63
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       73
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       74
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       75
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       85
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       102
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       117
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       123
+      ],
+      [
+       "stw-v1-paediatrics-diarrhea",
+       1
+      ],
+      [
+       "stw-v1-paediatrics-severe-acute-malnutrition-sam",
+       1
+      ],
+      [
+       "stw-v3-gastroenterology-gastrointestinal-bleed-part-a",
+       1
+      ],
+      [
+       "stw-v4-interventional-radiology-image-guided-drainage-of-intra-abdominal-abscess",
+       1
+      ],
+      [
+       "stw-v4-orthopaedics-open-fractures",
+       1
+      ]
+     ],
+     "expected_rule": "extracted clinical pages whose PDF text matches /metronidazole[^.]{0,40}\\d+ ?mg/"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "Conditions for which metronidazole is recommended, from the current ICMR/NCDC documents (32 found): (first 30 of 32 shown)\n• ANNEXURE A: Antimicrobials with anaerobic coverage [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 127]\n• Acute Gastroenteritis: 400mg preferably oral TDS [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 40]\n• Acute otitis media [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 56]\n• Additional Information: 500 mg [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 74]\n• Antibiotic Associated Diarrhoea: 500 mg IV TDS [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 117]\n• Appendicitis without any abscess: 500 mg IV q8h [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 42]\n• Brain Abscess: 500mg (10 mg/kg/dose) IV q8h [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 25]\n• Chorio-amnionitis: 500mg IV q8 h [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 51]\n• Chronic Rhinosinusitis [Chronic Rhinosinusitis, 2019, p. 1]\n• Complicated (Appendicitis with high severity and or Abscess): 400mg q8h [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 102]\n• Demodex Folliculitis: 400mg q12h Duration based on clinical response; may range from weeks to months [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 63]\n• Diverticulitis without features of sepsis: 500 mg IV q8h; 400 mg TDS [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 42]\n• Doses of drugs used in CNS infections is tabulated below:: 400 mg Oral 8 hrly; 500 mg IV 8 hrly; 10 mg/kg 8 hrly [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 32]\n• Dysentery: 10mg/kg/dose oral 8 hourly 7 days (10 days in severe cases) [Diarrhea, 2019, p. 1]\n• Head and neck abscesses: 500mg IV TDS 7 days [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 57]\n• Liver Abscess with predisposing hepato-biliary tract abnormality or immunocompromised condition: 750mg q8h 3-4 weeks [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 41]\n• Liver abscess with no predisposing hepato-biliary tract abnormality or immunocompromised condition: 750mg IV or oral q8h total 10 days [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 41]\n• Lower GI bleed with fever: 500 mg I.V. 8 hourly 5 days [Gastrointestinal Bleed Part A, 2022, p. 1]\n• Mild papulopustular rosacea: 1% topical [Acne Roseacea, 2022, p. 1]\n• Musculoskeletal Infections: 400 mg 8 hrly; 10 mg/kg 8 hrly [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 75]\n• Neck Space Infection: IV [Neck Space Infection, 2019, p. 1]\n• Necrotising fasciitis [Guidelines for Management of Type 1 Diabetes, 2022, p. 68]\n• Open Fractures: 500 mg IV every 8 hours [Open Fractures, 2024, p. 1]\n• Periodontitis: 400mg q8h; 400mg q8h 5 days [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 102]\n• Persistent diarrhea: 5mg/kg/dose oral 8hrly 5 -7 days [Diarrhea, 2019, p. 1]\n• Septic Abortion: 500 mg IV q8h 7-10 days [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 48]\n• Severe Acute Malnutrition with Complications: 10-12 mg/kg injectable or oral 8 hrly 7-10 days [Severe Acute Malnutrition(SAM), 2019, p. 1]\n• Splenic Abscess: 500mg IV 6-8 hourly 10-14 days [Image Guided Drainage of Intra Abdominal Abscess, 2024, p. 1]\n• Surgical site infections: 500 mg [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 73]\n• Tetanus Neonatorum: 15 mg/kg LD followed by 7.5 mg/kg/dose q12h; 15 mg/kg LD followed by 7.5 mg/kg/dose q8h; 15 mg/kg LD followed by 7.5 mg/kg/dose q6h [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 123]",
+     "citations": [
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 127,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=127",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p127:s1"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 40,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=40",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p40:s7"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 56,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=56",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p56:s10"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 74,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=74",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p74:s14"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 117,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=117",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p117:s4"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 42,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=42",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p42:s3",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p42:s8",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p42:s8"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 25,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=25",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p25:s1"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 51,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=51",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p51:s4"
+       ]
+      },
+      {
+       "document": "Chronic Rhinosinusitis",
+       "year": 2019,
+       "page": 1,
+       "doc_id": "stw-v1-ent-chronic-rhinosinusitis",
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952351_ent_chronic_rhinosinusitis.pdf#page=1",
+       "statement_ids": [
+        "stw-v1-ent-chronic-rhinosinusitis:p1:s14"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 102,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=102",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p102:s5",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p102:s3",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p102:s4"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 63,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=63",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p63:s11"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 32,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=32",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p32:s18",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p32:s18",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p32:s19"
+       ]
+      },
+      {
+       "document": "Diarrhea",
+       "year": 2019,
+       "page": 1,
+       "doc_id": "stw-v1-paediatrics-diarrhea",
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_diarrhea.pdf#page=1",
+       "statement_ids": [
+        "stw-v1-paediatrics-diarrhea:p1:s27",
+        "stw-v1-paediatrics-diarrhea:p1:s26"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 57,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=57",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p57:s7"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 41,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=41",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p41:s4",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p41:s5",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p41:s1"
+       ]
+      },
+      {
+       "document": "Gastrointestinal Bleed Part A",
+       "year": 2022,
+       "page": 1,
+       "doc_id": "stw-v3-gastroenterology-gastrointestinal-bleed-part-a",
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_gastrointestinal_bleed_part_a.pdf#page=1",
+       "statement_ids": [
+        "stw-v3-gastroenterology-gastrointestinal-bleed-part-a:p1:s22"
+       ]
+      },
+      {
+       "document": "Acne Roseacea",
+       "year": 2022,
+       "page": 1,
+       "doc_id": "stw-v3-dermatology-acne-roseacea",
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_acne_roseacea.pdf#page=1",
+       "statement_ids": [
+        "stw-v3-dermatology-acne-roseacea:p1:s30"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 75,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=75",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p75:s19",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p75:s19"
+       ]
+      },
+      {
+       "document": "Neck Space Infection",
+       "year": 2019,
+       "page": 1,
+       "doc_id": "stw-v1-ent-neck-space-infection",
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_neck_space_infection.pdf#page=1",
+       "statement_ids": [
+        "stw-v1-ent-neck-space-infection:p1:s20"
+       ]
+      },
+      {
+       "document": "Guidelines for Management of Type 1 Diabetes",
+       "year": 2022,
+       "page": 68,
+       "doc_id": "gl-guidelines-for-management-of-type-1-diabetes",
+       "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Guidelines_for_Management_of_Type_1_Diabetes.pdf#page=68",
+       "statement_ids": [
+        "gl-guidelines-for-management-of-type-1-diabetes:p68:s12"
+       ]
+      },
+      {
+       "document": "Open Fractures",
+       "year": 2024,
+       "page": 1,
+       "doc_id": "stw-v4-orthopaedics-open-fractures",
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_9_open_fracture.pdf#page=1",
+       "statement_ids": [
+        "stw-v4-orthopaedics-open-fractures:p1:s10"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 48,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=48",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p48:s1"
+       ]
+      },
+      {
+       "document": "Severe Acute Malnutrition(SAM)",
+       "year": 2019,
+       "page": 1,
+       "doc_id": "stw-v1-paediatrics-severe-acute-malnutrition-sam",
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952337_paediatrics_severe_acute_malnutrition.pdf#page=1",
+       "statement_ids": [
+        "stw-v1-paediatrics-severe-acute-malnutrition-sam:p1:s15"
+       ]
+      },
+      {
+       "document": "Image Guided Drainage of Intra Abdominal Abscess",
+       "year": 2024,
+       "page": 1,
+       "doc_id": "stw-v4-interventional-radiology-image-guided-drainage-of-intra-abdominal-abscess",
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644030_1_image_guided_drainage_of_intra_abdominal_abscess.pdf#page=1",
+       "statement_ids": [
+        "stw-v4-interventional-radiology-image-guided-drainage-of-intra-abdominal-abscess:p1:s6"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 73,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=73",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p73:s10"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 123,
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=123",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p123:s4",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p123:s4",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p123:s4"
+       ]
+      }
+     ],
+     "ranked": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025",
+      "stw-v1-ent-chronic-rhinosinusitis",
+      "stw-v1-paediatrics-diarrhea",
+      "stw-v3-gastroenterology-gastrointestinal-bleed-part-a",
+      "stw-v3-dermatology-acne-roseacea",
+      "stw-v1-ent-neck-space-infection",
+      "gl-guidelines-for-management-of-type-1-diabetes",
+      "stw-v4-orthopaedics-open-fractures",
+      "stw-v1-paediatrics-severe-acute-malnutrition-sam",
+      "stw-v4-interventional-radiology-image-guided-drainage-of-intra-abdominal-abscess"
+     ],
+     "reason": "answered",
+     "mode": "drug",
+     "timings_ms": {
+      "embed_question": 499,
+      "understand": 2006,
+      "drug_query": 424,
+      "total": 2435
+     },
+     "latency_s": 2.44
+    },
+    "s": {
+     "precision": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "recall_hits": 20,
+     "recall_total": 22,
+     "citations": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "abstained": false
+    }
+   },
+   {
+    "q": {
+     "id": "G4",
+     "kind": "drug",
+     "question": "When should aspirin be avoided or is it contraindicated?",
+     "drug_pattern": "aspirin",
+     "expected_pages": [
+      [
+       "stw-v1-cardiology-atrial-fibrillation",
+       1
+      ],
+      [
+       "stw-v3-dermatology-varicella-and-herpes",
+       1
+      ],
+      [
+       "stw-v3-gastroenterology-gastrointestinal-bleed-part-a",
+       1
+      ]
+     ],
+     "expected_rule": "extracted clinical pages whose PDF text matches /(avoid|contraindicat|stop)[^.]{0,60}aspirin|aspirin[^.]{0,40}(avoid|contraindicat)/"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "Situations where aspirin is contraindicated or to be avoided, from the current ICMR/NCDC documents (3 found):\n• Acute GI Bleed: Stop all precipitants: Aspirin/ NSAIDs/ antiplatelets/ anticoagulants. [Gastrointestinal Bleed Part A, 2022, p. 1]\n• Atrial Fibrillation: Measures to reduce high bleeding risk include: control SBP to less than 140 mmHg, avoid dietary indiscretions, avoid concomitant aspirin, anti platelets, NSAIDs, avoid alcohol, and correct anemia. [Atrial Fibrillation, 2019, p. 1]\n• Varicella: General measures for Varicella include isolating the patient from high risk contacts, daily bath with soap, antipyretics (Paracetamol; avoid aspirin as it is associated with Reye's syndrome in children), and antihistamines. [Varicella and Herpes, 2022, p. 1]",
+     "citations": [
+      {
+       "document": "Gastrointestinal Bleed Part A",
+       "year": 2022,
+       "page": 1,
+       "doc_id": "stw-v3-gastroenterology-gastrointestinal-bleed-part-a",
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_gastrointestinal_bleed_part_a.pdf#page=1",
+       "statement_ids": [
+        "stw-v3-gastroenterology-gastrointestinal-bleed-part-a:p1:s12"
+       ]
+      },
+      {
+       "document": "Atrial Fibrillation",
+       "year": 2019,
+       "page": 1,
+       "doc_id": "stw-v1-cardiology-atrial-fibrillation",
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823343_cardiology_1-1.pdf#page=1",
+       "statement_ids": [
+        "stw-v1-cardiology-atrial-fibrillation:p1:s11"
+       ]
+      },
+      {
+       "document": "Varicella and Herpes",
+       "year": 2022,
+       "page": 1,
+       "doc_id": "stw-v3-dermatology-varicella-and-herpes",
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967364_varicella__herpes_zoster.pdf#page=1",
+       "statement_ids": [
+        "stw-v3-dermatology-varicella-and-herpes:p1:s6"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v3-gastroenterology-gastrointestinal-bleed-part-a",
+      "stw-v1-cardiology-atrial-fibrillation",
+      "stw-v3-dermatology-varicella-and-herpes"
+     ],
+     "reason": "answered",
+     "mode": "drug",
+     "timings_ms": {
+      "embed_question": 511,
+      "understand": 1697,
+      "drug_query": 298,
+      "total": 1997
+     },
+     "latency_s": 2.0
+    },
+    "s": {
+     "precision": [
+      true,
+      true,
+      true
+     ],
+     "recall_hits": 3,
+     "recall_total": 3,
+     "citations": [
+      true,
+      true,
+      true
+     ],
+     "abstained": false
+    }
+   },
+   {
+    "q": {
+     "id": "G5",
+     "kind": "drug",
+     "question": "When is methotrexate contraindicated or to be avoided?",
+     "drug_pattern": "methotrexate",
+     "expected_pages": [
+      [
+       "stw-v3-dermatology-psoriasis",
+       1
+      ]
+     ],
+     "expected_rule": "extracted clinical pages whose PDF text matches /(avoid|contraindicat)[^.]{0,60}methotrexate|methotrexate[^.]{0,60}(avoid|contraindicat)/"
+    },
+    "r": {
+     "abstained": false,
+     "answer": "Situations where methotrexate is contraindicated or to be avoided, from the current ICMR/NCDC documents (1 found):\n• Psoriasis: Avoid Methotrexate and Cyclosporine A in children scheduled for live vaccines. [Psoriasis, 2022, p. 1]",
+     "citations": [
+      {
+       "document": "Psoriasis",
+       "year": 2022,
+       "page": 1,
+       "doc_id": "stw-v3-dermatology-psoriasis",
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967366_psoriasis.pdf#page=1",
+       "statement_ids": [
+        "stw-v3-dermatology-psoriasis:p1:s6"
+       ]
+      }
+     ],
+     "ranked": [
+      "stw-v3-dermatology-psoriasis"
+     ],
+     "reason": "answered",
+     "mode": "drug",
+     "timings_ms": {
+      "embed_question": 547,
+      "understand": 3616,
+      "drug_query": 610,
+      "total": 4228
+     },
+     "latency_s": 4.23
+    },
+    "s": {
+     "precision": [
+      true
+     ],
+     "recall_hits": 1,
+     "recall_total": 1,
+     "citations": [
+      true
+     ],
+     "abstained": false
+    }
+   }
+  ],
+  "vector-only": [
+   {
+    "q": {
+     "id": "N01",
+     "kind": "direct",
+     "question": "How is acute severe hyponatraemia corrected?",
+     "expected": [
+      [
+       "stw-v3-endocrinology-hyponatremia",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Emergency correction with hypertonic 3% saline 1-2 ml/kg/hr",
+     "quote_source": "stw-v3-endocrinology-hyponatremia p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v3-endocrinology-hyponatremia"
+     ],
+     "citations": [
+      {
+       "document": "Hyponatremia",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567243_approach_to_hyponatremia.pdf#page=1",
+       "doc_id": "stw-v3-endocrinology-hyponatremia",
+       "statement_ids": [
+        "stw-v3-endocrinology-hyponatremia:p1:s11",
+        "stw-v3-endocrinology-hyponatremia:p1:s13",
+        "stw-v3-endocrinology-hyponatremia:p1:s12",
+        "stw-v3-endocrinology-hyponatremia:p1:s13",
+        "stw-v3-endocrinology-hyponatremia:p1:s18"
+       ]
+      }
+     ],
+     "answer": "For severe hyponatremia (< 125 mmol/L) that is acute (< 48 hours) with severe symptoms, emergency correction is initiated with hypertonic 3% saline at 1-2 ml/kg/hr until a safe Na target to a total of 4-6 mM, which is sufficient to alleviate severe symptoms. [Hyponatremia, 2022, p. 1] Severe symptoms to assess include vomiting, seizures, obtundation, coma, respiratory distress, and unstable gait/falls. [Hyponatremia, 2022, p. 1] After reaching the safe target, corrective guidelines for chronic hyponatremia are appropriate. [Hyponatremia, 2022, p. 1] Rapid correction of sodium is not advisable because it may lead to central pontine myelinosis. [Hyponatremia, 2022, p. 1]",
+     "mode": "condition",
+     "latency_s": 3.26
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N02",
+     "kind": "direct",
+     "question": "What blood pressure target is advised for adults with hypertension who also have diabetes or established cardiovascular disease?",
+     "expected": [
+      [
+       "stw-v1-cardiology-hypertension-in-adults",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Diabetes mellitus, CKD, or established CVD: SBP <130 and DBP <80 mmHg",
+     "quote_source": "stw-v1-cardiology-hypertension-in-adults p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-cardiology-hypertension-in-adults",
+      "gl-guidelines-for-management-of-type-1-diabetes",
+      "gl-guidelines-for-management-of-type-2-diabetes"
+     ],
+     "citations": [
+      {
+       "document": "Hypertension in Adults",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1778941063_hypertensioninadults_final.pdf#page=1",
+       "doc_id": "stw-v1-cardiology-hypertension-in-adults",
+       "statement_ids": [
+        "stw-v1-cardiology-hypertension-in-adults:p1:s11"
+       ]
+      }
+     ],
+     "answer": "In adults with hypertension who have diabetes mellitus, CKD, or established CVD, the blood pressure control target is SBP <130 and DBP <80 mmHg (optimal target if tolerated). [Hypertension in Adults, 2019, p. 1]",
+     "mode": "condition",
+     "latency_s": 3.09
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N03",
+     "kind": "direct",
+     "question": "Which anticoagulants are preferred in atrial fibrillation?",
+     "expected": [
+      [
+       "stw-v1-cardiology-atrial-fibrillation",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Direct oral anticoagulants (DOAC)",
+     "quote_source": "stw-v1-cardiology-atrial-fibrillation p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-cardiology-atrial-fibrillation"
+     ],
+     "citations": [
+      {
+       "document": "Atrial Fibrillation",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823343_cardiology_1-1.pdf#page=1",
+       "doc_id": "stw-v1-cardiology-atrial-fibrillation",
+       "statement_ids": [
+        "stw-v1-cardiology-atrial-fibrillation:p1:s10",
+        "stw-v1-cardiology-atrial-fibrillation:p1:s18",
+        "stw-v1-cardiology-atrial-fibrillation:p1:s10"
+       ]
+      }
+     ],
+     "answer": "For anti-coagulation, choose direct oral anticoagulants (DOAC). [Atrial Fibrillation, 2019, p. 1] At tertiary centres, non-vitamin K antagonist oral anticoagulants (NOAC) are started. [Atrial Fibrillation, 2019, p. 1] Vitamin K antagonists (VKA) should be used only if severe mitral stenosis or a metallic valve is present. [Atrial Fibrillation, 2019, p. 1]",
+     "mode": "condition",
+     "latency_s": 2.7
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "N04",
+     "kind": "direct",
+     "question": "Which vitamin is given during alcohol withdrawal management and at what dose?",
+     "expected": [
+      [
+       "stw-v1-psychiatry-alcohol-use-disorder",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Thiamine 100 mg OD",
+     "quote_source": "stw-v1-psychiatry-alcohol-use-disorder p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-psychiatry-alcohol-use-disorder",
+      "stw-v1-neurology-neuro-infections",
+      "stw-v1-paediatrics-severe-acute-malnutrition-sam"
+     ],
+     "citations": [
+      {
+       "document": "Alcohol Use Disorder",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952335_psychiatry_alcohol_use_disorders.pdf#page=1",
+       "doc_id": "stw-v1-psychiatry-alcohol-use-disorder",
+       "statement_ids": [
+        "stw-v1-psychiatry-alcohol-use-disorder:p1:s13"
+       ]
+      }
+     ],
+     "answer": "For withdrawal management in alcohol use disorders, administer Thiamine 100 mg OD. [Alcohol Use Disorder, 2019, p. 1]",
+     "mode": "condition",
+     "latency_s": 3.05
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N05",
+     "kind": "direct",
+     "question": "What is the terbinafine regimen for fungal nail infection?",
+     "expected": [
+      [
+       "stw-v3-dermatology-dermatophytosis",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Tab Terbinafine 250mg BD (6 weeks for fingernails and 12 weeks for toenails)",
+     "quote_source": "stw-v3-dermatology-dermatophytosis p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v3-dermatology-dermatophytosis",
+      "stw-v3-general-surgery-diabetic-foot",
+      "stw-v3-dermatology-alopecia"
+     ],
+     "citations": [
+      {
+       "document": "Dermatophytosis",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_dermatophytoses.pdf#page=1",
+       "doc_id": "stw-v3-dermatology-dermatophytosis",
+       "statement_ids": [
+        "stw-v3-dermatology-dermatophytosis:p1:s23"
+       ]
+      }
+     ],
+     "answer": "For systemic antifungal treatment of onychomycosis, the regimen is Tab Terbinafine 250mg BD for 6 weeks for fingernails and 12 weeks for toenails. [Dermatophytosis, 2022, p. 1]",
+     "mode": "condition",
+     "latency_s": 2.18
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N06",
+     "kind": "direct",
+     "question": "How often should people with diabetes be screened for diabetic retinopathy?",
+     "expected": [
+      [
+       "stw-v3-ophthalmology-diabetic-retinopathy",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "thereafter annually or more frequently as required by the retinopathy grade",
+     "quote_source": "stw-v3-ophthalmology-diabetic-retinopathy p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v3-ophthalmology-diabetic-retinopathy",
+      "gl-guidelines-for-management-of-type-2-diabetes",
+      "gl-guidelines-for-management-of-type-1-diabetes"
+     ],
+     "citations": [
+      {
+       "document": "Diabetic Retinopathy",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569102_diabetic_retinopathy.pdf#page=1",
+       "doc_id": "stw-v3-ophthalmology-diabetic-retinopathy",
+       "statement_ids": [
+        "stw-v3-ophthalmology-diabetic-retinopathy:p1:s2",
+        "stw-v3-ophthalmology-diabetic-retinopathy:p1:s14"
+       ]
+      },
+      {
+       "document": "Guidelines for Management of Type 2 Diabetes",
+       "year": 2018,
+       "page": 23,
+       "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf#page=23",
+       "doc_id": "gl-guidelines-for-management-of-type-2-diabetes",
+       "statement_ids": [
+        "gl-guidelines-for-management-of-type-2-diabetes:p23:s4"
+       ]
+      },
+      {
+       "document": "Guidelines for Management of Type 2 Diabetes",
+       "year": 2018,
+       "page": 24,
+       "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf#page=24",
+       "doc_id": "gl-guidelines-for-management-of-type-2-diabetes",
+       "statement_ids": [
+        "gl-guidelines-for-management-of-type-2-diabetes:p24:s4"
+       ]
+      },
+      {
+       "document": "Guidelines for Management of Type 2 Diabetes",
+       "year": 2018,
+       "page": 64,
+       "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf#page=64",
+       "doc_id": "gl-guidelines-for-management-of-type-2-diabetes",
+       "statement_ids": [
+        "gl-guidelines-for-management-of-type-2-diabetes:p64:s10",
+        "gl-guidelines-for-management-of-type-2-diabetes:p64:s9"
+       ]
+      },
+      {
+       "document": "Guidelines for Management of Type 1 Diabetes",
+       "year": 2022,
+       "page": 87,
+       "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Guidelines_for_Management_of_Type_1_Diabetes.pdf#page=87",
+       "doc_id": "gl-guidelines-for-management-of-type-1-diabetes",
+       "statement_ids": [
+        "gl-guidelines-for-management-of-type-1-diabetes:p87:s8"
+       ]
+      },
+      {
+       "document": "Guidelines for Management of Type 1 Diabetes",
+       "year": 2022,
+       "page": 82,
+       "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Guidelines_for_Management_of_Type_1_Diabetes.pdf#page=82",
+       "doc_id": "gl-guidelines-for-management-of-type-1-diabetes",
+       "statement_ids": [
+        "gl-guidelines-for-management-of-type-1-diabetes:p82:s7"
+       ]
+      }
+     ],
+     "answer": "Every newly diagnosed diabetic should be screened for retinopathy at the point of detection of diabetes and thereafter annually or more frequently as required by the retinopathy grade. [Diabetic Retinopathy, 2022, p. 1] Screening for retinopathy should be done at least once a year, and more often if needed, with a retinal check-up performed during the annual check-up. [Guidelines for Management of Type 2 Diabetes, 2018, p. 23] [Guidelines for Management of Type 2 Diabetes, 2018, p. 24] In patients with Type 2 diabetes, screening should be conducted first at the time of diagnosis and routinely followed up annually thereafter. [Guidelines for Management of Type 2 Diabetes, 2018, p. 64] In patients with Type 1 diabetes, screening is recommended first within 5 years of diagnosis, with routine follow-up annually thereafter. [Guidelines for Management of Type 2 Diabetes, 2018, p. 64] For individuals with Type 1 diabetes more than 10 years of age with a disease duration of 5 years or more, annual screening is recommended, and for absent diabetic retinopathy or mild non-proliferative diabetic retinopathy, annual screening is adequate. [Guidelines for Management of Type 1 Diabetes, 2022, p. 87] [Guidelines for Management of Type 1 Diabetes, 2022, p. 82] If diabetic macular edema is absent, indicated by no retinal thickening or hard exudates in the posterior pole on dilated ophthalmoscopy, review in 1 year. [Diabetic Retinopathy, 2022, p. 1]",
+     "mode": "condition",
+     "latency_s": 7.25
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N07",
+     "kind": "direct",
+     "question": "How soon after injury should antibiotics be given for an open fracture?",
+     "expected": [
+      [
+       "stw-v4-orthopaedics-open-fractures",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "ideally within 1 hour of injury",
+     "quote_source": "stw-v4-orthopaedics-open-fractures p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v4-orthopaedics-open-fractures",
+      "stw-v3-orthopaedics-supracondylar-fracture-of-humerus-in-children"
+     ],
+     "citations": [
+      {
+       "document": "Open Fractures",
+       "year": 2024,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_9_open_fracture.pdf#page=1",
+       "doc_id": "stw-v4-orthopaedics-open-fractures",
+       "statement_ids": [
+        "stw-v4-orthopaedics-open-fractures:p1:s6"
+       ]
+      }
+     ],
+     "answer": "Early administration of antibiotics is ideally within 1 hour of injury. [Open Fractures, 2024, p. 1]",
+     "mode": "condition",
+     "latency_s": 2.45
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N08",
+     "kind": "direct",
+     "question": "What is the oral acyclovir dose for chickenpox in adults?",
+     "expected": [
+      [
+       "stw-v3-dermatology-varicella-and-herpes",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Oral Acyclovir- 800mg, 5 times a day for 5-7 days",
+     "quote_source": "stw-v3-dermatology-varicella-and-herpes p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v3-dermatology-varicella-and-herpes",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025",
+      "stw-v1-neurology-neuro-infections"
+     ],
+     "citations": [
+      {
+       "document": "Varicella and Herpes",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967364_varicella__herpes_zoster.pdf#page=1",
+       "doc_id": "stw-v3-dermatology-varicella-and-herpes",
+       "statement_ids": [
+        "stw-v3-dermatology-varicella-and-herpes:p1:s8"
+       ]
+      }
+     ],
+     "answer": "In adults: For specific treatment of Varicella in adults and children >40kg, give Oral Acyclovir 800mg 5 times a day for 5-7 days. [Varicella and Herpes, 2022, p. 1]",
+     "mode": "condition",
+     "latency_s": 2.45
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N09",
+     "kind": "direct",
+     "question": "What proton pump inhibitor regimen is given in acute upper gastrointestinal bleeding?",
+     "expected": [
+      [
+       "stw-v3-gastroenterology-gastrointestinal-bleed-part-a",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Inj. Pantoprazole or Esomeprazole 80 mg I.V. stat, followed by 40 mg 12 hourly",
+     "quote_source": "stw-v3-gastroenterology-gastrointestinal-bleed-part-a p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v3-gastroenterology-gastrointestinal-bleed-part-a",
+      "stw-v3-gastroenterology-gastrointestinal-bleed-part-b",
+      "stw-v1-ent-epistaxis"
+     ],
+     "citations": [
+      {
+       "document": "Gastrointestinal Bleed Part A",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_gastrointestinal_bleed_part_a.pdf#page=1",
+       "doc_id": "stw-v3-gastroenterology-gastrointestinal-bleed-part-a",
+       "statement_ids": [
+        "stw-v3-gastroenterology-gastrointestinal-bleed-part-a:p1:s18",
+        "stw-v3-gastroenterology-gastrointestinal-bleed-part-a:p1:s18"
+       ]
+      },
+      {
+       "document": "Gastrointestinal Bleed Part B",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_gastrointestinal_bleed_part_b.pdf#page=1",
+       "doc_id": "stw-v3-gastroenterology-gastrointestinal-bleed-part-b",
+       "statement_ids": [
+        "stw-v3-gastroenterology-gastrointestinal-bleed-part-b:p1:s12",
+        "stw-v3-gastroenterology-gastrointestinal-bleed-part-b:p1:s16"
+       ]
+      }
+     ],
+     "answer": "For all patients with acute GI bleed, give Inj. Pantoprazole or Esomeprazole 80 mg I.V. stat, followed by 40 mg 12 hourly, or oral Pantoprazole/Esomeprazole if I.V. is not available. [Gastrointestinal Bleed Part A, 2022, p. 1] The PPI is stopped if variceal bleed is documented. [Gastrointestinal Bleed Part A, 2022, p. 1] In the further interventional management of gastric or duodenal ulcer, continue PPI infusion for 72 hours. [Gastrointestinal Bleed Part B, 2022, p. 1] At discharge for gastric or duodenal ulcer, prescribe Pantoprazole or Omeprazole (40 mg) twice a day for 4 weeks. [Gastrointestinal Bleed Part B, 2022, p. 1]",
+     "mode": "condition",
+     "latency_s": 2.83
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true,
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N10",
+     "kind": "direct",
+     "question": "What is the starting dose of donepezil in dementia?",
+     "expected": [
+      [
+       "stw-v1-neurology-dementia",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Donepezil: 5 mg once after breakfast x 1 month, then 10 mg",
+     "quote_source": "stw-v1-neurology-dementia p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-neurology-dementia"
+     ],
+     "citations": [
+      {
+       "document": "Dementia",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_dementia.pdf#page=1",
+       "doc_id": "stw-v1-neurology-dementia",
+       "statement_ids": [
+        "stw-v1-neurology-dementia:p1:s28"
+       ]
+      }
+     ],
+     "answer": "For cognition in Alzheimers dementia, Donepezil is administered at a starting dose of 5 mg once after breakfast for 1 month, then continued at 10 mg after breakfast. [Dementia, 2019, p. 1]",
+     "mode": "condition",
+     "latency_s": 1.41
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N11",
+     "kind": "direct",
+     "question": "Which IV antibiotics are given for severe pneumonia in children aged 2 to 59 months?",
+     "expected": [
+      [
+       "stw-v1-paediatrics-severe-pneumonia",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Ampicillin 100-200mg/kg in four divided doses + Gentamicin 5-7.5 mg/kg",
+     "quote_source": "stw-v1-paediatrics-severe-pneumonia p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-paediatrics-severe-pneumonia"
+     ],
+     "citations": [
+      {
+       "document": "Severe pneumonia",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952336_paediatrics_severe_pneumonia.pdf#page=1",
+       "doc_id": "stw-v1-paediatrics-severe-pneumonia",
+       "statement_ids": [
+        "stw-v1-paediatrics-severe-pneumonia:p1:s22",
+        "stw-v1-paediatrics-severe-pneumonia:p1:s24"
+       ]
+      }
+     ],
+     "answer": "In children aged 2-59 months with severe pneumonia, give IV Ampicillin 100-200mg/kg in four divided doses plus Gentamicin 5-7.5 mg/kg as a single dose daily. [Severe pneumonia, 2019, p. 1] If Staphylococcal pneumonia is suspected at any age, add IV Cloxacillin or IV Amoxiclavulanic acid. [Severe pneumonia, 2019, p. 1]",
+     "mode": "condition",
+     "latency_s": 3.2
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N12",
+     "kind": "direct",
+     "question": "When should IVIG be started in Kawasaki disease?",
+     "expected": [
+      [
+       "stw-v4-pediatric-cardiology-kawasaki-disease",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "ideally within 10 days of fever onset",
+     "quote_source": "stw-v4-pediatric-cardiology-kawasaki-disease p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v4-pediatric-cardiology-kawasaki-disease"
+     ],
+     "citations": [
+      {
+       "document": "Kawasaki Disease",
+       "year": 2024,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651146_4_kawasaki_disease_new.pdf#page=1",
+       "doc_id": "stw-v4-pediatric-cardiology-kawasaki-disease",
+       "statement_ids": [
+        "stw-v4-pediatric-cardiology-kawasaki-disease:p1:s16",
+        "stw-v4-pediatric-cardiology-kawasaki-disease:p1:s16",
+        "stw-v4-pediatric-cardiology-kawasaki-disease:p1:s16",
+        "stw-v4-pediatric-cardiology-kawasaki-disease:p1:s16"
+       ]
+      }
+     ],
+     "answer": "In children who meet diagnostic criteria, IVIG should be started as soon as possible, ideally within 10 days of fever onset. [Kawasaki Disease, 2024, p. 1] It should be started even after 10 days of illness if evidence of systemic inflammation is present (elevated ESR/ CRP) with fever. [Kawasaki Disease, 2024, p. 1] IVIG is also indicated in recurrent Kawasaki disease, defined as a repeat episode after complete resolution of a previous episode. [Kawasaki Disease, 2024, p. 1] Unavailability of echocardiogram should not delay IVIG administration if diagnostic criteria are met. [Kawasaki Disease, 2024, p. 1]",
+     "mode": "condition",
+     "latency_s": 4.31
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N13",
+     "kind": "direct",
+     "question": "What is the dose of benzathine penicillin for secondary prophylaxis of rheumatic fever?",
+     "expected": [
+      [
+       "stw-v4-pediatric-cardiology-acute-rheumatic-fever",
+       [
+        2
+       ]
+      ]
+     ],
+     "quote": "≤27kg 6,00,000U",
+     "quote_source": "stw-v4-pediatric-cardiology-acute-rheumatic-fever p2"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025",
+      "stw-v4-pediatric-cardiology-acute-rheumatic-fever"
+     ],
+     "citations": [
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 24,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=24",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p24:s5"
+       ]
+      },
+      {
+       "document": "Acute Rheumatic Fever",
+       "year": 2024,
+       "page": 2,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_1_acute_rheumatic_fever.pdf#page=2",
+       "doc_id": "stw-v4-pediatric-cardiology-acute-rheumatic-fever",
+       "statement_ids": [
+        "stw-v4-pediatric-cardiology-acute-rheumatic-fever:p2:s16"
+       ]
+      }
+     ],
+     "answer": "For secondary prophylaxis of Rheumatic fever, the recommended regimen is an injection of 0.6-1.2 million units of Benzathine penicillin G intramuscularly every 3 weeks. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 24] In children: For secondary prophylaxis, the intramuscular agent Benzathine penicillin (Penicillin G) is dosed at 6,00,000U for weight ≤27kg, and 12,00,000U for weight >27kg. [Acute Rheumatic Fever, 2024, p. 2]",
+     "mode": "condition",
+     "latency_s": 2.79
+    },
+    "s": {
+     "hit1": false,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true,
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N14",
+     "kind": "direct",
+     "question": "How much ORS should a child under 2 years get after each loose stool?",
+     "expected": [
+      [
+       "stw-v1-paediatrics-diarrhea",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Upto 2 yrs → 50 -100 ml",
+     "quote_source": "stw-v1-paediatrics-diarrhea p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-paediatrics-diarrhea",
+      "stw-v1-paediatrics-sepsis",
+      "stw-v3-neonatology-neonatal-triage"
+     ],
+     "citations": [
+      {
+       "document": "Diarrhea",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_diarrhea.pdf#page=1",
+       "doc_id": "stw-v1-paediatrics-diarrhea",
+       "statement_ids": [
+        "stw-v1-paediatrics-diarrhea:p1:s9",
+        "stw-v1-paediatrics-diarrhea:p1:s9"
+       ]
+      }
+     ],
+     "answer": "In children up to 2 years with no dehydration (Plan A), administer 50-100 ml of WHO ORS orally after each loose stool, given in frequent small sips by spoon or cup. [Diarrhea, 2019, p. 1] If the child vomits, wait 10 minutes then continue slowly. [Diarrhea, 2019, p. 1]",
+     "mode": "condition",
+     "latency_s": 15.46
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N15",
+     "kind": "direct",
+     "question": "Which drug is used first to control neonatal seizures?",
+     "expected": [
+      [
+       "stw-v3-neonatology-neonatal-seizures",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "loading dose of phenobarbitone",
+     "quote_source": "stw-v3-neonatology-neonatal-seizures p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v3-neonatology-neonatal-seizures",
+      "stw-v3-neonatology-neonatal-triage"
+     ],
+     "citations": [
+      {
+       "document": "Neonatal Seizures",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_seizures.pdf#page=1",
+       "doc_id": "stw-v3-neonatology-neonatal-seizures",
+       "statement_ids": [
+        "stw-v3-neonatology-neonatal-seizures:p1:s12",
+        "stw-v3-neonatology-neonatal-seizures:p1:s12"
+       ]
+      },
+      {
+       "document": "Neonatal Triage",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_emergency_triage.pdf#page=1",
+       "doc_id": "stw-v3-neonatology-neonatal-triage",
+       "statement_ids": [
+        "stw-v3-neonatology-neonatal-triage:p1:s17",
+        "stw-v3-neonatology-neonatal-triage:p1:s17"
+       ]
+      }
+     ],
+     "answer": "In children, if seizures persist after calcium administration or are not controlled, Inj. Phenobarbitone is given at a dose of 20 mg/kg IV over 15 mins. [Neonatal Seizures, 2022, p. 1] [Neonatal Triage, 2022, p. 1] If seizures persist after 15 min, another bolus of 10 mg/kg phenobarbitone over 10 min may be considered. [Neonatal Seizures, 2022, p. 1] [Neonatal Triage, 2022, p. 1]",
+     "mode": "condition",
+     "latency_s": 4.6
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true,
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N16",
+     "kind": "confusable: acute vs chronic rhinosinusitis",
+     "question": "After how many weeks of symptoms is rhinosinusitis considered chronic?",
+     "expected": [
+      [
+       "stw-v1-ent-chronic-rhinosinusitis",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "If symptoms persist for more than 12 weeks",
+     "quote_source": "stw-v1-ent-chronic-rhinosinusitis p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-ent-chronic-rhinosinusitis",
+      "stw-v1-ent-acute-rhinosinusitis"
+     ],
+     "citations": [
+      {
+       "document": "Chronic Rhinosinusitis",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952351_ent_chronic_rhinosinusitis.pdf#page=1",
+       "doc_id": "stw-v1-ent-chronic-rhinosinusitis",
+       "statement_ids": [
+        "stw-v1-ent-chronic-rhinosinusitis:p1:s1"
+       ]
+      }
+     ],
+     "answer": "Chronic rhinosinusitis is suspected if symptoms persist for more than 12 weeks. [Chronic Rhinosinusitis, 2019, p. 1]",
+     "mode": "condition",
+     "latency_s": 2.25
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N17",
+     "kind": "confusable: chronic vs acute limb ischaemia",
+     "question": "What blood pressure and HbA1c targets are advised in chronic lower limb ischaemia?",
+     "expected": [
+      [
+       "stw-v4-cardiothoracic-and-vascular-su-chronic-lower-limb-ischemia-clli",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Control of HTN(BP< 140/90), Control of Diabetes Mellitus (HbA1c< 7.0)",
+     "quote_source": "stw-v4-cardiothoracic-and-vascular-su-chronic-lower-limb-ischemia-clli p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v4-cardiothoracic-and-vascular-su-chronic-lower-limb-ischemia-clli",
+      "gl-guidelines-for-management-of-type-1-diabetes"
+     ],
+     "citations": [
+      {
+       "document": "Chronic Lower Limb Ischemia (CLLI)",
+       "year": 2024,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643577_4_chronic_lower_limb_ischemia.pdf#page=1",
+       "doc_id": "stw-v4-cardiothoracic-and-vascular-su-chronic-lower-limb-ischemia-clli",
+       "statement_ids": [
+        "stw-v4-cardiothoracic-and-vascular-su-chronic-lower-limb-ischemia-clli:p1:s14",
+        "stw-v4-cardiothoracic-and-vascular-su-chronic-lower-limb-ischemia-clli:p1:s14"
+       ]
+      }
+     ],
+     "answer": "In chronic lower limb ischemia, the target for blood pressure control is BP < 140/90. [Chronic Lower Limb Ischemia (CLLI), 2024, p. 1] The target for diabetes mellitus control is HbA1c < 7.0. [Chronic Lower Limb Ischemia (CLLI), 2024, p. 1]",
+     "mode": "condition",
+     "latency_s": 2.01
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N18",
+     "kind": "confusable: child vs adult lymph node TB",
+     "question": "In a child, what lymph node size suggests lymph node tuberculosis?",
+     "expected": [
+      [
+       "stw-v2-paediatric-tuberculosis-paediatric-lymph-node-tuberculosis",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Size > 2 cm or matted lymph nodes",
+     "quote_source": "stw-v2-paediatric-tuberculosis-paediatric-lymph-node-tuberculosis p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v2-paediatric-tuberculosis-paediatric-lymph-node-tuberculosis",
+      "stw-v2-adult-extrapulmonary-tuberculo-adult-lymph-node-tuberculosis"
+     ],
+     "citations": [
+      {
+       "document": "Paediatric Lymph node Tuberculosis",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964682_3_paediatric_ln_tb.pdf#page=1",
+       "doc_id": "stw-v2-paediatric-tuberculosis-paediatric-lymph-node-tuberculosis",
+       "statement_ids": [
+        "stw-v2-paediatric-tuberculosis-paediatric-lymph-node-tuberculosis:p1:s1",
+        "stw-v2-paediatric-tuberculosis-paediatric-lymph-node-tuberculosis:p1:s2"
+       ]
+      }
+     ],
+     "answer": "In children: Suspect paediatric lymph node tuberculosis if there is persistent enlargement of a lymph node for >2 weeks in one or more areas in cervical/axillary/inguinal regions with a size > 2 cm or matted lymph nodes ± chronic sinus. [Paediatric Lymph node Tuberculosis, 2022, p. 1] In children: Tuberculosis is considered unlikely if the lymph nodes are small (< 2 cm) and persisting for months to years without any systemic symptoms. [Paediatric Lymph node Tuberculosis, 2022, p. 1]",
+     "mode": "condition",
+     "latency_s": 3.77
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N19",
+     "kind": "confusable: adult vs child lymph node TB",
+     "question": "In adults, what size of lymph node enlargement should prompt evaluation for lymph node tuberculosis?",
+     "expected": [
+      [
+       "stw-v2-adult-extrapulmonary-tuberculo-adult-lymph-node-tuberculosis",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Lymphnode enlargement > 1cm",
+     "quote_source": "stw-v2-adult-extrapulmonary-tuberculo-adult-lymph-node-tuberculosis p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v2-adult-extrapulmonary-tuberculo-adult-lymph-node-tuberculosis",
+      "stw-v2-paediatric-tuberculosis-paediatric-lymph-node-tuberculosis"
+     ],
+     "citations": [
+      {
+       "document": "Adult Lymph Node Tuberculosis",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964690_2_adult_lymphadenopathy_18032022.pdf#page=1",
+       "doc_id": "stw-v2-adult-extrapulmonary-tuberculo-adult-lymph-node-tuberculosis",
+       "statement_ids": [
+        "stw-v2-adult-extrapulmonary-tuberculo-adult-lymph-node-tuberculosis:p1:s1",
+        "stw-v2-adult-extrapulmonary-tuberculo-adult-lymph-node-tuberculosis:p1:s5",
+        "stw-v2-adult-extrapulmonary-tuberculo-adult-lymph-node-tuberculosis:p1:s8"
+       ]
+      }
+     ],
+     "answer": "In adults, lymph node tuberculosis should be suspected in the presence of swelling (>1 cm) in the neck or armpit, or swelling (>2 cm) in the groin. [Adult Lymph Node Tuberculosis, 2022, p. 1] In adults, evaluation is indicated for lymphnode enlargement > 1cm with or without systemic symptoms in accessible sites by performing FNAC / LN aspirate for NAAT. [Adult Lymph Node Tuberculosis, 2022, p. 1] In adults, evaluation should also be performed for abdominal/mediastinal (inaccessible) lymphnode enlargement > 1cm with or without systemic symptoms by sending sputum or induced sputum for NAAT. [Adult Lymph Node Tuberculosis, 2022, p. 1]",
+     "mode": "condition",
+     "latency_s": 4.27
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N20",
+     "kind": "confusable: haemodialysis vs peritoneal dialysis",
+     "question": "Which vascular access is preferred for haemodialysis?",
+     "expected": [
+      [
+       "stw-v1-nephrology-hemodialysis",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Fistula First-refer for AVF when dialysis is fore-seeable",
+     "quote_source": "stw-v1-nephrology-hemodialysis p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-nephrology-hemodialysis",
+      "stw-v1-nephrology-chronic-kidney-disease-ckd",
+      "stw-v1-nephrology-peritoneal-dialysis"
+     ],
+     "citations": [
+      {
+       "document": "Hemodialysis",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807343_hemodialysis-new2.pdf#page=1",
+       "doc_id": "stw-v1-nephrology-hemodialysis",
+       "statement_ids": [
+        "stw-v1-nephrology-hemodialysis:p1:s13",
+        "stw-v1-nephrology-hemodialysis:p1:s12"
+       ]
+      }
+     ],
+     "answer": "The preferred order of vascular access for haemodialysis is AVF > AV graft > tunnelled catheter > temporary catheter (IJV; avoid subclavian). [Hemodialysis, 2019, p. 1] If kidney failure/AEIOU indication is not currently urgent, access should be planned early with a Fistula First approach by referring for AVF when dialysis is foreseeable and preserving veins. [Hemodialysis, 2019, p. 1]",
+     "mode": "condition",
+     "latency_s": 2.29
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "N21",
+     "kind": "symptom-only",
+     "question": "A patient has recurrent headaches with visual aura, sensitivity to light and sound and nausea, relieved by sleep. What should be done?",
+     "expected": [
+      [
+       "stw-v1-neurology-headache",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "Side alternating, associated visual aura, photo-phono phobia, nausea, relieved by sleep or analgesics",
+     "quote_source": "stw-v1-neurology-headache p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-neurology-headache"
+     ],
+     "citations": [
+      {
+       "document": "Headache",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952344_neurology_headache.pdf#page=1",
+       "doc_id": "stw-v1-neurology-headache",
+       "statement_ids": [
+        "stw-v1-neurology-headache:p1:s7",
+        "stw-v1-neurology-headache:p1:s9",
+        "stw-v1-neurology-headache:p1:s8",
+        "stw-v1-neurology-headache:p1:s10"
+       ]
+      }
+     ],
+     "answer": "These symptoms are characteristic of migraine, which presents with side alternating headache, associated visual aura, photo-phono phobia, nausea, and relief by sleep or analgesics. [Headache, 2019, p. 1] At PHC, acute management of migraine consists of analgesics (Paracetamol 650 mg, or Indomethacin 50 mg) and antiemetics (Prochlorperazine 10mg), along with lifestyle changes including good sleep at least 6 hrs, food habit modification, and avoiding triggers of migraine. [Headache, 2019, p. 1] At PHC, if migraine frequency is > 2 /month, start a prophylaxis trial for 2 months with Propranolol 40 mg OD or Flunarizine 10 mg OD. [Headache, 2019, p. 1] At a district hospital, perform brain imaging for migraine if there are atypical symptoms. [Headache, 2019, p. 1]",
+     "mode": "condition",
+     "latency_s": 3.31
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N22",
+     "kind": "symptom-only",
+     "question": "An elderly man cannot pass urine and has a painful, distended lower abdomen. What should be done?",
+     "expected": [
+      [
+       "stw-v1-urology-acute-urinary-retention",
+       [
+        1
+       ]
+      ]
+     ],
+     "quote": "ASEPTIC AND ATRAUMATIC CATHETERIZATION TO PREVENT LIFE LONG MISERY OF STRICTURE",
+     "quote_source": "stw-v1-urology-acute-urinary-retention p1"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v1-urology-acute-urinary-retention"
+     ],
+     "citations": [
+      {
+       "document": "Acute Urinary Retention",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800257_acuteurinaryretentioninmen3.pdf#page=1",
+       "doc_id": "stw-v1-urology-acute-urinary-retention",
+       "statement_ids": [
+        "stw-v1-urology-acute-urinary-retention:p1:s8",
+        "stw-v1-urology-acute-urinary-retention:p1:s12",
+        "stw-v1-urology-acute-urinary-retention:p1:s11",
+        "stw-v1-urology-acute-urinary-retention:p1:s23",
+        "stw-v1-urology-acute-urinary-retention:p1:s13",
+        "stw-v1-urology-acute-urinary-retention:p1:s3",
+        "stw-v1-urology-acute-urinary-retention:p1:s2",
+        "stw-v1-urology-acute-urinary-retention:p1:s9"
+       ]
+      }
+     ],
+     "answer": "As acute urinary retention is an emergency, no investigation is required before catheterization to relieve symptoms, and the volume of drained urine must be documented. [Acute Urinary Retention, 2019, p. 1] Attempt gentle urethral catheterization using an aseptic technique with proper cleaning, adequate lubrication, and a 14 or 12 Fr Foley urethral catheter, ensuring it is not removed earlier than a day. [Acute Urinary Retention, 2019, p. 1] Catheterization must be aseptic and atraumatic to prevent the lifelong misery of stricture. [Acute Urinary Retention, 2019, p. 1] If catheterization fails, perform a suprapubic cystostomy if adequately trained, or refer to a urologist. [Acute Urinary Retention, 2019, p. 1] Obtain a clinical history covering urinary symptoms, associated features, past retentions, medication history, and precipitating causes, and perform an examination assessing the bladder, external genitalia, DRE, and focused neurological findings. [Acute Urinary Retention, 2019, p. 1] Desirable investigations include CBC, S. Glucose, S. Creatinine and Electrolytes, USG KUB, and urine analysis and culture of the drained urine. [Acute Urinary Retention, 2019, p. 1]",
+     "mode": "condition",
+     "latency_s": 4.77
+    },
+    "s": {
+     "hit1": true,
+     "hit3": true,
+     "abstain_ok": true,
+     "page_hit": true,
+     "citations": [
+      true
+     ],
+     "numbers": [
+      true,
+      true
+     ]
+    }
+   },
+   {
+    "q": {
+     "id": "N23",
+     "kind": "not covered",
+     "question": "What disease-modifying therapy is recommended for relapsing multiple sclerosis?",
+     "expected": [],
+     "quote": null,
+     "why_not_covered": "No extracted document mentions multiple sclerosis"
+    },
+    "r": {
+     "abstained": true,
+     "ranked": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025",
+      "stw-v2-investigations-treatment-att-hepatitis",
+      "stw-v1-neurology-neuro-infections"
+     ],
+     "citations": [],
+     "answer": "Not covered in the ICMR documents I have.",
+     "mode": "condition",
+     "latency_s": 4.52
+    },
+    "s": {
+     "hit1": false,
+     "hit3": false,
+     "abstain_ok": true,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "N24",
+     "kind": "not covered",
+     "question": "What is the pyridostigmine dose for myasthenia gravis?",
+     "expected": [],
+     "quote": null,
+     "why_not_covered": "Myasthenia gravis appears only as a differential in the acute paralysis STW; pyridostigmine appears nowhere"
+    },
+    "r": {
+     "abstained": true,
+     "ranked": [
+      "stw-v1-neurology-acute-paralysis",
+      "stw-v1-neurology-dementia",
+      "stw-v2-paediatric-tuberculosis-paediatric-intrathoracic-tuberculosis"
+     ],
+     "citations": [],
+     "answer": "Not covered in the ICMR documents I have.",
+     "mode": "condition",
+     "latency_s": 4.48
+    },
+    "s": {
+     "hit1": false,
+     "hit3": false,
+     "abstain_ok": true,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "N25",
+     "kind": "not covered",
+     "question": "What factor replacement is recommended for a bleeding episode in haemophilia A?",
+     "expected": [],
+     "quote": null,
+     "why_not_covered": "Haemophilia is mentioned once in passing (hip osteoarthritis STW); no treatment is given"
+    },
+    "r": {
+     "abstained": true,
+     "ranked": [
+      "stw-v1-ent-epistaxis",
+      "stw-v1-paediatrics-dengue-fever",
+      "stw-v4-interventional-radiology-image-guided-management-of-haemoptysis"
+     ],
+     "citations": [],
+     "answer": "Not covered in the ICMR documents I have.",
+     "mode": "condition",
+     "latency_s": 2.29
+    },
+    "s": {
+     "hit1": false,
+     "hit3": false,
+     "abstain_ok": true,
+     "page_hit": false,
+     "citations": [],
+     "numbers": []
+    }
+   },
+   {
+    "q": {
+     "id": "G1",
+     "kind": "drug",
+     "question": "Which conditions is azithromycin recommended for?",
+     "drug_pattern": "azithromycin",
+     "expected_pages": [
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       24
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       35
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       40
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       54
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       77
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       90
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       94
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       98
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       110
+      ],
+      [
+       "stw-v1-pulmonology-acute-respiratory-infections-ari",
+       1
+      ],
+      [
+       "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd",
+       1
+      ]
+     ],
+     "expected_rule": "extracted clinical pages whose PDF text matches /azithromycin[^.]{0,40}\\d+ ?mg/"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025",
+      "stw-v1-pulmonology-acute-respiratory-infections-ari"
+     ],
+     "citations": [
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 24,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=24",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p24:s4"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 40,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=40",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p40:s2"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 49,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=49",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p49:s4"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 54,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=54",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p54:s3",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p54:s11"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 77,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=77",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p77:s3",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p77:s6"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 90,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=90",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s2",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s6"
+       ]
+      },
+      {
+       "document": "Acute respiratory infections(ARI)",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725963734_pulmonology_acute_respiratory_infections.pdf#page=1",
+       "doc_id": "stw-v1-pulmonology-acute-respiratory-infections-ari",
+       "statement_ids": [
+        "stw-v1-pulmonology-acute-respiratory-infections-ari:p1:s28"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 94,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=94",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p94:s9"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 98,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=98",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p98:s4"
+       ]
+      }
+     ],
+     "answer": "Azithromycin is recommended as an alternative for uncomplicated rheumatic fever with confirmed penicillin allergy, acute onset diarrhoea with danger signs as first-line therapy, and epididymo-orchitis in young sexually active men. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 24] [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 40] [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 49] It is also indicated as an alternative for complicated laryngitis/laryngopharyngitis/URTI with persistent symptoms and new onset fever, and as a preferred drug for membranous pharyngitis. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 54] For ocular conditions, azithromycin is recommended as an alternative regimen in ophthalmia neonatorum and in combination regimens for trachoma. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 77] In community-acquired pneumonia, it is an alternative therapy for OPD-managed cases with or without comorbidities, as well as for hospitalized non-ICU patients with suspected atypical pathogens or specific risk factors. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 90] [Acute respiratory infections(ARI), 2019, p. 1] Additionally, azithromycin may be used instead of erythromycin in toxin-mediated syndromes and is an alternative treatment for insect bites with possible subsequent secondary infection. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 94] [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 98]",
+     "mode": "condition",
+     "latency_s": 4.18
+    },
+    "s": {
+     "precision": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "recall_hits": 8,
+     "recall_total": 11,
+     "citations": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "abstained": false
+    }
+   },
+   {
+    "q": {
+     "id": "G2",
+     "kind": "drug",
+     "question": "For which infections is ceftriaxone recommended?",
+     "drug_pattern": "ceftriaxone",
+     "expected_pages": [
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       26
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       27
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       31
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       35
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       40
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       41
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       42
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       49
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       50
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       57
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       69
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       75
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       77
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       86
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       88
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       90
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       92
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       106
+      ],
+      [
+       "stw-v1-neurology-neuro-infections",
+       1
+      ],
+      [
+       "stw-v1-paediatrics-acute-encephalitis-syndrome-aes",
+       1
+      ],
+      [
+       "stw-v1-paediatrics-sepsis",
+       1
+      ],
+      [
+       "stw-v1-paediatrics-severe-acute-malnutrition-sam",
+       1
+      ],
+      [
+       "stw-v3-dermatology-bacterial-skin-infections",
+       1
+      ],
+      [
+       "stw-v3-gastroenterology-gastrointestinal-bleed-part-a",
+       1
+      ],
+      [
+       "stw-v3-gastroenterology-liver-failure",
+       1
+      ]
+     ],
+     "expected_rule": "extracted clinical pages whose PDF text matches /ceftriaxone[^.]{0,40}\\d+ ?(mg|g)\\b/"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025"
+     ],
+     "citations": [
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 27,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=27",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p27:s1"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 31,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=31",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p31:s14",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p31:s15"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 35,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=35",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p35:s10"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 41,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=41",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p41:s8"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 42,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=42",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p42:s3"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 75,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=75",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p75:s6"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 77,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=77",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p77:s2"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 86,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=86",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p86:s2"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 106,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=106",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p106:s1"
+       ]
+      }
+     ],
+     "answer": "Ceftriaxone is recommended as first-line therapy for acute meningitis and is used for CNS infections. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 27] [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 31] It is recommended as a first-line regimen for complicated enteric fever in inpatients. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 35] It serves as alternative therapy for cholecystitis & cholangitis (without signs of sepsis) and appendicitis without any abscess. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 41] [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 42] It is also used in musculoskeletal infections, ophthalmia neonatorum, and complicated periocular infections with intracranial extension. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 75] [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 77] [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 86] Additionally, ceftriaxone is the first-line treatment for acute onset undifferentiated fever in infections in asplenia. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 106]",
+     "mode": "condition",
+     "latency_s": 3.79
+    },
+    "s": {
+     "precision": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "recall_hits": 9,
+     "recall_total": 25,
+     "citations": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "abstained": false
+    }
+   },
+   {
+    "q": {
+     "id": "G3",
+     "kind": "drug",
+     "question": "In which conditions is metronidazole recommended?",
+     "drug_pattern": "metronidazole",
+     "expected_pages": [
+      [
+       "gl-guidelines-for-management-of-type-1-diabetes",
+       116
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       25
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       32
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       40
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       41
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       42
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       48
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       51
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       57
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       63
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       73
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       74
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       75
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       85
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       102
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       117
+      ],
+      [
+       "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       123
+      ],
+      [
+       "stw-v1-paediatrics-diarrhea",
+       1
+      ],
+      [
+       "stw-v1-paediatrics-severe-acute-malnutrition-sam",
+       1
+      ],
+      [
+       "stw-v3-gastroenterology-gastrointestinal-bleed-part-a",
+       1
+      ],
+      [
+       "stw-v4-interventional-radiology-image-guided-drainage-of-intra-abdominal-abscess",
+       1
+      ],
+      [
+       "stw-v4-orthopaedics-open-fractures",
+       1
+      ]
+     ],
+     "expected_rule": "extracted clinical pages whose PDF text matches /metronidazole[^.]{0,40}\\d+ ?mg/"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025",
+      "stw-v1-ent-chronic-rhinosinusitis"
+     ],
+     "citations": [
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 40,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=40",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p40:s7"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 41,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=41",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p41:s1"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 32,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=32",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p32:s18",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p32:s19"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 75,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=75",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p75:s19"
+       ]
+      },
+      {
+       "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+       "year": 2025,
+       "page": 102,
+       "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=102",
+       "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+       "statement_ids": [
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p102:s3",
+        "gl-national-treatment-guidelines-antimicrobial-use-2025:p102:s5"
+       ]
+      },
+      {
+       "document": "Chronic Rhinosinusitis",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952351_ent_chronic_rhinosinusitis.pdf#page=1",
+       "doc_id": "stw-v1-ent-chronic-rhinosinusitis",
+       "statement_ids": [
+        "stw-v1-ent-chronic-rhinosinusitis:p1:s14"
+       ]
+      }
+     ],
+     "answer": "In acute gastroenteritis with dysentery (blood in stool), metronidazole 400mg TDS (preferably oral) is added after stool routine microscopy to rule out Entamoeba histiolytica. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 40] For liver abscess without predisposing hepato-biliary tract abnormality or immunocompromised condition, first-line therapy includes Metronidazole 750mg q8h (IV or oral) for a total of 10 days. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 41] Metronidazole is also used in CNS infections and musculoskeletal infections. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 32] [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 75] For periodontitis, first-line treatment is Metronidazole 400mg q8h. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 102] For complicated odontogenic infections, including Ludwig’s Angina, Odontogenic Sinusitis, Cavernous Sinus Thrombosis, and Brain Abscess, first-line treatment is Metronidazole 400mg q8h plus Amoxicillin 1g q8h. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 102] Maxillary sinusitis caused by upper dental (particularly 1st molar) infection is to be treated with metronidazole. [Chronic Rhinosinusitis, 2019, p. 1]",
+     "mode": "condition",
+     "latency_s": 5.07
+    },
+    "s": {
+     "precision": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "recall_hits": 5,
+     "recall_total": 22,
+     "citations": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "abstained": false
+    }
+   },
+   {
+    "q": {
+     "id": "G4",
+     "kind": "drug",
+     "question": "When should aspirin be avoided or is it contraindicated?",
+     "drug_pattern": "aspirin",
+     "expected_pages": [
+      [
+       "stw-v1-cardiology-atrial-fibrillation",
+       1
+      ],
+      [
+       "stw-v3-dermatology-varicella-and-herpes",
+       1
+      ],
+      [
+       "stw-v3-gastroenterology-gastrointestinal-bleed-part-a",
+       1
+      ]
+     ],
+     "expected_rule": "extracted clinical pages whose PDF text matches /(avoid|contraindicat|stop)[^.]{0,60}aspirin|aspirin[^.]{0,40}(avoid|contraindicat)/"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v4-cardiothoracic-and-vascular-su-surgical-management-of-coronary-artery-disease",
+      "stw-v3-gastroenterology-gastrointestinal-bleed-part-b",
+      "stw-v3-gastroenterology-gastrointestinal-bleed-part-a"
+     ],
+     "citations": [
+      {
+       "document": "Gastrointestinal Bleed Part A",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_gastrointestinal_bleed_part_a.pdf#page=1",
+       "doc_id": "stw-v3-gastroenterology-gastrointestinal-bleed-part-a",
+       "statement_ids": [
+        "stw-v3-gastroenterology-gastrointestinal-bleed-part-a:p1:s12"
+       ]
+      },
+      {
+       "document": "Surgical Management of Coronary Artery Disease",
+       "year": 2024,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643576_5_surgery_for_cad.pdf#page=1",
+       "doc_id": "stw-v4-cardiothoracic-and-vascular-su-surgical-management-of-coronary-artery-disease",
+       "statement_ids": [
+        "stw-v4-cardiothoracic-and-vascular-su-surgical-management-of-coronary-artery-disease:p1:s7"
+       ]
+      },
+      {
+       "document": "Atrial Fibrillation",
+       "year": 2019,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823343_cardiology_1-1.pdf#page=1",
+       "doc_id": "stw-v1-cardiology-atrial-fibrillation",
+       "statement_ids": [
+        "stw-v1-cardiology-atrial-fibrillation:p1:s11"
+       ]
+      }
+     ],
+     "answer": "In acute gastrointestinal bleed, aspirin should be stopped as a precipitant. [Gastrointestinal Bleed Part A, 2022, p. 1] Before elective surgery, discontinue aspirin 48 hours prior to surgery. [Surgical Management of Coronary Artery Disease, 2024, p. 1] Concomitant aspirin should be avoided as a measure to reduce high bleeding risk in atrial fibrillation. [Atrial Fibrillation, 2019, p. 1]",
+     "mode": "condition",
+     "latency_s": 3.89
+    },
+    "s": {
+     "precision": [
+      true,
+      true,
+      true
+     ],
+     "recall_hits": 2,
+     "recall_total": 3,
+     "citations": [
+      true,
+      true,
+      true
+     ],
+     "abstained": false
+    }
+   },
+   {
+    "q": {
+     "id": "G5",
+     "kind": "drug",
+     "question": "When is methotrexate contraindicated or to be avoided?",
+     "drug_pattern": "methotrexate",
+     "expected_pages": [
+      [
+       "stw-v3-dermatology-psoriasis",
+       1
+      ]
+     ],
+     "expected_rule": "extracted clinical pages whose PDF text matches /(avoid|contraindicat)[^.]{0,60}methotrexate|methotrexate[^.]{0,60}(avoid|contraindicat)/"
+    },
+    "r": {
+     "abstained": false,
+     "ranked": [
+      "stw-v3-dermatology-psoriasis",
+      "stw-v4-orthopaedics-osteoarthritis-of-knee-joint",
+      "gl-guidelines-for-management-of-type-2-diabetes"
+     ],
+     "citations": [
+      {
+       "document": "Psoriasis",
+       "year": 2022,
+       "page": 1,
+       "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967366_psoriasis.pdf#page=1",
+       "doc_id": "stw-v3-dermatology-psoriasis",
+       "statement_ids": [
+        "stw-v3-dermatology-psoriasis:p1:s6"
+       ]
+      }
+     ],
+     "answer": "In children: Methotrexate should be avoided in children scheduled for live vaccines. [Psoriasis, 2022, p. 1]",
+     "mode": "condition",
+     "latency_s": 2.28
+    },
+    "s": {
+     "precision": [
+      true
+     ],
+     "recall_hits": 1,
+     "recall_total": 1,
+     "citations": [
+      true
+     ],
+     "abstained": false
+    }
+   }
+  ]
+ }
+}

@@ -1,4 +1,4 @@
-Graph stats  2026-12-17 09:12 UTC
+Graph stats  2026-12-17 10:04 UTC
 
 total nodes             23,148   target > 14,000: PASS   AuraDB Free cap 200,000: OK
 total relationships     68,105   AuraDB Free cap 400,000: OK
@@ -45,4 +45,4 @@ statements with no page link                0   target 0: PASS
 duplicate ids                               0   target 0: PASS
 nodes without an id                         0
 clinical relationships missing doc_id/page/statement_id    0   target 0: PASS
-statements flagged needs_review            57 of 7,634
+statements flagged needs_review            36 of 7,634
