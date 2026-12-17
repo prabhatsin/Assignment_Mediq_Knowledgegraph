@@ -69,13 +69,17 @@ class Ledger:
 
 LEDGER = Ledger(SPEND_LEDGER, PHASE4_LIMIT)
 _client = None
+_client_lock = threading.Lock()
 
 
 def client():
+    """One shared client. Created under a lock: two threads creating it at once left one
+    copy to be garbage-collected and closed while still in use (round-2 crash)."""
     global _client
-    if _client is None:
-        from google import genai
-        _client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
+    with _client_lock:
+        if _client is None:
+            from google import genai
+            _client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
     return _client
 
 
