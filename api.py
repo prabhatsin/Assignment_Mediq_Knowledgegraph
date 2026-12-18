@@ -46,6 +46,18 @@ def daily_quota_left() -> int:
         COUNTER.parent.mkdir(parents=True, exist_ok=True)
         COUNTER.write_text(json.dumps({today: n}))
     return DAILY_LIMIT - n
+# Whole-answer cache: an identical question (same wording after normalising case and
+# spaces) under the same retrieval version is answered from disk, without running
+# retrieval or calling Gemini. Lives next to the spend ledger (the volume on Railway).
+ANSWER_CACHE = Path(llm.CACHE) / "answers"
+
+
+def _answer_key(question: str) -> Path:
+    import hashlib
+    norm = " ".join(question.lower().split())
+    return ANSWER_CACHE / (hashlib.sha256(f"{hybrid.VERSION}|{norm}".encode()).hexdigest() + ".json")
+
+
 RATE = (10, 60.0)                      # at most 10 questions per minute per client IP
 _hits: dict[str, deque] = defaultdict(deque)
 
@@ -69,6 +81,13 @@ def index() -> FileResponse:
 def ask(body: AskIn, request: Request) -> dict:
     if rate_limited(request.client.host if request.client else "unknown"):
         raise HTTPException(429, "Too many questions: limit is 10 per minute.")
+    t0 = time.time()
+    hit = _answer_key(body.question)
+    if hit.exists():                   # cached answers cost nothing: not counted per day
+        r = json.loads(hit.read_text())
+        r.update(cached=True, latency_ms=round((time.time() - t0) * 1000))
+        r["timings_ms"] = {"total": r["latency_ms"], "answer_cache": r["latency_ms"]}
+        return r
     if daily_quota_left() < 0:
         raise HTTPException(429, f"Daily question limit ({DAILY_LIMIT}) reached; try again tomorrow (UTC).")
     try:
@@ -76,6 +95,13 @@ def ask(body: AskIn, request: Request) -> dict:
     except llm.SpendLimit as e:
         raise HTTPException(503, str(e)) from e
     r.pop("evidence", None)
+    if not r.get("reason", "").startswith("validation failed"):   # keep answers and refusals
+        try:
+            ANSWER_CACHE.mkdir(parents=True, exist_ok=True)
+            hit.write_text(json.dumps(r))
+        except OSError:
+            pass                       # caching is best effort; never fail the request
+    r["cached"] = False
     return r
 
 
