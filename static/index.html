@@ -4,184 +4,518 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ICMR Clinical Q&amp;A</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #f6f7f9; --panel: #ffffff; --text: #17202a; --muted: #5d6b7a; --line: #dfe4ea;
-    --accent: #1f5f99; --accent-soft: #e8f1fa; --warn-bg: #fff4dd; --warn-text: #7a4b00;
-    --ok: #1d7a46; --chip: #eef1f4;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: #12161b; --panel: #1b2128; --text: #e6eaee; --muted: #9aa7b4; --line: #2c343d;
-      --accent: #7fb6ea; --accent-soft: #1d2c3b; --warn-bg: #3a2e12; --warn-text: #f2cf86;
-      --ok: #6fd19a; --chip: #252d36;
-    }
+    --bg: #f4f7f7; --panel: #ffffff; --ink: #14212b; --muted: #4c5c66; --line: #d3dcdf;
+    --teal: #0c5c63; --teal-ink: #ffffff; --teal-soft: #e6f0f1; --teal-line: #9fbfc3;
+    --amber-bg: #fff4dc; --amber-line: #e0b54a; --amber-ink: #6b4500;
+    --error-bg: #fdecec; --error-ink: #8a1f1f; --focus: #0c5c63;
+    --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
   }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text);
-         font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 880px; margin: 0 auto; padding: 28px 16px 48px; }
-  header h1 { font-size: 1.45rem; margin: 0 0 4px; }
-  header p { margin: 0; color: var(--muted); font-size: .92rem; }
-  .disclaimer { margin: 14px 0 20px; padding: 10px 14px; border-left: 4px solid var(--accent);
-                background: var(--accent-soft); border-radius: 6px; font-size: .92rem; }
-  form { display: flex; gap: 8px; }
-  textarea { flex: 1; min-height: 52px; resize: vertical; padding: 12px; font: inherit;
-             color: var(--text); background: var(--panel); border: 1px solid var(--line);
-             border-radius: 8px; }
-  button { padding: 0 18px; font: inherit; font-weight: 600; color: #fff; background: var(--accent);
-           border: 0; border-radius: 8px; cursor: pointer; }
-  button:disabled { opacity: .55; cursor: wait; }
-  .examples { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 22px; }
-  .examples button { background: var(--chip); color: var(--text); font-weight: 400;
-                     font-size: .86rem; padding: 6px 10px; border-radius: 999px; }
-  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
-           padding: 16px 18px; margin-bottom: 14px; }
-  .panel h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em;
-              color: var(--muted); margin: 0 0 8px; }
-  #answer p { margin: 0 0 8px; }
-  .cite { color: var(--accent); text-decoration: none; font-size: .88rem; white-space: nowrap; }
-  .cite:hover { text-decoration: underline; }
-  .warn { display: block; margin: 4px 0 8px; padding: 6px 10px; border-radius: 6px;
-          background: var(--warn-bg); color: var(--warn-text); font-size: .9rem; }
-  .applies { color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line);
-             padding-top: 8px; margin-top: 8px; }
-  .abstain { font-weight: 600; }
-  .card { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin-bottom: 8px; }
-  .card b { display: block; }
-  .meta { color: var(--muted); font-size: .86rem; }
-  .tag { display: inline-block; background: var(--chip); border-radius: 4px; padding: 1px 6px;
-         font-size: .78rem; margin-right: 4px; }
-  ol.path { margin: 0; padding-left: 20px; font-size: .86rem; color: var(--muted); }
-  .footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px;
-            color: var(--muted); font-size: .84rem; margin-top: 18px; }
-  .conf { font-weight: 600; }
-  .hidden { display: none; }
-  @media (max-width: 560px) { form { flex-direction: column; } button[type=submit] { padding: 10px; } }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--sans); }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+  a { color: var(--teal); }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
+  .mono { font-family: var(--mono); font-size: 0.95em; letter-spacing: -0.01em; white-space: nowrap; }
+
+  /* header / footer */
+  header.site { background: var(--panel); border-bottom: 1px solid var(--line); }
+  header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; flex-wrap: wrap; }
+  header.site h1 { font-size: 1.05rem; font-weight: 600; margin: 0; }
+  #counts { font-family: var(--mono); font-size: 0.86rem; color: var(--muted); }
+  footer.site { background: var(--panel); border-top: 1px solid var(--line); margin-top: 48px; }
+  footer.site .wrap { padding-top: 18px; padding-bottom: 18px; color: var(--muted); font-size: 0.9rem; }
+
+  /* question */
+  main.wrap { padding-top: 36px; }
+  label.qlabel { display: block; color: var(--muted); font-size: 0.95rem; margin-bottom: 8px; }
+  form.ask { display: flex; gap: 8px; background: var(--panel); border: 1px solid #93a4ab; border-radius: 6px; padding: 6px; }
+  form.ask input { flex: 1; min-width: 0; border: 0; font: 400 1.15rem var(--sans); color: var(--ink); padding: 10px 14px; background: transparent; }
+  form.ask input:focus-visible { outline: none; }
+  form.ask:focus-within { outline: 3px solid var(--focus); outline-offset: 2px; }
+  button.primary { background: var(--teal); color: var(--teal-ink); border: 0; border-radius: 5px; font: 600 1rem var(--sans); padding: 0 22px; min-height: 46px; cursor: pointer; }
+  button.primary:disabled { opacity: .6; cursor: progress; }
+  ul.examples { list-style: none; padding: 0; margin: 18px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 32px; }
+  ul.examples li { border-top: 1px solid var(--line); }
+  ul.examples button { all: unset; box-sizing: border-box; display: block; width: 100%; padding: 10px 0; color: var(--ink); cursor: pointer; font-size: 0.95rem; }
+  ul.examples button:hover { color: var(--teal); text-decoration: underline; }
+  ul.examples button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+  /* status */
+  #status { margin-top: 28px; }
+  #status:empty { margin-top: 0; }
+  .notice { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 18px 22px; }
+  .notice h2 { font-size: 1.05rem; margin: 0 0 4px; }
+  .notice p { margin: 0; color: var(--muted); }
+  .notice.error { background: var(--error-bg); border-color: #e5b4b4; }
+  .notice.error h2 { color: var(--error-ink); }
+  .notice .actions { margin-top: 12px; }
+  .progress { height: 3px; background: var(--teal-soft); border-radius: 2px; overflow: hidden; margin-top: 14px; }
+  .progress span { display: block; height: 100%; width: 35%; background: var(--teal); animation: slide 1.6s ease-in-out infinite; }
+  @keyframes slide { 0% { transform: translateX(-100%); } 100% { transform: translateX(300%); } }
+  @media (prefers-reduced-motion: reduce) { .progress span { animation: none; width: 100%; opacity: .4; } }
+
+  /* answer card */
+  #result { margin-top: 28px; }
+  #result:empty { margin-top: 0; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+  .card-top { display: grid; grid-template-columns: minmax(0, 2.6fr) minmax(260px, 1fr); }
+  .answer-col { padding: 28px 32px; }
+  .side-col { border-left: 1px solid var(--line); }
+  .side-col > section { padding: 24px 28px; }
+  .side-col > section + section { border-top: 1px solid var(--line); }
+  .eyebrow { color: var(--teal); font-weight: 600; font-size: 0.95rem; margin: 0 0 12px; }
+  .answer-text { font-size: 1.25rem; line-height: 1.65; }
+  .answer-text p { margin: 0 0 14px; }
+  .answer-text h3 { font-size: 0.95rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 18px 0 6px; }
+  .answer-text h3:first-child { margin-top: 0; }
+  .chip { display: inline-flex; align-items: center; justify-content: center; min-width: 1.45em; height: 1.45em; padding: 0 .3em; margin-left: .25em; vertical-align: .15em; font: 500 0.7em var(--mono); color: var(--teal); background: var(--teal-soft); border: 1px solid var(--teal-line); border-radius: 3px; text-decoration: none; }
+  .chip:hover { background: var(--teal); color: #fff; }
+  .warn { display: flex; gap: 10px; align-items: flex-start; background: var(--amber-bg); border: 1px solid var(--amber-line); border-radius: 5px; padding: 10px 12px; margin: 0 0 14px; font-size: 1rem; line-height: 1.5; color: var(--amber-ink); }
+  .warn svg { flex: none; margin-top: 2px; }
+  .info { color: var(--muted); font-size: 0.95rem; margin: 6px 0 0; }
+  .hint { color: var(--muted); font-size: 0.92rem; margin: 14px 0 0; }
+  .split-note { background: var(--teal-soft); border-radius: 5px; padding: 8px 12px; font-size: 0.95rem; margin: 0 0 14px; }
+  .gcard + .gcard { margin-top: 18px; padding-top: 18px; border-top: 1px dashed var(--line); }
+  .gcard h3 { font-size: 1.05rem; line-height: 1.4; margin: 0 0 10px; }
+  dl.meta { display: grid; grid-template-columns: auto 1fr; gap: 6px 18px; margin: 0; font-size: 0.95rem; }
+  dl.meta dt { color: var(--muted); }
+  dl.meta dd { margin: 0; }
+  .src-doc + .src-doc { margin-top: 16px; }
+  .src-doc h3 { font-size: .95rem; font-weight: 500; line-height: 1.4; margin: 0 0 8px; }
+  ol.sources { list-style: none; padding: 0; margin: 0; }
+  ol.sources li { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  ol.sources li + li { margin-top: 8px; }
+  ol.sources .chip { margin: 0; font-size: .85rem; height: 1.7em; min-width: 1.7em; }
+  a.btn { display: inline-flex; align-items: center; gap: 6px; background: var(--teal); color: #fff; text-decoration: none; font-weight: 600; font-size: .88rem; border-radius: 4px; padding: 4px 10px; }
+
+  /* drug table */
+  table.drug { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.5; }
+  table.drug caption { text-align: left; font-size: 1.1rem; margin-bottom: 10px; }
+  table.drug th, table.drug td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  table.drug th { color: var(--muted); font-weight: 500; font-size: .9rem; }
+
+  /* evidence trail */
+  .trail-wrap { border-top: 1px solid var(--line); padding: 26px 32px 30px; }
+  .trail-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .trail-head h2 { font-size: 1.4rem; margin: 0; }
+  .trail-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+  .trail + .trail { margin-top: 26px; padding-top: 22px; border-top: 1px dashed var(--line); }
+  .trail-title { font-size: .95rem; color: var(--muted); margin: 18px 0 0; }
+  ol.steps { list-style: none; padding: 0; margin: 14px 0 0; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; }
+  ol.steps li { position: relative; padding-right: 16px; }
+  .art { height: 92px; display: flex; align-items: flex-end; margin-bottom: 14px; }
+  .dot { position: relative; height: 16px; margin-bottom: 10px; }
+  .dot::before { content: ""; position: absolute; top: 7px; left: 0; right: -16px; height: 2px; background: var(--teal); }
+  ol.steps li:last-child .dot::before { display: none; }
+  .dot::after { content: ""; position: absolute; left: 0; top: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--panel); border: 2px solid var(--teal); }
+  ol.steps li:last-child .dot::after { background: var(--teal); }
+  .step-label { color: var(--muted); font-size: .9rem; }
+  .step-value { font-weight: 500; font-size: 1.05rem; line-height: 1.4; overflow-wrap: anywhere; }
+  .step-value a.page { font-family: var(--mono); font-size: 1.15rem; }
+
+  @media (max-width: 960px) {
+    .card-top { grid-template-columns: 1fr; }
+    .side-col { border-left: 0; border-top: 1px solid var(--line); }
+    ul.examples { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 700px) {
+    .wrap { padding: 0 16px; }
+    main.wrap { padding-top: 22px; }
+    form.ask { flex-direction: column; }
+    button.primary { width: 100%; }
+    ul.examples { grid-template-columns: 1fr; }
+    .answer-col, .side-col > section, .trail-wrap { padding: 20px 18px; }
+    .answer-text { font-size: 1.15rem; }
+    ol.steps { grid-auto-flow: row; grid-auto-columns: auto; }
+    ol.steps li { display: grid; grid-template-columns: 22px 1fr; column-gap: 12px; padding: 0 0 16px; }
+    .art { display: none; }
+    .dot { grid-row: 1 / span 2; height: auto; margin: 0; }
+    .dot::before { top: 16px; left: 6px; right: auto; width: 2px; bottom: -16px; height: auto; }
+    ol.steps li:last-child .dot::before { display: none; }
+    .dot::after { top: 2px; }
+    table.drug, table.drug tbody, table.drug tr, table.drug td { display: block; width: 100%; }
+    table.drug thead { display: none; }
+    table.drug tr { border-bottom: 1px solid var(--line); padding: 8px 0; }
+    table.drug td { border: 0; padding: 2px 0; }
+  }
 </style>
 </head>
 <body>
-<main>
-  <header>
+<header class="site">
+  <div class="wrap">
     <h1>ICMR Clinical Q&amp;A</h1>
-    <p>Answers grounded only in ICMR Standard Treatment Workflows and ICMR / NCDC guidelines, with page citations.</p>
-  </header>
-  <div class="disclaimer">For clinicians and education. Based on ICMR documents. Not a substitute for clinical judgement.</div>
-
-  <form id="ask">
-    <textarea id="q" maxlength="500" placeholder="Ask a clinical question, e.g. What dose of aspirin is given in suspected STEMI?" required></textarea>
-    <button type="submit" id="go">Ask</button>
-  </form>
-  <div class="examples" id="examples"></div>
-
-  <section class="panel hidden" id="answer-panel">
-    <h2>Answer <span class="conf" id="conf"></span></h2>
-    <div id="answer"></div>
-  </section>
-  <section class="panel hidden" id="guide-panel">
-    <h2>Guideline used</h2>
-    <div id="guides"></div>
-  </section>
-  <section class="panel hidden" id="cite-panel">
-    <h2>Citations (open the PDF page)</h2>
-    <div id="cites"></div>
-  </section>
-  <section class="panel hidden" id="path-panel">
-    <h2>Graph path</h2>
-    <ol class="path" id="path"></ol>
-  </section>
-
-  <div class="footer">
-    <span id="nodes">Graph: loading…</span>
-    <span id="timing"></span>
+    <span id="counts"></span>
   </div>
+</header>
+
+<main class="wrap">
+  <label class="qlabel" for="q">Clinical question</label>
+  <form class="ask" id="ask" novalidate>
+    <input id="q" name="q" type="text" maxlength="500" autocomplete="off"
+           placeholder="Ask about treatment, doses, referral or diagnosis">
+    <button class="primary" id="go" type="submit">Find answer</button>
+  </form>
+  <ul class="examples" id="examples" aria-label="Example questions"></ul>
+
+  <div id="status" aria-live="polite"></div>
+  <div id="result" aria-live="polite"></div>
 </main>
+
+<footer class="site">
+  <div class="wrap">For clinicians and education. Based on ICMR documents. Not a substitute for clinical judgement.</div>
+</footer>
+
 <script>
+"use strict";
+// Order: type 1 diabetes first, STEMI second; the two questions matched by text search
+// only (C. difficile, chickenpox) sit diagonally opposite, never stacked.
 const EXAMPLES = [
-  "What dose of aspirin is given in suspected STEMI?",
-  "What inotrope doses are advised for heart failure in a child?",
-  "What dietary advice is given for hyperkalemia in chronic kidney disease?",
-  "What HbA1c target is recommended for children with type 1 diabetes?",
-  "A 6-year-old has fever with rash, retro-orbital pain and myalgia. What should be done?",
-  "What is the first-line chemotherapy for advanced ovarian cancer?"
+  "How is type 1 diabetes managed?",
+  "How is STEMI managed?",
+  "How is C. difficile infection treated?",
+  "How is chickenpox treated?",
+  "Which conditions is doxycycline recommended for?",
+  "When should acute kidney injury be referred?",
 ];
-const $ = id => document.getElementById(id);
-const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const POP = {child: "children", adult: "adults", pregnant: "pregnant women", any: "all ages"};
+const POP = { child: "Children", adult: "Adults", pregnant: "Pregnant women", any: "All ages" };
+const LOADING = ["Reading the question…", "Searching the ICMR documents…",
+                 "Choosing the guideline…", "Checking every dose against the source page…"];
 
-EXAMPLES.forEach(t => {
-  const b = document.createElement("button");
-  b.type = "button"; b.textContent = t;
-  b.onclick = () => { $("q").value = t; ask(); };
-  $("examples").appendChild(b);
-});
+const $ = (id) => document.getElementById(id);
+let controller = null, lastQuestion = "", loadingTimer = null, documentsTotal = null;
 
-async function stats() {
-  try {
-    const s = await (await fetch("/stats")).json();
-    $("nodes").textContent = `Graph: ${s.nodes.toLocaleString()} nodes · ${s.relationships.toLocaleString()} relationships · ${s.nodes_per_label.Document} documents`;
-  } catch { $("nodes").textContent = "Graph: unavailable"; }
+// ---------- DOM helpers: all API text goes in via textContent ----------
+function el(tag, props = {}, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (v == null || v === false) continue;
+    if (k === "text") n.textContent = v;
+    else if (k === "class") n.className = v;
+    else n.setAttribute(k, v);
+  }
+  for (const k of kids.flat(3)) if (k != null && k !== "") n.append(k instanceof Node ? k : document.createTextNode(String(k)));
+  return n;
+}
+const safeUrl = (u) => (typeof u === "string" && /^https:\/\//.test(u)) ? u : null;
+function svg(markup) {           // static decorative markup only, never API text
+  const t = document.createElement("template"); t.innerHTML = markup.trim(); return t.content.firstChild;
+}
+const WARN_ICON = '<svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24"><path fill="#9a6200" d="M12 2 1 21h22L12 2zm1 15h-2v2h2v-2zm0-7h-2v6h2v-6z"/></svg>';
+
+// doses, units and frequencies in IBM Plex Mono at text size
+const DOSE = /(\d[\d.,]*(?:\s?[–-]\s?\d[\d.,]*)?\s?(?:mg\/kg\/(?:day|d|hr|h)|mcg\/kg\/min|mcg\/g\/min|mg\/kg|ml\/kg\/hr|ml\/kg|mg\/dl|mg\/dL|mmol\/L|mg|mcg|µg|g|kg|ml|mL|IU|units?|U|%|mmHg|hrs?|hours?|days?|weeks?|wk|min|J\/Kg)(?![A-Za-z])(?:\s(?:OD|BD|TDS|QID|q\d+h|HS|stat)\b)?)/g;
+function withMono(text) {
+  const out = []; let last = 0;
+  for (const m of text.matchAll(DOSE)) {
+    if (m.index > last) out.push(text.slice(last, m.index));
+    out.push(el("span", { class: "mono", text: m[0] }));
+    last = m.index + m[0].length;
+  }
+  out.push(text.slice(last));
+  return out;
 }
 
-function renderAnswer(r) {
+// ---------- parse an /ask answer ----------
+const REF = /\[([^\[\]]+?), (\d{4}), p\. (\d+)\]/g;
+const WARN = /⚠\s*([^⚠]*?(?:verify before use\.|check the source page\.))/g;
+const newSentence = (text = "") => ({ text, refs: [], docs: [], warnings: [] });
+
+function citationIndex(r) {
+  const map = new Map();
+  (r.citations || []).forEach((c, i) => map.set(`${c.document}|${c.page}`, i + 1));
+  return map;
+}
+function chip(n, c) {
+  const url = c && safeUrl(c.url);
+  const label = c ? `Source ${n}: ${c.document}, ${c.year}, page ${c.page} (opens the PDF in a new tab)` : `Source ${n}`;
+  return url ? el("a", { class: "chip", href: url, target: "_blank", rel: "noopener", "aria-label": label, text: String(n) })
+             : el("span", { class: "chip", text: String(n) });
+}
+
+function parseSentences(body, r) {
+  const cmap = citationIndex(r), cites = r.citations || [];
+  const re = new RegExp(`${REF.source}|${WARN.source}`, "g");
+  const out = []; let cur = null, last = 0, m;
+  const text = (v) => { v = v.trim(); if (v) { cur = newSentence(v); out.push(cur); } };
+  while ((m = re.exec(body))) {
+    text(body.slice(last, m.index));
+    if (!cur) { cur = newSentence(); out.push(cur); }
+    if (m[1]) {
+      const n = cmap.get(`${m[1]}|${m[3]}`);
+      if (n && !cur.refs.includes(n)) { cur.refs.push(n); if (!cur.docs.includes(cites[n - 1].doc_id)) cur.docs.push(cites[n - 1].doc_id); }
+    } else cur.warnings.push(m[4].trim());
+    last = re.lastIndex;
+  }
+  text(body.slice(last));
+  return out;
+}
+
+function sentenceNode(s, r, strip) {
   const cites = r.citations || [];
-  const link = (title, year, page) => {
-    const c = cites.find(c => c.document === title && String(c.page) === String(page));
-    const label = `[${esc(title)}, ${esc(year)}, p. ${esc(page)}]`;
-    return c ? `<a class="cite" href="${esc(c.url)}" target="_blank" rel="noopener">${label}</a>` : label;
-  };
-  let text = esc(r.answer);
-  let applies = "";
-  const i = text.indexOf("Applies to:");
-  if (i >= 0) { applies = text.slice(i); text = text.slice(0, i); }
-  // citations -> links; warnings -> highlighted blocks
-  text = text.replace(/\[([^\[\]]+?), (\d{4}), p\. (\d+)\]/g, (m, t, y, p) => link(t.replace(/&amp;/g, "&"), y, p));
-  text = text.replace(/⚠\s*([^⚠]*?verify before use\.)/g, '<span class="warn">⚠ $1</span>');
-  $("answer").innerHTML = r.abstained
-    ? `<p class="abstain">${esc(r.answer)}</p><p class="meta">${esc(r.reason || "")}</p>`
-    : `<p>${text}</p>` + (applies ? `<div class="applies">${applies}</div>` : "");
-  $("conf").textContent = r.abstained ? "" : `· confidence ${Math.round((r.confidence || 0) * 100)}%`;
+  const t = strip ? s.text.replace(strip, "") : s.text;
+  const nodes = [];
+  if (t || s.refs.length) nodes.push(el("p", {}, withMono(t), s.refs.map((n) => chip(n, cites[n - 1]))));
+  for (const w of s.warnings) nodes.push(el("div", { class: "warn", role: "note" }, svg(WARN_ICON), el("span", { text: w })));
+  return nodes;
 }
 
-async function ask() {
-  const q = $("q").value.trim();
-  if (q.length < 3) return;
-  $("go").disabled = true; $("go").textContent = "Asking…";
-  $("timing").textContent = "";
+// ---------- states ----------
+function clear() { $("status").replaceChildren(); $("result").replaceChildren(); }
+function notice(kind, title, text, retry) {
+  const box = el("div", { class: `notice ${kind}`, role: kind === "error" ? "alert" : "status" },
+    el("h2", { text: title }), el("p", { text }));
+  if (retry) {
+    const b = el("button", { class: "primary", type: "button", text: "Retry" });
+    b.addEventListener("click", () => ask(lastQuestion));
+    box.append(el("div", { class: "actions" }, b));
+  }
+  $("status").replaceChildren(box);
+}
+function startLoading() {
+  let i = 0;
+  const msg = el("p", { text: LOADING[0] });
+  $("status").replaceChildren(el("div", { class: "notice", role: "status" },
+    el("h2", { text: "Finding the answer" }), msg,
+    el("div", { class: "progress", "aria-hidden": "true" }, el("span"))));
+  clearInterval(loadingTimer);
+  loadingTimer = setInterval(() => { i = Math.min(i + 1, LOADING.length - 1); msg.textContent = LOADING[i]; }, 1900);
+  $("result").setAttribute("aria-busy", "true");
+}
+function stopLoading() { clearInterval(loadingTimer); loadingTimer = null; $("result").removeAttribute("aria-busy"); }
+
+function confidenceText(c) {
+  if (typeof c !== "number") return null;
+  const pct = Math.round(c * 100);
+  return `${pct >= 85 ? "High" : pct >= 65 ? "Medium" : "Low"} (${pct}%)`;
+}
+
+function renderNotCovered(r) {
+  $("result").replaceChildren(el("article", { class: "card" },
+    el("div", { class: "answer-col" },
+      el("p", { class: "eyebrow", text: "Answer" }),
+      el("div", { class: "answer-text" }, el("p", { text: r.answer || "Not covered in the ICMR documents I have." })),
+      el("p", { class: "hint", text: "The ICMR guideline text that was found does not answer this question, so no answer is given." }))));
+}
+
+function citedGuidelines(r) {
+  const order = [...new Set((r.citations || []).map((c) => c.doc_id))];
+  const byId = new Map((r.guidelines || []).map((g) => [g.doc_id, g]));
+  return order.map((d) => byId.get(d)).filter(Boolean);
+}
+
+function guidelineCards(r) {
+  const conf = confidenceText(r.confidence);
+  return citedGuidelines(r).map((g) => el("div", { class: "gcard" },
+    el("h3", { text: g.title }),
+    el("dl", { class: "meta" },
+      el("dt", { text: "Year" }), el("dd", { class: "mono", text: String(g.year ?? "") }),
+      g.population ? [el("dt", { text: "Applies to" }), el("dd", { text: POP[g.population] || g.population })] : null,
+      conf ? [el("dt", { text: "Confidence" }), el("dd", { text: conf })] : null)));
+}
+
+function sourcesList(r) {
+  // grouped by document: the title once, then one row per cited page. With a single
+  // document the guideline card above already names it, so the title is not repeated.
+  const cites = r.citations || [];
+  const docs = [...new Set(cites.map((c) => c.doc_id))];
+  return docs.map((d) => {
+    const own = cites.map((c, i) => [c, i + 1]).filter(([c]) => c.doc_id === d);
+    const first = own[0][0];
+    return el("div", { class: "src-doc" },
+      docs.length > 1 || r.mode === "drug" ? el("h3", { text: `${first.document}, ${first.year}` }) : null,
+      el("ol", { class: "sources", "aria-label": `Pages cited from ${first.document}` }, own.map(([c, n]) => {
+        const url = safeUrl(c.url);
+        return el("li", {}, chip(n, c), el("span", { class: "mono", text: `p. ${c.page}` }),
+          url ? el("a", { class: "btn", href: url, target: "_blank", rel: "noopener",
+                          "aria-label": `Open ${c.document}, page ${c.page} (PDF, new tab)` },
+                   "Open PDF page ", el("span", { "aria-hidden": "true", text: "↗" })) : null);
+      })));
+  });
+}
+
+function answerBody(r) {
+  let text = r.answer || "", popNote = "";
+  const i = text.indexOf("Applies to:");
+  if (i >= 0) { popNote = text.slice(i); text = text.slice(0, i); }
+  const extra = popNote.replace(/^Applies to:.*?\.(?=\s|$)\s*/, "").trim();   // "No age was given; …"
+  const sentences = parseSentences(text, r);
+  const nodes = [];                                    // flattened before appending
+  const add = (...xs) => nodes.push(...xs.flat(3).filter(Boolean));
+  const pop = new Map((r.guidelines || []).map((g) => [g.doc_id, g.population]));
+  const popOf = (s) => pop.get(s.docs[0]);
+  const docs = [...new Set((r.citations || []).map((c) => c.doc_id))];
+  const pops = new Set(docs.map((d) => pop.get(d)));
+  if (pops.has("child") && pops.has("adult")) {
+    // adult and child guidelines both cited: group sentences by the population of the
+    // guideline each one cites (data from /ask, not the wording of the sentence)
+    for (const [key, head] of [["adult", "Adults"], ["child", "Children"]]) {
+      const own = sentences.filter((s) => popOf(s) === key);
+      if (own.length) add(el("h3", { text: head }), own.map((s) => sentenceNode(s, r, /^In (adults|children):\s*/i)));
+    }
+    const rest = sentences.filter((s) => !["adult", "child"].includes(popOf(s)));
+    if (rest.length) add(el("h3", { text: "All ages" }), rest.map((s) => sentenceNode(s, r)));
+  } else if (docs.length > 1) {
+    add(el("p", { class: "split-note", text: `This answer draws on ${docs.length} guidelines. Their values are shown separately so you can compare them.` }));
+    for (const d of docs) {
+      const own = sentences.filter((s) => s.docs[0] === d);
+      if (own.length) add(el("h3", { text: (r.citations.find((c) => c.doc_id === d) || {}).document }), own.map((s) => sentenceNode(s, r)));
+    }
+    add(sentences.filter((s) => !s.docs.length).map((s) => sentenceNode(s, r)));
+  } else {
+    add(sentences.map((s) => sentenceNode(s, r)));
+  }
+  if (extra) add(el("p", { class: "info", text: extra }));
+  return el("div", { class: "answer-text" }, nodes);
+}
+
+function drugTable(r) {
+  const lines = (r.answer || "").split("\n").map((l) => l.trim()).filter(Boolean);
+  const caption = lines[0] && !lines[0].startsWith("•") ? lines.shift() : "";
+  const contra = /contraindicat|avoid/i.test(caption);
+  const cmap = citationIndex(r), cites = r.citations || [];
+  const rows = lines.filter((l) => l.startsWith("•")).map((l) => {
+    let body = l.replace(/^•\s*/, "");
+    const warn = /⚠\s*(.+)$/.exec(body); if (warn) body = body.slice(0, warn.index).trim();
+    const refs = [...new Set([...body.matchAll(REF)].map((m) => cmap.get(`${m[1]}|${m[3]}`)).filter(Boolean))];
+    body = body.replace(REF, "").trim();
+    const k = body.indexOf(":");
+    const cond = k > 0 ? body.slice(0, k) : body, detail = k > 0 ? body.slice(k + 1).trim() : "";
+    return el("tr", {},
+      el("td", { text: cond }),
+      el("td", {}, withMono(detail), warn ? el("div", { class: "warn", role: "note" }, svg(WARN_ICON), el("span", { text: warn[1] })) : null),
+      el("td", {}, refs.map((n) => chip(n, cites[n - 1]))));
+  });
+  return el("table", { class: "drug" },
+    el("caption", { text: caption }),
+    el("thead", {}, el("tr", {}, el("th", { scope: "col", text: "Condition" }),
+      el("th", { scope: "col", text: contra ? "What the guideline says" : "Dose and duration (as printed)" }),
+      el("th", { scope: "col", text: "Source" }))),
+    el("tbody", {}, rows));
+}
+
+// decorative illustrations for the five trail steps (hidden from screen readers)
+const ART = {
+  question: '<svg aria-hidden="true" focusable="false" width="140" height="44" viewBox="0 0 140 44"><rect x="0" y="0" width="28" height="11" fill="#b5c4c8"/><rect x="34" y="0" width="14" height="11" fill="#b5c4c8"/><rect x="54" y="0" width="14" height="11" fill="#0c5c63"/><rect x="74" y="0" width="56" height="11" fill="#0c5c63"/><rect x="0" y="24" width="58" height="11" fill="#b5c4c8"/><rect x="66" y="24" width="48" height="11" fill="#b5c4c8"/></svg>',
+  condition: '<svg aria-hidden="true" focusable="false" width="150" height="90" viewBox="0 0 150 90"><g stroke="#b5c4c8" stroke-width="2"><line x1="55" y1="50" x2="10" y2="20"/><line x1="55" y1="50" x2="62" y2="6"/><line x1="55" y1="50" x2="102" y2="30"/><line x1="102" y1="30" x2="140" y2="10"/><line x1="102" y1="30" x2="132" y2="56"/><line x1="55" y1="50" x2="18" y2="80"/><line x1="55" y1="50" x2="92" y2="74"/><line x1="92" y1="74" x2="132" y2="56"/></g><g fill="#b5c4c8"><circle cx="10" cy="20" r="5"/><circle cx="62" cy="6" r="5"/><circle cx="102" cy="30" r="5"/><circle cx="140" cy="10" r="5"/><circle cx="132" cy="56" r="5"/><circle cx="18" cy="80" r="5"/><circle cx="92" cy="74" r="5"/></g><circle cx="55" cy="50" r="13" fill="#0c5c63"/></svg>',
+  guideline: '<svg aria-hidden="true" focusable="false" width="150" height="80" viewBox="0 0 150 80"><g fill="#b5c4c8">' +
+    Array.from({ length: 25 }, (_, i) => `<rect x="${i * 6}" y="0" width="2" height="12"/><rect x="${i * 6}" y="21" width="2" height="12"/><rect x="${i * 6}" y="42" width="2" height="12"/><rect x="${i * 6}" y="63" width="2" height="12"/>`).join("") +
+    '</g><rect x="94" y="14" width="4" height="26" fill="#0c5c63"/></svg>',
+  section: '<svg aria-hidden="true" focusable="false" width="150" height="74" viewBox="0 0 150 74"><g fill="#b5c4c8"><rect x="0" y="0" width="11" height="5"/><rect x="20" y="0" width="86" height="5"/><rect x="0" y="15" width="11" height="5"/><rect x="20" y="15" width="70" height="5"/><rect x="0" y="54" width="11" height="5"/><rect x="20" y="54" width="94" height="5"/><rect x="0" y="69" width="11" height="5"/><rect x="20" y="69" width="60" height="5"/></g><rect x="0" y="31" width="11" height="12" fill="#0c5c63"/><rect x="20" y="31" width="118" height="12" fill="#0c5c63"/></svg>',
+  page: '<svg aria-hidden="true" focusable="false" width="78" height="96" viewBox="0 0 78 96"><path d="M2 2h54l20 20v72H2z" fill="#fff" stroke="#0c5c63" stroke-width="2.5"/><path d="M56 2v20h20" fill="none" stroke="#0c5c63" stroke-width="2.5"/><g fill="#b5c4c8"><rect x="12" y="20" width="34" height="4"/><rect x="12" y="30" width="52" height="4"/><rect x="12" y="54" width="52" height="4"/><rect x="12" y="64" width="44" height="4"/><rect x="36" y="80" width="8" height="3"/></g><rect x="12" y="38" width="54" height="11" fill="#0c5c63"/></svg>',
+};
+
+function trailFor(r, g, stmtInfo) {
+  const cites = (r.citations || []).filter((c) => c.doc_id === g.doc_id);
+  const section = (cites.flatMap((c) => c.statement_ids || []).map((id) => stmtInfo.get(id))
+                   .find((x) => x && x.section) || {}).section;
+  const steps = [
+    ["question", "Question", el("div", { class: "step-value", text: r.question })],
+    g.matched_condition ? ["condition", "Condition", el("div", { class: "step-value", text: g.matched_condition })] : null,
+    ["guideline", "Guideline", el("div", { class: "step-value", text: `${g.title} ${g.year ?? ""}`.trim() })],
+    section ? ["section", "Section", el("div", { class: "step-value", text: section })] : null,
+    cites.length ? ["page", "PDF page", el("div", { class: "step-value" },
+      cites.map((c, i) => [i ? ", " : null, safeUrl(c.url)
+        ? el("a", { class: "page", href: safeUrl(c.url), target: "_blank", rel: "noopener",
+                    "aria-label": `${g.title}, page ${c.page} (PDF, new tab)`, text: `p. ${c.page}` })
+        : el("span", { class: "mono", text: `p. ${c.page}` })]))] : null,
+  ].filter(Boolean);
+  return el("ol", { class: "steps", "aria-label": `Evidence trail for ${g.title}` }, steps.map(([art, label, value]) =>
+    el("li", {}, el("div", { class: "art", "aria-hidden": "true" }, svg(ART[art])), el("div", { class: "dot", "aria-hidden": "true" }),
+       el("div", { class: "step-label", text: label }), value)));
+}
+
+async function lookupStatements(r, signal) {
+  const ids = [...new Set((r.citations || []).flatMap((c) => c.statement_ids || []))].slice(0, 50);
+  if (!ids.length) return new Map();
   try {
-    const res = await fetch("/ask", {method: "POST", headers: {"Content-Type": "application/json"},
-                                      body: JSON.stringify({question: q})});
-    const r = await res.json();
-    if (!res.ok) throw new Error(r.detail || res.statusText);
-    renderAnswer(r);
-    const rank = {}; (r.ranked_guidelines || []).forEach(x => rank[x.doc_id] = x);
-    const how = g => { const x = rank[g.doc_id]; if (!x) return "";
-      const parts = [x.vector_rank ? `vector rank ${x.vector_rank}` : "not in vector top 12",
-                     x.graph_rank ? `graph rank ${x.graph_rank}` : "no graph link"];
-      return parts.join(" · ") + (x.adjustments && x.adjustments.length ? ` · adjusted: ${x.adjustments.join(", ")}` : ""); };
-    $("guides").innerHTML = (r.vector_fallback ? '<p class="meta">Answered from the nearest statements across all guidelines (the top guideline\'s own evidence did not answer).</p>' : "") +
-      (r.guidelines || []).map(g => `
-      <div class="card"><b><a class="cite" href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.title)}</a></b>
-      <span class="tag">${esc(g.type)}</span><span class="tag">${esc(g.year)}</span>
-      <span class="tag">${esc(POP[g.population] || g.population)}</span><span class="tag">${esc(g.publisher)}</span>
-      <div class="meta">${g.matched_condition ? `Matched condition: ${esc(g.matched_condition)} · ` : ""}${esc(how(g))}</div></div>`).join("")
-      || '<p class="meta">None: the retrieved guideline text does not answer this question.</p>';
-    $("cites").innerHTML = (r.citations || []).map(c =>
-      `<div><a class="cite" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.document)}, ${esc(c.year)}, page ${esc(c.page)}</a></div>`).join("")
-      || '<p class="meta">No citations.</p>';
-    $("path").innerHTML = (r.graph_path || []).map(p => `<li>${esc(p)}</li>`).join("");
-    ["answer-panel", "guide-panel", "cite-panel", "path-panel"].forEach(id => $(id).classList.remove("hidden"));
-    $("timing").textContent = `${(r.latency_ms / 1000).toFixed(1)} s`;
+    const res = await fetch("/statements", { method: "POST", headers: { "Content-Type": "application/json" },
+                                              body: JSON.stringify({ ids }), signal });
+    if (!res.ok) return new Map();
+    const data = await res.json();
+    return new Map((data.statements || []).map((s) => [s.id, s]));
+  } catch (e) { if (e.name === "AbortError") throw e; return new Map(); }
+}
+
+async function renderAnswer(r, signal) {
+  const drug = r.mode === "drug";
+  const answerCol = el("div", { class: "answer-col" },
+    el("p", { class: "eyebrow", text: "Answer" }),
+    drug ? drugTable(r) : answerBody(r),
+    el("p", { class: "hint", text: "Each number opens the PDF page that sentence came from." }));
+  const cards = drug ? [] : guidelineCards(r);
+  const side = el("div", { class: "side-col" },
+    cards.length ? el("section", {}, el("p", { class: "eyebrow", text: cards.length > 1 ? "Guidelines" : "Guideline" }), cards) : null,
+    el("section", {}, el("p", { class: "eyebrow", text: "Sources" }), sourcesList(r)));
+  const card = el("article", { class: "card" }, el("div", { class: "card-top" }, answerCol, side));
+  const gs = drug ? [] : citedGuidelines(r);
+  if (gs.length) {
+    const info = await lookupStatements(r, signal);
+    const wrap = el("section", { class: "trail-wrap", "aria-labelledby": "trail-h" },
+      el("div", { class: "trail-head" }, el("h2", { id: "trail-h", text: "Evidence trail" }),
+        documentsTotal ? el("p", { text: `From ${documentsTotal} documents to ${gs.length === 1 ? "one guideline" : gs.length + " guidelines"}` }) : null));
+    gs.forEach((g) => wrap.append(el("div", { class: "trail" },
+      gs.length > 1 ? el("p", { class: "trail-title", text: g.title }) : null, trailFor(r, g, info))));
+    card.append(wrap);
+  }
+  $("result").replaceChildren(card);
+}
+
+// ---------- requests ----------
+async function ask(question) {
+  question = (question || "").trim();
+  if (!question) { $("q").focus(); return; }                // ignore empty questions
+  if (controller) controller.abort();                        // cancel the previous request
+  const mine = controller = new AbortController();
+  lastQuestion = question;
+  $("go").disabled = true;
+  clear(); startLoading();
+  try {
+    const res = await fetch("/ask", { method: "POST", headers: { "Content-Type": "application/json" },
+                                       body: JSON.stringify({ question }), signal: mine.signal });
+    let data = null; try { data = await res.json(); } catch { /* not JSON */ }
+    if (mine !== controller) return;
+    const detail = (data && typeof data.detail === "string") ? data.detail : "";
+    stopLoading(); $("status").replaceChildren();
+    if (res.status === 429 && /daily/i.test(detail))
+      return notice("limit", "Daily question limit reached", "The service has answered its maximum number of questions for today. Please try again tomorrow.");
+    if (res.status === 429)
+      return notice("limit", "Too many questions", "You can ask up to 10 questions a minute. Please wait a moment and try again.");
+    if (res.status === 503)
+      return notice("limit", "Service limit reached", "The service has reached its spending limit, so it cannot answer new questions right now. Please try again later.");
+    if (!res.ok || !data) return notice("error", "Something went wrong", "The answer could not be loaded. Please try again.", true);
+    if (data.abstained) return renderNotCovered(data);
+    await renderAnswer(data, mine.signal);
   } catch (e) {
-    $("answer").innerHTML = `<p class="abstain">Error: ${esc(e.message)}</p>`;
-    $("answer-panel").classList.remove("hidden");
+    if (e.name === "AbortError" || mine !== controller) return;
+    stopLoading();
+    notice("error", "Could not reach the service", "Check your connection and try again.", true);
   } finally {
-    $("go").disabled = false; $("go").textContent = "Ask";
+    if (mine === controller) { stopLoading(); $("go").disabled = false; }
   }
 }
-$("ask").addEventListener("submit", e => { e.preventDefault(); ask(); });
-$("q").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); ask(); } });
-stats();
+
+async function loadCounts() {
+  try {
+    const s = await (await fetch("/stats")).json();
+    documentsTotal = s.nodes_per_label && s.nodes_per_label.Document;
+    $("counts").textContent = `${Number(s.nodes).toLocaleString("en-US")} nodes · ${documentsTotal} documents`;
+  } catch { $("counts").textContent = ""; }
+}
+
+EXAMPLES.forEach((t) => {
+  const b = el("button", { type: "button", text: t });
+  b.addEventListener("click", () => { $("q").value = t; ask(t); });
+  $("examples").append(el("li", {}, b));
+});
+$("ask").addEventListener("submit", (e) => { e.preventDefault(); ask($("q").value); });
+loadCounts();
 </script>
 </body>
 </html>

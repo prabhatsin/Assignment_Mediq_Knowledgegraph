@@ -13,3 +13,6 @@ data/ask_counter.json
 *.pdf
 Neo4j-*.txt
 eval/*results*.json
+
+# design reference only
+Frontend/

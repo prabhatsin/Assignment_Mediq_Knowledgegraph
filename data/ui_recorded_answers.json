@@ -1,0 +1,1439 @@
+{
+ "How is C. difficile infection treated?": {
+  "status": 200,
+  "body": {
+   "question": "How is C. difficile infection treated?",
+   "answer": "For the management of antibiotic-associated diarrhoea (tested for Clostridium difficile), oral vancomycin 125mg QID is administered. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 117] IV Metronidazole 500 mg TDS is added if toxic megacolon, ileus, or hypotension is present. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 117] The combined use of two antimicrobials with anaerobic cover is generally avoided but is an accepted exception in Clostridioides difficile infection. [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 127] Applies to: National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0) (2025): all ages (not age-specific).",
+   "abstained": false,
+   "guidelines": [
+    {
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "type": "guideline",
+     "population": "any",
+     "publisher": "NCDC + ICMR",
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf",
+     "matched_condition": null,
+     "coverage": "vector",
+     "score": 0.01639
+    }
+   ],
+   "citations": [
+    {
+     "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "page": 117,
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=117",
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "statement_ids": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p117:s2",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p117:s3",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p117:s4"
+     ]
+    },
+    {
+     "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "page": 127,
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=127",
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "statement_ids": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p127:s2"
+     ]
+    }
+   ],
+   "graph_path": [
+    "Question -> Document 'National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)' (2025): vector rank 1, graph rank -",
+    "Statement gl-national-treatment-guidelines-antimicrobial-use-2025:p117:s2 -ON_PAGE-> Page 117",
+    "Statement gl-national-treatment-guidelines-antimicrobial-use-2025:p127:s2 -ON_PAGE-> Page 127"
+   ],
+   "confidence": 0.6,
+   "timings_ms": {
+    "embed_question": 1714,
+    "understand": 4136,
+    "rank_guidelines": 975,
+    "evidence": 899,
+    "answer_and_validate": 6071,
+    "total": 12551
+   },
+   "version": "hybrid-v3",
+   "understanding": {
+    "is_clinical_question": true,
+    "conditions": [
+     "C. difficile infection"
+    ],
+    "symptoms": [],
+    "population": "unspecified",
+    "intent": "treatment",
+    "care_level": "unspecified",
+    "drugs": []
+   },
+   "ranked_guidelines": [
+    {
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "score": 0.01639,
+     "vector_rank": 1,
+     "graph_rank": null,
+     "coverage": "vector",
+     "adjustments": []
+    },
+    {
+     "doc_id": "stw-v3-gastroenterology-gastrointestinal-bleed-part-b",
+     "title": "Gastrointestinal Bleed Part B",
+     "score": 0.01613,
+     "vector_rank": 2,
+     "graph_rank": null,
+     "coverage": "vector",
+     "adjustments": []
+    },
+    {
+     "doc_id": "stw-v1-paediatrics-diarrhea",
+     "title": "Diarrhea",
+     "score": 0.01587,
+     "vector_rank": 3,
+     "graph_rank": null,
+     "coverage": "vector",
+     "adjustments": []
+    },
+    {
+     "doc_id": "stw-v1-paediatrics-severe-acute-malnutrition-sam",
+     "title": "Severe Acute Malnutrition(SAM)",
+     "score": 0.01562,
+     "vector_rank": 4,
+     "graph_rank": null,
+     "coverage": "vector",
+     "adjustments": []
+    },
+    {
+     "doc_id": "stw-v3-gastroenterology-gastrointestinal-bleed-part-a",
+     "title": "Gastrointestinal Bleed Part A",
+     "score": 0.01538,
+     "vector_rank": 5,
+     "graph_rank": null,
+     "coverage": "vector",
+     "adjustments": []
+    }
+   ],
+   "evidence_sources": {
+    "graph": 0,
+    "vector_kept": 11,
+    "fulltext_kept": 1,
+    "graph_added": 0,
+    "evidence": 17,
+    "vector_global": 12,
+    "graph_red_flag_referral": 0
+   },
+   "regenerated": false,
+   "vector_fallback": false,
+   "reason": "answered",
+   "latency_ms": 12551,
+   "cost_usd": 0.00616
+  }
+ },
+ "Which conditions is doxycycline recommended for?": {
+  "status": 200,
+  "body": {
+   "question": "Which conditions is doxycycline recommended for?",
+   "answer": "Conditions for which doxycycline is recommended, from the current ICMR/NCDC documents (26 found):\n• Acne: 100mg oral OD minimum of 4-6 weeks [Acne Roseacea, 2022, p. 1]\n• Acute Diarrhea: 300mg oral single dose [Diarrhea, 2019, p. 1]\n• Acute Epididymo-Orchitis: 100 mg BD 20 days [Scrotal swelling, 2019, p. 1]\n• Acute Prostatitis: 100mg BD 10 days [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 50]\n• Animal bite: 100mg q12h 3 to 5 days [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 97]\n• Bacterial skin infections: 100 mg oral BD [Bacterial skin Infections, 2022, p. 1]\n• Bullous pemphigoid: 100- 200 mg/day oral daily; oral [Immunobullous dermatoses, 2022, p. 1]\n• COPD: 100 mg OD (BD on day 1) 5 Days [Chronic Obstructive Pulmonary Disease(COPD), 2019, p. 1]\n• Cellulitis with MRSA risk factors: 100 mg q12h [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 60]\n• Cerebral malaria: 3 mg/kg oral OD 7 days [Neuro-infections, 2019, p. 1]\n• Chronic Epididymo-Orchitis: 100 mg BD 20 days [Scrotal swelling, 2019, p. 1]\n• Community acquired pneumonia: 100mg Oral BD; 100mg BD 5-7 days; 100mg q12h 5-7 days; 100mg q12h 7 days; 100mg q12h [Acute respiratory infections(ARI), 2019, p. 1] [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 90] [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 91] [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 110]\n• Complicated encephalitis: 100mg PO or IV q12h 10-14 days [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 26]\n• Complicated sinusitis: 100 mg q12h 5-10 days [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 56]\n• Doses of drugs used in CNS infections is tabulated below:: 100 mg 12 hrly; 1.5-2 mg/kg 12 hrly [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 32]\n• Epididymo-orchitis of young sexually active men (likely due to N. gonorrhoeae, C. trachomatis): 100mg BD 10 days [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 49]\n• Filarial Elephantiasis: 100 mg BD 20 days [Scrotal swelling, 2019, p. 1]\n• Folliculitis decalvans: oral 10-12 weeks [Alopecia, 2022, p. 1]\n• Furuncle [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 64]\n• Mild diabetic foot infection: 200mg on day 1, then 100mg (can be increased to 200mg daily) OD [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 65]\n• Musculoskeletal Infections: 100 mg 12 hrly; 1.5-2 mg/kg 12 hrly [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 75]\n• Pneumonia/ LRTI: IV/PO [Respiratory failure, 2019, p. 1]\n• Rosacea: 100mg oral OD minimum of 4-6 weeks [Acne Roseacea, 2022, p. 1]\n• Sepsis – Community acquired without localization: 100mg IV q12h [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 36]\n• Septic shock- community acquired infection without localization: 100mg IV q12h [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 36]\n• Trachoma: 100 mg BD 21 days [National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0), 2025, p. 77]",
+   "abstained": false,
+   "guidelines": [
+    {
+     "doc_id": "stw-v3-dermatology-acne-roseacea",
+     "title": "Acne Roseacea",
+     "year": 2022,
+     "type": null,
+     "population": "any",
+     "publisher": null,
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_acne_roseacea.pdf",
+     "matched_condition": null,
+     "coverage": "drug",
+     "score": null
+    },
+    {
+     "doc_id": "stw-v1-paediatrics-diarrhea",
+     "title": "Diarrhea",
+     "year": 2019,
+     "type": null,
+     "population": "child",
+     "publisher": null,
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_diarrhea.pdf",
+     "matched_condition": null,
+     "coverage": "drug",
+     "score": null
+    },
+    {
+     "doc_id": "stw-v1-urology-scrotal-swelling",
+     "title": "Scrotal swelling",
+     "year": 2019,
+     "type": null,
+     "population": "any",
+     "publisher": null,
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800255_scrotalswelling3.pdf",
+     "matched_condition": null,
+     "coverage": "drug",
+     "score": null
+    },
+    {
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "type": null,
+     "population": "any",
+     "publisher": null,
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf",
+     "matched_condition": null,
+     "coverage": "drug",
+     "score": null
+    },
+    {
+     "doc_id": "stw-v3-dermatology-bacterial-skin-infections",
+     "title": "Bacterial skin Infections",
+     "year": 2022,
+     "type": null,
+     "population": "any",
+     "publisher": null,
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_bacterial_skin_infections.pdf",
+     "matched_condition": null,
+     "coverage": "drug",
+     "score": null
+    },
+    {
+     "doc_id": "stw-v3-dermatology-immunobullous-dermatoses",
+     "title": "Immunobullous dermatoses",
+     "year": 2022,
+     "type": null,
+     "population": "any",
+     "publisher": null,
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967366_immunobullous.pdf",
+     "matched_condition": null,
+     "coverage": "drug",
+     "score": null
+    },
+    {
+     "doc_id": "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd",
+     "title": "Chronic Obstructive Pulmonary Disease(COPD)",
+     "year": 2019,
+     "type": null,
+     "population": "any",
+     "publisher": null,
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_chronic_obstructive_pulmonary_disease.pdf",
+     "matched_condition": null,
+     "coverage": "drug",
+     "score": null
+    },
+    {
+     "doc_id": "stw-v1-neurology-neuro-infections",
+     "title": "Neuro-infections",
+     "year": 2019,
+     "type": null,
+     "population": "any",
+     "publisher": null,
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952343_neurology_neuroinfections.pdf",
+     "matched_condition": null,
+     "coverage": "drug",
+     "score": null
+    },
+    {
+     "doc_id": "stw-v1-pulmonology-acute-respiratory-infections-ari",
+     "title": "Acute respiratory infections(ARI)",
+     "year": 2019,
+     "type": null,
+     "population": "any",
+     "publisher": null,
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725963734_pulmonology_acute_respiratory_infections.pdf",
+     "matched_condition": null,
+     "coverage": "drug",
+     "score": null
+    },
+    {
+     "doc_id": "stw-v3-dermatology-alopecia",
+     "title": "Alopecia",
+     "year": 2022,
+     "type": null,
+     "population": "any",
+     "publisher": null,
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_alopecia.pdf",
+     "matched_condition": null,
+     "coverage": "drug",
+     "score": null
+    },
+    {
+     "doc_id": "stw-v1-pulmonology-respiratory-failure",
+     "title": "Respiratory failure",
+     "year": 2019,
+     "type": null,
+     "population": "any",
+     "publisher": null,
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952328_pulmonology_respiratory_failure.pdf",
+     "matched_condition": null,
+     "coverage": "drug",
+     "score": null
+    }
+   ],
+   "citations": [
+    {
+     "document": "Acne Roseacea",
+     "year": 2022,
+     "page": 1,
+     "doc_id": "stw-v3-dermatology-acne-roseacea",
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_acne_roseacea.pdf#page=1",
+     "statement_ids": [
+      "stw-v3-dermatology-acne-roseacea:p1:s24",
+      "stw-v3-dermatology-acne-roseacea:p1:s31"
+     ]
+    },
+    {
+     "document": "Diarrhea",
+     "year": 2019,
+     "page": 1,
+     "doc_id": "stw-v1-paediatrics-diarrhea",
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_diarrhea.pdf#page=1",
+     "statement_ids": [
+      "stw-v1-paediatrics-diarrhea:p1:s19"
+     ]
+    },
+    {
+     "document": "Scrotal swelling",
+     "year": 2019,
+     "page": 1,
+     "doc_id": "stw-v1-urology-scrotal-swelling",
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800255_scrotalswelling3.pdf#page=1",
+     "statement_ids": [
+      "stw-v1-urology-scrotal-swelling:p1:s19",
+      "stw-v1-urology-scrotal-swelling:p1:s23",
+      "stw-v1-urology-scrotal-swelling:p1:s17"
+     ]
+    },
+    {
+     "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "page": 50,
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=50",
+     "statement_ids": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p50:s1",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p50:s2"
+     ]
+    },
+    {
+     "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "page": 97,
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=97",
+     "statement_ids": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p97:s4"
+     ]
+    },
+    {
+     "document": "Bacterial skin Infections",
+     "year": 2022,
+     "page": 1,
+     "doc_id": "stw-v3-dermatology-bacterial-skin-infections",
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_bacterial_skin_infections.pdf#page=1",
+     "statement_ids": [
+      "stw-v3-dermatology-bacterial-skin-infections:p1:s31"
+     ]
+    },
+    {
+     "document": "Immunobullous dermatoses",
+     "year": 2022,
+     "page": 1,
+     "doc_id": "stw-v3-dermatology-immunobullous-dermatoses",
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967366_immunobullous.pdf#page=1",
+     "statement_ids": [
+      "stw-v3-dermatology-immunobullous-dermatoses:p1:s18",
+      "stw-v3-dermatology-immunobullous-dermatoses:p1:s19"
+     ]
+    },
+    {
+     "document": "Chronic Obstructive Pulmonary Disease(COPD)",
+     "year": 2019,
+     "page": 1,
+     "doc_id": "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd",
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_chronic_obstructive_pulmonary_disease.pdf#page=1",
+     "statement_ids": [
+      "stw-v1-pulmonology-chronic-obstructive-pulmonary-disease-copd:p1:s23"
+     ]
+    },
+    {
+     "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "page": 60,
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=60",
+     "statement_ids": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p60:s7"
+     ]
+    },
+    {
+     "document": "Neuro-infections",
+     "year": 2019,
+     "page": 1,
+     "doc_id": "stw-v1-neurology-neuro-infections",
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952343_neurology_neuroinfections.pdf#page=1",
+     "statement_ids": [
+      "stw-v1-neurology-neuro-infections:p1:s26"
+     ]
+    },
+    {
+     "document": "Acute respiratory infections(ARI)",
+     "year": 2019,
+     "page": 1,
+     "doc_id": "stw-v1-pulmonology-acute-respiratory-infections-ari",
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725963734_pulmonology_acute_respiratory_infections.pdf#page=1",
+     "statement_ids": [
+      "stw-v1-pulmonology-acute-respiratory-infections-ari:p1:s23"
+     ]
+    },
+    {
+     "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "page": 90,
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=90",
+     "statement_ids": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s2",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s5",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s6",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s7",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s8",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s9",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p90:s10"
+     ]
+    },
+    {
+     "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "page": 91,
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=91",
+     "statement_ids": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p91:s1"
+     ]
+    },
+    {
+     "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "page": 110,
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=110",
+     "statement_ids": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p110:s1",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p110:s2"
+     ]
+    },
+    {
+     "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "page": 26,
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=26",
+     "statement_ids": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p26:s1"
+     ]
+    },
+    {
+     "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "page": 56,
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=56",
+     "statement_ids": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p56:s4"
+     ]
+    },
+    {
+     "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "page": 32,
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=32",
+     "statement_ids": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p32:s12",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p32:s13"
+     ]
+    },
+    {
+     "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "page": 49,
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=49",
+     "statement_ids": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p49:s3",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p49:s4"
+     ]
+    },
+    {
+     "document": "Alopecia",
+     "year": 2022,
+     "page": 1,
+     "doc_id": "stw-v3-dermatology-alopecia",
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_alopecia.pdf#page=1",
+     "statement_ids": [
+      "stw-v3-dermatology-alopecia:p1:s21"
+     ]
+    },
+    {
+     "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "page": 64,
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=64",
+     "statement_ids": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p64:s8"
+     ]
+    },
+    {
+     "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "page": 65,
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=65",
+     "statement_ids": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p65:s6"
+     ]
+    },
+    {
+     "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "page": 75,
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=75",
+     "statement_ids": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p75:s17",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p75:s17"
+     ]
+    },
+    {
+     "document": "Respiratory failure",
+     "year": 2019,
+     "page": 1,
+     "doc_id": "stw-v1-pulmonology-respiratory-failure",
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952328_pulmonology_respiratory_failure.pdf#page=1",
+     "statement_ids": [
+      "stw-v1-pulmonology-respiratory-failure:p1:s29"
+     ]
+    },
+    {
+     "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "page": 36,
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=36",
+     "statement_ids": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p36:s4",
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p36:s8"
+     ]
+    },
+    {
+     "document": "National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes (Version 2.0)",
+     "year": 2025,
+     "page": 77,
+     "doc_id": "gl-national-treatment-guidelines-antimicrobial-use-2025",
+     "url": "https://ncdc.mohfw.gov.in/uploads/pdf/amr17.pdf#page=77",
+     "statement_ids": [
+      "gl-national-treatment-guidelines-antimicrobial-use-2025:p77:s7"
+     ]
+    }
+   ],
+   "graph_path": [
+    "Question -> Drug ['Doxycycline'] <-USES_DRUG- Regimen <-RECOMMENDS- Statement -ABOUT-> Condition; Statement -ON_PAGE-> Page (41 rows)"
+   ],
+   "confidence": 1.0,
+   "timings_ms": {
+    "understand": 7,
+    "embed_question": 8,
+    "drug_query": 448,
+    "total": 464
+   },
+   "version": "hybrid-v3",
+   "understanding": {
+    "is_clinical_question": true,
+    "conditions": [],
+    "symptoms": [],
+    "population": "unspecified",
+    "intent": "treatment",
+    "care_level": "unspecified",
+    "drugs": [
+     "doxycycline"
+    ]
+   },
+   "mode": "drug",
+   "drug_rows": 41,
+   "reason": "answered",
+   "latency_ms": 464,
+   "cost_usd": 0.0
+  }
+ },
+ "How is STEMI managed?": {
+  "status": 200,
+  "body": {
+   "question": "How is STEMI managed?",
+   "answer": "For a patient with STEMI within 12 hours, general measures include ICU admission with continuous ECG monitoring and defibrillation, routine biochemistry, serial cardiac enzymes (troponin), echocardiography, opioid pain relief, and O2 if saturation is below 90%. [STEMI, 2019, p. 1] Initial medications include Aspirin 325 mg, Clopidogrel 300 mg, and Atorvastatin 80 mg or Rosuvastatin 20-40mg. [STEMI, 2019, p. 1] At a PCI-capable hospital, primary PCI (radial route preferred) is performed preferably within 90 minutes, using unfractionated heparin, preferring DES, avoiding routine thrombosuction, and continuing dual antiplatelets for at least 1 year post-procedure. [STEMI, 2019, p. 1] At a PCI-incapable centre, if transfer to a PCI-capable hospital is not feasible, thrombolysis should preferably be started within 10 minutes within 12 hours of symptom onset using fibrin-specific agents (Tenecteplase, TPA, or Reteplase) or Streptokinase if fibrin-specific agents are unavailable. [STEMI, 2019, p. 1] Post-thrombolysis, assess success via ECG at 60-90 minutes; transfer for PCI within 3-24 hours if successful, transfer immediately if failed, and continue Enoxaparin till PCI or discharge. [STEMI, 2019, p. 1] For STEMI presentation in 12-24 hours, transfer to a PCI-capable hospital immediately, thrombolysing prior to transfer if pain is ongoing; after 24 hours, angiography with a view to PCI is restricted to specific indications such as cardiogenic shock, dynamic ST-T changes, or refractory pain. [STEMI, 2019, p. 1] Applies to: STEMI (2019): all ages (not age-specific).",
+   "abstained": false,
+   "guidelines": [
+    {
+     "doc_id": "stw-v1-cardiology-stemi",
+     "title": "STEMI",
+     "year": 2019,
+     "type": "STW",
+     "population": "any",
+     "publisher": "ICMR",
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-5.pdf",
+     "matched_condition": "ST elevation Myocardial Infarction",
+     "coverage": "title",
+     "score": 0.03279
+    }
+   ],
+   "citations": [
+    {
+     "document": "STEMI",
+     "year": 2019,
+     "page": 1,
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-5.pdf#page=1",
+     "doc_id": "stw-v1-cardiology-stemi",
+     "statement_ids": [
+      "stw-v1-cardiology-stemi:p1:s6",
+      "stw-v1-cardiology-stemi:p1:s6",
+      "stw-v1-cardiology-stemi:p1:s7",
+      "stw-v1-cardiology-stemi:p1:s9",
+      "stw-v1-cardiology-stemi:p1:s10",
+      "stw-v1-cardiology-stemi:p1:s12",
+      "stw-v1-cardiology-stemi:p1:s11"
+     ]
+    }
+   ],
+   "graph_path": [
+    "Question -> Document 'STEMI' (2019): vector rank 1, graph rank 1 via Condition 'ST elevation Myocardial Infarction' <-COVERS[title]-",
+    "Statement stw-v1-cardiology-stemi:p1:s6 -ON_PAGE-> Page 1"
+   ],
+   "confidence": 0.9,
+   "timings_ms": {
+    "embed_question": 518,
+    "understand": 2349,
+    "rank_guidelines": 710,
+    "evidence": 333,
+    "answer_and_validate": 7609,
+    "total": 11176
+   },
+   "version": "hybrid-v3",
+   "understanding": {
+    "is_clinical_question": true,
+    "conditions": [
+     "STEMI"
+    ],
+    "symptoms": [],
+    "population": "unspecified",
+    "intent": "treatment",
+    "care_level": "unspecified",
+    "drugs": []
+   },
+   "ranked_guidelines": [
+    {
+     "doc_id": "stw-v1-cardiology-stemi",
+     "title": "STEMI",
+     "score": 0.03279,
+     "vector_rank": 1,
+     "graph_rank": 1,
+     "coverage": "title",
+     "adjustments": []
+    },
+    {
+     "doc_id": "stw-v1-cardiology-nstemi",
+     "title": "NSTEMI",
+     "score": 0.00806,
+     "vector_rank": 2,
+     "graph_rank": null,
+     "coverage": "vector",
+     "adjustments": [
+      "conflicting qualifier (e.g. type 1 vs type 2)"
+     ]
+    }
+   ],
+   "evidence_sources": {
+    "graph": 24,
+    "vector_kept": 10,
+    "fulltext_kept": 0,
+    "graph_added": 6,
+    "evidence": 20,
+    "vector_global": 12,
+    "graph_red_flag_referral": 0
+   },
+   "regenerated": false,
+   "vector_fallback": false,
+   "reason": "answered",
+   "latency_ms": 11176,
+   "cost_usd": 0.00943
+  }
+ },
+ "How is chickenpox treated?": {
+  "status": 200,
+  "body": {
+   "question": "How is chickenpox treated?",
+   "answer": "General measures for varicella include isolating the patient from high risk contacts, a daily bath with soap, antipyretics (paracetamol; avoid aspirin due to its association with Reye's syndrome in children), and antihistamines. [Varicella and Herpes, 2022, p. 1] Specific antiviral medication should be given to infants, children >12 years of age, adults, pregnant women, and immunosuppressed patients due to the risk of severe varicella, with maximum benefit seen if acyclovir is started within 24 hours of rash onset. [Varicella and Herpes, 2022, p. 1] In adults and children >40kg: give Oral Acyclovir 800mg 5 times a day for 5-7 days, or alternatively give Valacyclovir 1g TDS if available. [Varicella and Herpes, 2022, p. 1] In children <40kg: give Oral Acyclovir (20mg/kg/dose) max 800mg four times a day for 7 days. [Varicella and Herpes, 2022, p. 1] Intravenous Acyclovir (10mg/kg/dose 8 hourly) is indicated if there are systemic complications, hemorrhagic varicella, immunosuppression, or neonatal varicella (where a higher dose may be required). [Varicella and Herpes, 2022, p. 1] Treat varicella infection occurring in the first 20 weeks of pregnancy with acyclovir, and for maternal perinatal varicella, initiate treatment and refer to a specialist. [Varicella and Herpes, 2022, p. 1] Applies to: Varicella and Herpes (2022): all ages (not age-specific).",
+   "abstained": false,
+   "guidelines": [
+    {
+     "doc_id": "stw-v3-dermatology-varicella-and-herpes",
+     "title": "Varicella and Herpes",
+     "year": 2022,
+     "type": "STW",
+     "population": "any",
+     "publisher": "ICMR",
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967364_varicella__herpes_zoster.pdf",
+     "matched_condition": null,
+     "coverage": "vector",
+     "score": 0.01639
+    }
+   ],
+   "citations": [
+    {
+     "document": "Varicella and Herpes",
+     "year": 2022,
+     "page": 1,
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967364_varicella__herpes_zoster.pdf#page=1",
+     "doc_id": "stw-v3-dermatology-varicella-and-herpes",
+     "statement_ids": [
+      "stw-v3-dermatology-varicella-and-herpes:p1:s6",
+      "stw-v3-dermatology-varicella-and-herpes:p1:s7",
+      "stw-v3-dermatology-varicella-and-herpes:p1:s8",
+      "stw-v3-dermatology-varicella-and-herpes:p1:s9",
+      "stw-v3-dermatology-varicella-and-herpes:p1:s10",
+      "stw-v3-dermatology-varicella-and-herpes:p1:s3"
+     ]
+    }
+   ],
+   "graph_path": [
+    "Question -> Document 'Varicella and Herpes' (2022): vector rank 1, graph rank -",
+    "Statement stw-v3-dermatology-varicella-and-herpes:p1:s6 -ON_PAGE-> Page 1"
+   ],
+   "confidence": 0.6,
+   "timings_ms": {
+    "embed_question": 827,
+    "understand": 5412,
+    "rank_guidelines": 434,
+    "evidence": 285,
+    "answer_and_validate": 6390,
+    "total": 12710
+   },
+   "version": "hybrid-v3",
+   "understanding": {
+    "is_clinical_question": true,
+    "conditions": [
+     "chickenpox"
+    ],
+    "symptoms": [],
+    "population": "unspecified",
+    "intent": "treatment",
+    "care_level": "unspecified",
+    "drugs": []
+   },
+   "ranked_guidelines": [
+    {
+     "doc_id": "stw-v3-dermatology-varicella-and-herpes",
+     "title": "Varicella and Herpes",
+     "score": 0.01639,
+     "vector_rank": 1,
+     "graph_rank": null,
+     "coverage": "vector",
+     "adjustments": []
+    }
+   ],
+   "evidence_sources": {
+    "graph": 24,
+    "vector_kept": 8,
+    "fulltext_kept": 0,
+    "graph_added": 6,
+    "evidence": 15,
+    "vector_global": 12,
+    "graph_red_flag_referral": 0
+   },
+   "regenerated": false,
+   "vector_fallback": false,
+   "reason": "answered",
+   "latency_ms": 12710,
+   "cost_usd": 0.00676
+  }
+ },
+ "How is type 1 diabetes managed?": {
+  "status": 200,
+  "body": {
+   "question": "How is type 1 diabetes managed?",
+   "answer": "All children and adults with type 1 diabetes require insulin as soon as they are diagnosed and continuously thereafter throughout life to control glycaemia and prevent DKA. [Guidelines for Management of Type 1 Diabetes, 2022, p. 30] [Guidelines for Management of Type 1 Diabetes, 2022, p. 15] [Guidelines for Management of Type 1 Diabetes, 2022, p. 40] Administer insulin 0.25 to 1.0 U/kg depending on age and pubertal status using a basal and bolus regimen, consisting of basal insulin (glargine, detemir, or NPH at 40-50% of daily requirement) and bolus insulin (regular or rapid acting at 50% of daily requirement given as 3 injections before each meal). [Diabetes Type I, 2022, p. 1] Insulin doses should be adjusted based on blood glucose levels, HbA1c targets, food consumption or carbohydrates in the meal, and exercise patterns, with special care during sick days. [Guidelines for Management of Type 1 Diabetes, 2022, p. 39] [Diabetes Type I, 2022, p. 1] Lifestyle management, including dietary education (such as food exchanges and carbohydrate counting) and physical activity, plays an essential role in optimal management. [Guidelines for Management of Type 1 Diabetes, 2022, p. 19] [Guidelines for Management of Type 1 Diabetes, 2022, p. 132] Diabetes-related education must be emphasized for patients and caregivers covering topics like self-care with insulin, blood glucose and ketone monitoring, hypoglycemia, and sick days. [Guidelines for Management of Type 1 Diabetes, 2022, p. 145] [Diabetes Type I, 2022, p. 1] For hypoglycemia with glucose <70 mg%, take 3 tsf glucose powder or sugar; if severe, inject glucagon 1 mg s.c./ i.m. or administer intravenous 25% dextrose at 1-2 ml/kg. [Diabetes Type I, 2022, p. 1] Applies to: Guidelines for Management of Type 1 Diabetes (2022): all ages (not age-specific); Diabetes Type I (2022): all ages (not age-specific).",
+   "abstained": false,
+   "guidelines": [
+    {
+     "doc_id": "gl-guidelines-for-management-of-type-1-diabetes",
+     "title": "Guidelines for Management of Type 1 Diabetes",
+     "year": 2022,
+     "type": "guideline",
+     "population": "any",
+     "publisher": "ICMR",
+     "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Guidelines_for_Management_of_Type_1_Diabetes.pdf",
+     "matched_condition": "Type 1 Diabetes mellitus",
+     "coverage": "title",
+     "score": 0.03279
+    },
+    {
+     "doc_id": "stw-v3-endocrinology-diabetes-type-i",
+     "title": "Diabetes Type I",
+     "year": 2022,
+     "type": "STW",
+     "population": "any",
+     "publisher": "ICMR",
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567249_diabetes_mellitus_type_1.pdf",
+     "matched_condition": "Type 1 Diabetes mellitus",
+     "coverage": "title",
+     "score": 0.01613
+    }
+   ],
+   "citations": [
+    {
+     "document": "Guidelines for Management of Type 1 Diabetes",
+     "year": 2022,
+     "page": 30,
+     "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Guidelines_for_Management_of_Type_1_Diabetes.pdf#page=30",
+     "doc_id": "gl-guidelines-for-management-of-type-1-diabetes",
+     "statement_ids": [
+      "gl-guidelines-for-management-of-type-1-diabetes:p30:s1"
+     ]
+    },
+    {
+     "document": "Guidelines for Management of Type 1 Diabetes",
+     "year": 2022,
+     "page": 15,
+     "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Guidelines_for_Management_of_Type_1_Diabetes.pdf#page=15",
+     "doc_id": "gl-guidelines-for-management-of-type-1-diabetes",
+     "statement_ids": [
+      "gl-guidelines-for-management-of-type-1-diabetes:p15:s18"
+     ]
+    },
+    {
+     "document": "Guidelines for Management of Type 1 Diabetes",
+     "year": 2022,
+     "page": 40,
+     "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Guidelines_for_Management_of_Type_1_Diabetes.pdf#page=40",
+     "doc_id": "gl-guidelines-for-management-of-type-1-diabetes",
+     "statement_ids": [
+      "gl-guidelines-for-management-of-type-1-diabetes:p40:s5"
+     ]
+    },
+    {
+     "document": "Diabetes Type I",
+     "year": 2022,
+     "page": 1,
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567249_diabetes_mellitus_type_1.pdf#page=1",
+     "doc_id": "stw-v3-endocrinology-diabetes-type-i",
+     "statement_ids": [
+      "stw-v3-endocrinology-diabetes-type-i:p1:s8",
+      "stw-v3-endocrinology-diabetes-type-i:p1:s9",
+      "stw-v3-endocrinology-diabetes-type-i:p1:s6",
+      "stw-v3-endocrinology-diabetes-type-i:p1:s17"
+     ]
+    },
+    {
+     "document": "Guidelines for Management of Type 1 Diabetes",
+     "year": 2022,
+     "page": 39,
+     "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Guidelines_for_Management_of_Type_1_Diabetes.pdf#page=39",
+     "doc_id": "gl-guidelines-for-management-of-type-1-diabetes",
+     "statement_ids": [
+      "gl-guidelines-for-management-of-type-1-diabetes:p39:s6"
+     ]
+    },
+    {
+     "document": "Guidelines for Management of Type 1 Diabetes",
+     "year": 2022,
+     "page": 19,
+     "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Guidelines_for_Management_of_Type_1_Diabetes.pdf#page=19",
+     "doc_id": "gl-guidelines-for-management-of-type-1-diabetes",
+     "statement_ids": [
+      "gl-guidelines-for-management-of-type-1-diabetes:p19:s1"
+     ]
+    },
+    {
+     "document": "Guidelines for Management of Type 1 Diabetes",
+     "year": 2022,
+     "page": 132,
+     "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Guidelines_for_Management_of_Type_1_Diabetes.pdf#page=132",
+     "doc_id": "gl-guidelines-for-management-of-type-1-diabetes",
+     "statement_ids": [
+      "gl-guidelines-for-management-of-type-1-diabetes:p132:s5"
+     ]
+    },
+    {
+     "document": "Guidelines for Management of Type 1 Diabetes",
+     "year": 2022,
+     "page": 145,
+     "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Guidelines_for_Management_of_Type_1_Diabetes.pdf#page=145",
+     "doc_id": "gl-guidelines-for-management-of-type-1-diabetes",
+     "statement_ids": [
+      "gl-guidelines-for-management-of-type-1-diabetes:p145:s9"
+     ]
+    }
+   ],
+   "graph_path": [
+    "Question -> Document 'Guidelines for Management of Type 1 Diabetes' (2022): vector rank 1, graph rank 1 via Condition 'Type 1 Diabetes mellitus' <-COVERS[title]-",
+    "Question -> Document 'Diabetes Type I' (2022): vector rank -, graph rank 2 via Condition 'Type 1 Diabetes mellitus' <-COVERS[title]-",
+    "Statement gl-guidelines-for-management-of-type-1-diabetes:p30:s1 -ON_PAGE-> Page 30",
+    "Statement gl-guidelines-for-management-of-type-1-diabetes:p15:s18 -ON_PAGE-> Page 15",
+    "Statement gl-guidelines-for-management-of-type-1-diabetes:p40:s5 -ON_PAGE-> Page 40",
+    "Statement stw-v3-endocrinology-diabetes-type-i:p1:s8 -ON_PAGE-> Page 1",
+    "Statement gl-guidelines-for-management-of-type-1-diabetes:p39:s6 -ON_PAGE-> Page 39",
+    "Statement gl-guidelines-for-management-of-type-1-diabetes:p19:s1 -ON_PAGE-> Page 19",
+    "Statement gl-guidelines-for-management-of-type-1-diabetes:p132:s5 -ON_PAGE-> Page 132",
+    "Statement gl-guidelines-for-management-of-type-1-diabetes:p145:s9 -ON_PAGE-> Page 145"
+   ],
+   "confidence": 0.9,
+   "timings_ms": {
+    "embed_question": 492,
+    "understand": 2724,
+    "rank_guidelines": 537,
+    "evidence": 803,
+    "answer_and_validate": 4425,
+    "total": 8602
+   },
+   "version": "hybrid-v3",
+   "understanding": {
+    "is_clinical_question": true,
+    "conditions": [
+     "type 1 diabetes"
+    ],
+    "symptoms": [],
+    "population": "unspecified",
+    "intent": "treatment",
+    "care_level": "unspecified",
+    "drugs": []
+   },
+   "ranked_guidelines": [
+    {
+     "doc_id": "gl-guidelines-for-management-of-type-1-diabetes",
+     "title": "Guidelines for Management of Type 1 Diabetes",
+     "score": 0.03279,
+     "vector_rank": 1,
+     "graph_rank": 1,
+     "coverage": "title",
+     "adjustments": []
+    },
+    {
+     "doc_id": "stw-v3-endocrinology-diabetes-type-i",
+     "title": "Diabetes Type I",
+     "score": 0.01613,
+     "vector_rank": null,
+     "graph_rank": 2,
+     "coverage": "title",
+     "adjustments": []
+    },
+    {
+     "doc_id": "gl-guidelines-for-management-of-type-2-diabetes",
+     "title": "Guidelines for Management of Type 2 Diabetes",
+     "score": 0.00794,
+     "vector_rank": null,
+     "graph_rank": 3,
+     "coverage": "section",
+     "adjustments": [
+      "conflicting qualifier (e.g. type 1 vs type 2)"
+     ]
+    }
+   ],
+   "evidence_sources": {
+    "graph": 860,
+    "vector_kept": 17,
+    "fulltext_kept": 6,
+    "graph_added": 6,
+    "evidence": 24,
+    "vector_global": 12,
+    "graph_red_flag_referral": 0
+   },
+   "regenerated": false,
+   "vector_fallback": false,
+   "reason": "answered",
+   "latency_ms": 8602,
+   "cost_usd": 0.00827
+  }
+ },
+ "When should acute kidney injury be referred?": {
+  "status": 200,
+  "body": {
+   "question": "When should acute kidney injury be referred?",
+   "answer": "Red flags for urgent referral in acute kidney injury include indications for dialysis, unexplained acute kidney injury, involvement of other organs, sepsis, systemic disease, complicated pregnancy, and post transplant. [Acute Kidney Injury(AKI), 2019, p. 1] Indications for dialysis requiring urgent referral include refractory acidosis, electrolyte disturbance (hyperkalemia), intoxications, refractory overload, and uremic encephalopathy/pericarditis. [Acute Kidney Injury(AKI), 2019, p. 1] In primary care, timely referral should be arranged after stabilization. [Acute Kidney Injury(AKI), 2019, p. 1] In neonates with acute kidney injury, referral to a paediatrician is indicated. [Acute Kidney Injury(AKI), 2019, p. 1] Referral is indicated for investigations in systemic disease and to a nephrologist for kidney transplant recipients. [Acute Kidney Injury(AKI), 2019, p. 1] Applies to: Acute Kidney Injury(AKI) (2019): all ages (not age-specific).",
+   "abstained": false,
+   "guidelines": [
+    {
+     "doc_id": "stw-v1-nephrology-acute-kidney-injury-aki",
+     "title": "Acute Kidney Injury(AKI)",
+     "year": 2019,
+     "type": "STW",
+     "population": "any",
+     "publisher": "ICMR",
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807239_acutekidneyinjury-updated.pdf",
+     "matched_condition": "Acute kidney injury",
+     "coverage": "title",
+     "score": 0.03279
+    }
+   ],
+   "citations": [
+    {
+     "document": "Acute Kidney Injury(AKI)",
+     "year": 2019,
+     "page": 1,
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807239_acutekidneyinjury-updated.pdf#page=1",
+     "doc_id": "stw-v1-nephrology-acute-kidney-injury-aki",
+     "statement_ids": [
+      "stw-v1-nephrology-acute-kidney-injury-aki:p1:s12",
+      "stw-v1-nephrology-acute-kidney-injury-aki:p1:s12",
+      "stw-v1-nephrology-acute-kidney-injury-aki:p1:s13",
+      "stw-v1-nephrology-acute-kidney-injury-aki:p1:s9",
+      "stw-v1-nephrology-acute-kidney-injury-aki:p1:s7",
+      "stw-v1-nephrology-acute-kidney-injury-aki:p1:s7"
+     ]
+    }
+   ],
+   "graph_path": [
+    "Question -> Document 'Acute Kidney Injury(AKI)' (2019): vector rank 1, graph rank 1 via Condition 'Acute kidney injury' <-COVERS[title]-",
+    "Statement stw-v1-nephrology-acute-kidney-injury-aki:p1:s12 -ON_PAGE-> Page 1"
+   ],
+   "confidence": 0.9,
+   "timings_ms": {
+    "embed_question": 537,
+    "understand": 6567,
+    "rank_guidelines": 1084,
+    "evidence": 476,
+    "answer_and_validate": 4057,
+    "total": 12280
+   },
+   "version": "hybrid-v3",
+   "understanding": {
+    "is_clinical_question": true,
+    "conditions": [
+     "acute kidney injury"
+    ],
+    "symptoms": [],
+    "population": "unspecified",
+    "intent": "referral",
+    "care_level": "unspecified",
+    "drugs": []
+   },
+   "ranked_guidelines": [
+    {
+     "doc_id": "stw-v1-nephrology-acute-kidney-injury-aki",
+     "title": "Acute Kidney Injury(AKI)",
+     "score": 0.03279,
+     "vector_rank": 1,
+     "graph_rank": 1,
+     "coverage": "title",
+     "adjustments": []
+    },
+    {
+     "doc_id": "stw-v1-nephrology-glomerular-diseases",
+     "title": "Glomerular Diseases",
+     "score": 0.01587,
+     "vector_rank": 3,
+     "graph_rank": null,
+     "coverage": "vector",
+     "adjustments": []
+    },
+    {
+     "doc_id": "stw-v1-urology-gross-hematuria",
+     "title": "Gross hematuria",
+     "score": 0.01562,
+     "vector_rank": 4,
+     "graph_rank": null,
+     "coverage": "vector",
+     "adjustments": []
+    },
+    {
+     "doc_id": "stw-v1-nephrology-chronic-kidney-disease-ckd",
+     "title": "Chronic Kidney Disease(CKD)",
+     "score": 0.00806,
+     "vector_rank": 2,
+     "graph_rank": null,
+     "coverage": "vector",
+     "adjustments": [
+      "conflicting qualifier (e.g. type 1 vs type 2)"
+     ]
+    }
+   ],
+   "evidence_sources": {
+    "graph": 14,
+    "vector_kept": 8,
+    "fulltext_kept": 0,
+    "graph_added": 6,
+    "evidence": 17,
+    "vector_global": 12,
+    "graph_red_flag_referral": 1
+   },
+   "regenerated": false,
+   "vector_fallback": false,
+   "reason": "answered",
+   "latency_ms": 12280,
+   "cost_usd": 0.00584
+  }
+ },
+ "What inotrope doses are advised for heart failure in a child?": {
+  "status": 200,
+  "body": {
+   "question": "What inotrope doses are advised for heart failure in a child?",
+   "answer": "In children, avoid using very high doses of inotropes for sustained periods, preferably keeping adrenaline < 0.1 and dopamine or dobutamine < 15 mcg/g/min. [Pediatric Heart Failure, 2024, p. 2] ⚠ '< 15 mcg/g/min' (Pediatric Heart Failure): Unit appears to be a misprint in the source; verify before use. ⚠ '< 0.1' (Pediatric Heart Failure): Unit not stated in the source; verify before use. Applies to: Pediatric Heart Failure (2024): children.",
+   "abstained": false,
+   "guidelines": [
+    {
+     "doc_id": "stw-v4-pediatric-cardiology-pediatric-heart-failure",
+     "title": "Pediatric Heart Failure",
+     "year": 2024,
+     "type": "STW",
+     "population": "child",
+     "publisher": "ICMR",
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_3_pediatric_heart_failure.pdf",
+     "matched_condition": "Pediatric Heart Failure",
+     "coverage": "title",
+     "score": 0.03279
+    }
+   ],
+   "citations": [
+    {
+     "document": "Pediatric Heart Failure",
+     "year": 2024,
+     "page": 2,
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_3_pediatric_heart_failure.pdf#page=2",
+     "doc_id": "stw-v4-pediatric-cardiology-pediatric-heart-failure",
+     "statement_ids": [
+      "stw-v4-pediatric-cardiology-pediatric-heart-failure:p2:s25"
+     ]
+    }
+   ],
+   "graph_path": [
+    "Question -> Document 'Pediatric Heart Failure' (2024): vector rank 1, graph rank 1 via Condition 'Pediatric Heart Failure' <-COVERS[title]-",
+    "Statement stw-v4-pediatric-cardiology-pediatric-heart-failure:p2:s25 -ON_PAGE-> Page 2"
+   ],
+   "confidence": 0.9,
+   "timings_ms": {
+    "embed_question": 5,
+    "understand": 7,
+    "rank_guidelines": 543,
+    "evidence": 307,
+    "answer_and_validate": 18,
+    "total": 970
+   },
+   "version": "hybrid-v3",
+   "understanding": {
+    "is_clinical_question": true,
+    "conditions": [
+     "heart failure"
+    ],
+    "symptoms": [],
+    "population": "child",
+    "intent": "dose",
+    "care_level": "unspecified",
+    "drugs": [
+     "inotrope"
+    ]
+   },
+   "ranked_guidelines": [
+    {
+     "doc_id": "stw-v4-pediatric-cardiology-pediatric-heart-failure",
+     "title": "Pediatric Heart Failure",
+     "score": 0.03279,
+     "vector_rank": 1,
+     "graph_rank": 1,
+     "coverage": "title",
+     "adjustments": []
+    },
+    {
+     "doc_id": "stw-v1-paediatrics-sepsis",
+     "title": "Sepsis",
+     "score": 0.01613,
+     "vector_rank": 2,
+     "graph_rank": null,
+     "coverage": "vector",
+     "adjustments": []
+    },
+    {
+     "doc_id": "stw-v1-cardiology-heart-failure",
+     "title": "Heart failure",
+     "score": 0.01613,
+     "vector_rank": null,
+     "graph_rank": 2,
+     "coverage": "title",
+     "adjustments": []
+    }
+   ],
+   "evidence_sources": {
+    "graph": 50,
+    "vector_kept": 11,
+    "fulltext_kept": 0,
+    "graph_added": 6,
+    "evidence": 19,
+    "vector_global": 12,
+    "graph_red_flag_referral": 0
+   },
+   "regenerated": false,
+   "vector_fallback": false,
+   "reason": "answered",
+   "latency_ms": 970,
+   "cost_usd": 0.0
+  }
+ },
+ "What corticosteroid is used for tubercular meningitis?": {
+  "status": 200,
+  "body": {
+   "question": "What corticosteroid is used for tubercular meningitis?",
+   "answer": "In adults with tubercular meningitis, Dexamethasone is preferably given at 0.4 mg/kg/day intravenously in 3-4 divided doses during hospital stay, or if not feasible, oral Dexamethasone 0.4 mg/kg/day in divided doses or oral Prednisolone 1 mg/kg/day in a single morning dose. [Adult Tubercular Meningitis, 2022, p. 1] [ATT Drug Dosages, 2022, p. 1] Adult patients are discharged on oral steroids on tapering doses for a total duration of 8-12 weeks. [Adult Tubercular Meningitis, 2022, p. 1] [ATT Drug Dosages, 2022, p. 1] In children with tubercular meningitis, Prednisolone is administered at 2 mg/kg/day for 4 weeks and then tapered over 4 weeks, or an equivalent dose of another steroid formulation may be used either injectable or oral. [Paediatric Tubercular Meningitis, 2022, p. 1] [ATT Drug Dosages, 2022, p. 1] Applies to: Adult Tubercular Meningitis (2022): adults; Paediatric Tubercular Meningitis (2022): children; ATT Drug Dosages (2022): all ages (not age-specific). No age was given; the answer covers both the adult and the child guideline.",
+   "abstained": false,
+   "guidelines": [
+    {
+     "doc_id": "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis",
+     "title": "Adult Tubercular Meningitis",
+     "year": 2022,
+     "type": "STW",
+     "population": "adult",
+     "publisher": "ICMR",
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_6_adult_tbm_21032022.pdf",
+     "matched_condition": "Tubercular meningitis",
+     "coverage": "title",
+     "score": 0.03279
+    },
+    {
+     "doc_id": "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis",
+     "title": "Paediatric Tubercular Meningitis",
+     "year": 2022,
+     "type": "STW",
+     "population": "child",
+     "publisher": "ICMR",
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964680_5_paediatric_tubercular_meningitis.pdf",
+     "matched_condition": "Paediatric Tubercular Meningitis",
+     "coverage": "title",
+     "score": 0.03226
+    },
+    {
+     "doc_id": "stw-v2-investigations-treatment-att-drug-dosages",
+     "title": "ATT Drug Dosages",
+     "year": 2022,
+     "type": "STW",
+     "population": "any",
+     "publisher": "ICMR",
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964686_2_ntep_18032022.pdf",
+     "matched_condition": null,
+     "coverage": "vector",
+     "score": 0.01587
+    }
+   ],
+   "citations": [
+    {
+     "document": "Adult Tubercular Meningitis",
+     "year": 2022,
+     "page": 1,
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_6_adult_tbm_21032022.pdf#page=1",
+     "doc_id": "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis",
+     "statement_ids": [
+      "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis:p1:s19",
+      "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis:p1:s19"
+     ]
+    },
+    {
+     "document": "ATT Drug Dosages",
+     "year": 2022,
+     "page": 1,
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964686_2_ntep_18032022.pdf#page=1",
+     "doc_id": "stw-v2-investigations-treatment-att-drug-dosages",
+     "statement_ids": [
+      "stw-v2-investigations-treatment-att-drug-dosages:p1:s14",
+      "stw-v2-investigations-treatment-att-drug-dosages:p1:s14",
+      "stw-v2-investigations-treatment-att-drug-dosages:p1:s24"
+     ]
+    },
+    {
+     "document": "Paediatric Tubercular Meningitis",
+     "year": 2022,
+     "page": 1,
+     "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964680_5_paediatric_tubercular_meningitis.pdf#page=1",
+     "doc_id": "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis",
+     "statement_ids": [
+      "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis:p1:s17"
+     ]
+    }
+   ],
+   "graph_path": [
+    "Question -> Document 'Adult Tubercular Meningitis' (2022): vector rank 1, graph rank 1 via Condition 'Tubercular meningitis' <-COVERS[title]-",
+    "Question -> Document 'Paediatric Tubercular Meningitis' (2022): vector rank 2, graph rank 2 via Condition 'Paediatric Tubercular Meningitis' <-COVERS[title]-",
+    "Question -> Document 'ATT Drug Dosages' (2022): vector rank 3, graph rank -",
+    "Statement stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis:p1:s19 -ON_PAGE-> Page 1",
+    "Statement stw-v2-investigations-treatment-att-drug-dosages:p1:s14 -ON_PAGE-> Page 1",
+    "Statement stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis:p1:s17 -ON_PAGE-> Page 1"
+   ],
+   "confidence": 0.9,
+   "timings_ms": {
+    "understand": 2,
+    "embed_question": 2,
+    "rank_guidelines": 475,
+    "evidence": 268,
+    "answer_and_validate": 6038,
+    "total": 6958
+   },
+   "version": "hybrid-v3",
+   "understanding": {
+    "is_clinical_question": true,
+    "conditions": [
+     "tubercular meningitis"
+    ],
+    "symptoms": [],
+    "population": "unspecified",
+    "intent": "treatment",
+    "care_level": "unspecified",
+    "drugs": [
+     "corticosteroid"
+    ]
+   },
+   "ranked_guidelines": [
+    {
+     "doc_id": "stw-v2-adult-extrapulmonary-tuberculo-adult-tubercular-meningitis",
+     "title": "Adult Tubercular Meningitis",
+     "score": 0.03279,
+     "vector_rank": 1,
+     "graph_rank": 1,
+     "coverage": "title",
+     "adjustments": []
+    },
+    {
+     "doc_id": "stw-v2-paediatric-tuberculosis-paediatric-tubercular-meningitis",
+     "title": "Paediatric Tubercular Meningitis",
+     "score": 0.03226,
+     "vector_rank": 2,
+     "graph_rank": 2,
+     "coverage": "title",
+     "adjustments": []
+    },
+    {
+     "doc_id": "stw-v2-investigations-treatment-att-drug-dosages",
+     "title": "ATT Drug Dosages",
+     "score": 0.01587,
+     "vector_rank": 3,
+     "graph_rank": null,
+     "coverage": "vector",
+     "adjustments": []
+    },
+    {
+     "doc_id": "stw-v2-paediatric-tuberculosis-paediatric-intrathoracic-tuberculosis",
+     "title": "Paediatric Intrathoracic Tuberculosis",
+     "score": 0.01562,
+     "vector_rank": 4,
+     "graph_rank": null,
+     "coverage": "vector",
+     "adjustments": []
+    },
+    {
+     "doc_id": "stw-v2-adult-extrapulmonary-tuberculo-adult-pericardial-tuberculosis",
+     "title": "Adult Pericardial Tuberculosis",
+     "score": 0.01538,
+     "vector_rank": 5,
+     "graph_rank": null,
+     "coverage": "vector",
+     "adjustments": []
+    }
+   ],
+   "evidence_sources": {
+    "graph": 28,
+    "vector_kept": 9,
+    "fulltext_kept": 0,
+    "graph_added": 6,
+    "evidence": 24,
+    "vector_global": 12,
+    "graph_red_flag_referral": 0
+   },
+   "regenerated": false,
+   "vector_fallback": false,
+   "reason": "answered",
+   "latency_ms": 6958,
+   "cost_usd": 0.00657
+  }
+ },
+ "What is the first-line chemotherapy for advanced ovarian cancer?": {
+  "status": 200,
+  "body": {
+   "question": "What is the first-line chemotherapy for advanced ovarian cancer?",
+   "answer": "Not covered in the ICMR documents I have.",
+   "abstained": true,
+   "guidelines": [],
+   "citations": [],
+   "graph_path": [
+    "Question -> Document 'Breast Cancer' (2016): vector rank 1, graph rank 1 via Condition 'ovarian cancer' <-COVERS[statement]-"
+   ],
+   "confidence": 0.0,
+   "timings_ms": {
+    "embed_question": 476,
+    "understand": 1741,
+    "rank_guidelines": 1234,
+    "evidence": 416,
+    "answer_and_validate": 1686,
+    "vector_fallback": 2069,
+    "total": 7146
+   },
+   "version": "hybrid-v3",
+   "understanding": {
+    "is_clinical_question": true,
+    "conditions": [
+     "advanced ovarian cancer"
+    ],
+    "symptoms": [],
+    "population": "unspecified",
+    "intent": "treatment",
+    "care_level": "tertiary",
+    "drugs": []
+   },
+   "ranked_guidelines": [
+    {
+     "doc_id": "gl-breast-cancer",
+     "title": "Breast Cancer",
+     "score": 0.03279,
+     "vector_rank": 1,
+     "graph_rank": 1,
+     "coverage": "statement",
+     "adjustments": []
+    },
+    {
+     "doc_id": "stw-v3-oncology-lung-cancer",
+     "title": "Lung Cancer",
+     "score": 0.01613,
+     "vector_rank": 2,
+     "graph_rank": null,
+     "coverage": "vector",
+     "adjustments": []
+    },
+    {
+     "doc_id": "stw-v3-oncology-oral-and-lip-cancer",
+     "title": "Oral and Lip Cancer",
+     "score": 0.01587,
+     "vector_rank": 3,
+     "graph_rank": null,
+     "coverage": "vector",
+     "adjustments": []
+    },
+    {
+     "doc_id": "stw-v3-oncology-breast-cancer",
+     "title": "Breast Cancer",
+     "score": 0.01562,
+     "vector_rank": 4,
+     "graph_rank": null,
+     "coverage": "vector",
+     "adjustments": []
+    }
+   ],
+   "evidence_sources": {
+    "graph": 5,
+    "vector_kept": 12,
+    "fulltext_kept": 0,
+    "graph_added": 3,
+    "evidence": 20,
+    "vector_global": 12,
+    "graph_red_flag_referral": 0
+   },
+   "reason": "evidence does not answer the question",
+   "latency_ms": 7146,
+   "cost_usd": 0.00675
+  }
+ }
+}

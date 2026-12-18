@@ -79,6 +79,23 @@ def ask(body: AskIn, request: Request) -> dict:
     return r
 
 
+class StatementsIn(BaseModel):
+    ids: list[str] = Field(min_length=1, max_length=50)
+
+
+@app.post("/statements")
+def statements(body: StatementsIn) -> dict:
+    """Read-only lookup for the UI's evidence trail: the section heading, page and
+    document of statements an answer cited (ids come from /ask citations)."""
+    with qa.session() as s:
+        rows = s.run(
+            "UNWIND $ids AS sid MATCH (st:Statement {id: sid})-[:ON_PAGE]->(p:Page)"
+            "<-[:HAS_PAGE]-(d:Document) "
+            "RETURN st.id AS id, st.section AS section, p.number AS page, d.id AS doc_id, "
+            "d.title AS document", ids=body.ids).data()
+    return {"statements": rows}
+
+
 @app.get("/stats")
 def stats() -> dict:
     with qa.session() as s:
