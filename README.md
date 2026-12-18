@@ -3,11 +3,11 @@
 **Summary.** Answers clinical questions from official ICMR Standard Treatment Workflows and ICMR / NCDC guidelines, with page-level citations to the official PDFs.
 The Neo4j knowledge graph has **23,148 nodes** built from **160 STWs and 4 guidelines**.
 Round-3 held-out result: hit@1 **86.4%**, hit@3 100%, citation validity and number accuracy 100%. This **ties** the vector-only baseline on guideline choice, and finds more pages on drug questions (52.2% vs 33.3%).
-Live demo: _[link to be added]_ · Screenshots: [desktop](docs/screenshots/answer_1440px.png), [mobile](docs/screenshots/answer_375px.png)
+Live demo: _[link to be added]_ · Screenshots: [desktop](docs/screenshots/stemi_1440px.png), [mobile](docs/screenshots/stemi_375px.png)
 
 > For clinicians and education. Based on ICMR documents. Not a substitute for clinical judgement.
 
-![The UI answering a question: answer with numbered citations, guideline card, sources and evidence trail](docs/screenshots/answer_1440px.png)
+![The UI answering "How is STEMI managed?": answer with numbered citations, guideline card with High (90%) confidence, sources and the evidence trail](docs/screenshots/stemi_1440px.png)
 
 Each sentence the model writes must cite evidence, which code checks before the answer is
 shown. Citations render as `[Document, year, page]` and link to that page of the official PDF.
